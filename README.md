@@ -19,7 +19,7 @@ git clone https://github.com/dltldn333/launch-preview "$HOME\.claude\skills\laun
 ## 구성
 
 - `SKILL.md`: 스킬 본문, 작업 순서
-- `references/source-brainstorm.md`: 소스 스물세 개와 브레인스토밍 진행 방법, `sources.md` 형식
+- `references/source-brainstorm.md`: 소스 스물네 개와 브레인스토밍 진행 방법, `sources.md` 형식
 - `references/landing-assembly.md`: 소스로 상세페이지를 조립하는 섹션 순서와 빈칸 상자
 - `references/conti-format.md`: 프리셋 여덟 개 배치, 콘티 화면 규칙과 대본 규칙
 - `references/flow-templates.md`: 숏폼 흐름 템플릿 여덟 가지 (실제 도구·앱 소개 숏폼 60개 분석: YouTube 36개, TikTok 24개)
