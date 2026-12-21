@@ -178,6 +178,27 @@ h1,h2{letter-spacing:-.035em;text-wrap:balance}
 .grp li span{font-size:14px;color:var(--mute);text-align:right}
 @media (max-width:960px){.docs{grid-template-columns:1fr;gap:0}.dnav{display:none}.grp ul{grid-template-columns:1fr}}
 
+/* architecture in docs */
+.arch{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.lay{border-radius:16px;padding:16px 18px;background:var(--bg)}
+.lay.dmn{background:var(--blue-l)}
+.lay.agt{background:var(--ink);color:#fff}
+.lt{font-size:16px;font-weight:800}
+.lt span{font-size:13px;font-weight:500;color:var(--mute);margin-left:8px}
+.lay.agt .lt span,.lay.agt .lb{color:#9CA3AF}
+.lb{font-size:14px;color:var(--sub);margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.box{background:#fff;border-radius:12px;padding:14px 16px}
+.box.ext{border:1.5px dashed var(--blue)}
+.bt{font-size:15px;font-weight:800}
+.bt span{font-size:12px;font-weight:600;color:var(--blue);margin-left:6px}
+.box ul{list-style:none;margin:8px 0 0;padding:0;display:block}
+.box li{display:block;border:0;padding:3px 0;font-size:14px;color:var(--sub)}
+.bn{font-size:13px;color:var(--mute);margin-top:8px}
+.rule{font-size:14px;color:var(--sub);line-height:1.6}
+.rule b{color:var(--ink);margin-right:8px}
+@media (max-width:620px){.two{grid-template-columns:1fr}}
+
 /* usage flow in docs */
 .ph{font-family:var(--mono);font-size:12px;font-weight:400;color:var(--mute);margin-left:6px}
 .fg{font-size:14px;font-weight:700;color:var(--sub);margin-top:20px}
@@ -480,6 +501,7 @@ h1,h2{letter-spacing:-.035em;text-wrap:balance}
 <div class="view view-docs">
 <div class="docs">
 <aside class="dnav" aria-label="문서 목차">
+  <a href="#g-arch"><b>구조</b><span></span></a>
   <a href="#g-flow"><b>사용 흐름</b><span>가상</span></a>
   <a href="#g-start"><b>시작하기</b><span>3</span></a>
   <a href="#g-concept"><b>핵심 개념</b><span>5</span></a>
@@ -493,23 +515,41 @@ h1,h2{letter-spacing:-.035em;text-wrap:balance}
   <h1>문서</h1>
   <p class="dsub">개발자용 · 26쪽 · 모두 작성 전</p>
 
+  <section class="grp" id="g-arch">
+    <h2>구조</h2>
+    <div class="arch">
+      <div class="lay out"><p class="lt">앱 <span>데몬 밖 · 만드는 사람이 만들어요</span></p><p class="lb">화면과 버튼. 데스크톱 앱, 폰 앱</p></div>
+      <div class="lay dmn">
+        <p class="lt">에이전트 파일럿 데몬 <span>컴퓨터에 하나 · 여러 앱이 같이 써요</span></p>
+        <div class="two">
+          <div class="box core"><p class="bt">코어 <span>이미 있어요</span></p><ul><li>에이전트 띄우고 살려 두기</li><li>출력 기록과 다시 보기</li><li>허가 요청을 앱과 폰에 전달</li><li>토큰 확인한 연결만 받기</li></ul></div>
+          <div class="box ext"><p class="bt">확장 <span>만드는 사람이 붙여요</span></p><ul><li>정한 시간에 일하기</li><li>폴더 지켜보기</li><li>앱 상태 저장</li></ul><p class="bn">확장마다 따로 돌아서, 하나가 죽어도 에이전트는 살아 있어요.</p></div>
+        </div>
+      </div>
+      <div class="lay agt"><p class="lt">에이전트 <span>쓰는 사람 것</span></p><p class="lb">Claude Code, Codex, pi. 쓰는 사람이 설치하고 로그인한 그대로</p></div>
+      <p class="rule"><b>어디에 둘까</b> 앱을 모두 닫아도 돌아야 하거나 컴퓨터의 파일·프로세스가 필요하면 확장으로. 나머지는 앱에.</p>
+      <p class="rule"><b>접속</b> LAN, Tailscale, SSH로 들어와도 데몬의 문 하나에서 토큰을 확인해요. 릴레이는 아직 없어요.</p>
+    </div>
+  </section>
+
   <section class="grp" id="g-flow">
     <h2>사용 흐름 <span class="ph">가상 · 명령과 화면 문구는 자리표시</span></h2>
     <p class="fg">만드는 사람</p>
     <ol class="uflow">
-      <li><span class="sn">1</span><div><p class="sd">설치해요 <code>npm install agent-pilot</code></p></div></li>
-      <li><span class="sn">2</span><div><p class="sd">앱 코드에 한 줄 넣어요 <code>pilot.connect()</code></p></div></li>
-      <li><span class="sn">3</span><div><p class="sd">버튼마다 시킬 일을 적어요 <code>pilot.run("받은 파일 정리해 줘")</code></p></div></li>
-      <li><span class="sn">4</span><div><p class="sd">매일 할 일은 시간을 정해 둬요 <code>pilot.schedule("매일 9:00", …)</code></p><p class="ss">앱을 닫아 둬도 그 시간에 시작해요.</p></div></li>
-      <li class="gap"><span class="sn">5</span><div><p class="sd">앱을 배포해요</p><p class="ss">빈칸: 받는 사람 컴퓨터에 에이전트 파일럿이 없으면 어떻게 되는지 아직 몰라요.</p></div></li>
+      <li><span class="sn">1</span><div><p class="sd">SDK를 설치해요 <code>npm install agent-pilot</code></p></div></li>
+      <li><span class="sn">2</span><div><p class="sd">할 일을 나눠요</p><p class="ss">에이전트를 띄우고 허가를 묻는 일은 코어가 이미 해요. 앱을 닫아도 돌아야 하는 일만 확장으로 빼고, 나머지는 앱에 둬요.</p></div></li>
+      <li><span class="sn">3</span><div><p class="sd">확장을 만들어요 <code>pilot.json</code></p><p class="ss">이름, 버전, 실행 명령, 필요한 권한을 적어요.</p></div></li>
+      <li><span class="sn">4</span><div><p class="sd">확장을 데몬에 등록해요 <code>pilot ext install ./my-ext</code></p></div></li>
+      <li><span class="sn">5</span><div><p class="sd">앱에서 코어에 연결해 일을 시켜요 <code>pilot.run("받은 파일 정리해 줘")</code></p></div></li>
+      <li><span class="sn">6</span><div><p class="sd">앱을 배포해요</p><p class="ss">데몬은 앱에 넣지 않아요. 컴퓨터마다 하나를 여러 앱이 같이 써요.</p></div></li>
     </ol>
     <p class="fg">쓰는 사람</p>
     <ol class="uflow">
-      <li><span class="sn">6</span><div><p class="sd">앱을 열면 “Claude Code 연결됨”이 떠요</p><p class="ss">구독한 에이전트가 없으면 “구독한 에이전트가 없어요”가 뜨고, 앱을 쓸 수 없어요.</p></div></li>
-      <li><span class="sn">7</span><div><p class="sd">버튼을 누르면 잠시 뒤 결과가 떠요</p></div></li>
-      <li><span class="sn">8</span><div><p class="sd">파일을 바꿀 때는 먼저 물어봐요</p><p class="ss">앱이나 폰에서 허락해야 바꿔요.</p></div></li>
-      <li><span class="sn">9</span><div><p class="sd">앱을 닫아도 에이전트는 일해요</p><p class="ss">컴퓨터를 끄면 멈춰요.</p></div></li>
-      <li><span class="sn">10</span><div><p class="sd">다시 열면 그동안 한 일이 보여요</p></div></li>
+      <li><span class="sn">7</span><div><p class="sd">앱을 처음 열어요</p><p class="ss">데몬이 없으면 이때 설치돼요. 구독한 에이전트가 없으면 “구독한 에이전트가 없어요”가 뜨고, 앱을 쓸 수 없어요.</p></div></li>
+      <li><span class="sn">8</span><div><p class="sd">버튼을 누르면 잠시 뒤 결과가 떠요</p></div></li>
+      <li><span class="sn">9</span><div><p class="sd">파일을 바꿀 때는 먼저 물어봐요</p><p class="ss">앱이나 폰에서 허락해야 바꿔요.</p></div></li>
+      <li><span class="sn">10</span><div><p class="sd">앱을 닫아도 확장은 돌아요</p><p class="ss">컴퓨터를 끄면 멈춰요.</p></div></li>
+      <li><span class="sn">11</span><div><p class="sd">다시 열면 그동안 한 일이 보여요</p></div></li>
     </ol>
   </section>
 
