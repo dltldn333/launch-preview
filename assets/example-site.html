@@ -178,26 +178,23 @@ h1,h2{letter-spacing:-.035em;text-wrap:balance}
 .grp li span{font-size:14px;color:var(--mute);text-align:right}
 @media (max-width:960px){.docs{grid-template-columns:1fr;gap:0}.dnav{display:none}.grp ul{grid-template-columns:1fr}}
 
-/* architecture in docs */
-.arch{display:flex;flex-direction:column;gap:10px;margin-top:16px}
-.lay{border-radius:16px;padding:16px 18px;background:var(--bg)}
-.lay.dmn{background:var(--blue-l)}
-.lay.agt{background:var(--ink);color:#fff}
-.lt{font-size:16px;font-weight:800}
-.lt span{font-size:13px;font-weight:500;color:var(--mute);margin-left:8px}
-.lay.agt .lt span,.lay.agt .lb{color:#9CA3AF}
-.lb{font-size:14px;color:var(--sub);margin-top:4px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.box{background:#fff;border-radius:12px;padding:14px 16px}
-.box.ext{border:1.5px dashed var(--blue)}
-.bt{font-size:15px;font-weight:800}
-.bt span{font-size:12px;font-weight:600;color:var(--blue);margin-left:6px}
-.box ul{list-style:none;margin:8px 0 0;padding:0;display:block}
-.box li{display:block;border:0;padding:3px 0;font-size:14px;color:var(--sub)}
-.bn{font-size:13px;color:var(--mute);margin-top:8px}
-.rule{font-size:14px;color:var(--sub);line-height:1.6}
+/* architecture in docs: who makes each box, and what flows between them */
+.adg{display:block;width:100%;height:auto;margin-top:16px}
+.adg .mk{fill:#fff;stroke:var(--blue);stroke-width:1.5;stroke-dasharray:6 4}
+.adg .pd{fill:var(--blue-l)}
+.adg .wh{fill:#fff}
+.adg .us{fill:var(--ink)}
+.adg .t{font-size:16px;font-weight:800;fill:var(--ink)}
+.adg .ut{fill:#fff}
+.adg .s{font-size:13px;fill:var(--mute)}
+.adg .us2{fill:#9CA3AF}
+.adg .i{font-size:14px;fill:var(--sub)}
+.adg .al{font-size:13px;font-weight:600;fill:var(--blue)}
+.adg .lg{font-size:13px;fill:var(--sub)}
+.adg .ln{stroke:var(--blue);stroke-width:1.5}
+.adg .ah{fill:var(--blue)}
+.rule{font-size:14px;color:var(--sub);line-height:1.6;margin-top:12px}
 .rule b{color:var(--ink);margin-right:8px}
-@media (max-width:620px){.two{grid-template-columns:1fr}}
 
 /* usage flow in docs */
 .ph{font-family:var(--mono);font-size:12px;font-weight:400;color:var(--mute);margin-left:6px}
@@ -517,19 +514,55 @@ h1,h2{letter-spacing:-.035em;text-wrap:balance}
 
   <section class="grp" id="g-arch">
     <h2>구조</h2>
-    <div class="arch">
-      <div class="lay out"><p class="lt">앱 <span>데몬 밖 · 만드는 사람이 만들어요</span></p><p class="lb">화면과 버튼. 데스크톱 앱, 폰 앱</p></div>
-      <div class="lay dmn">
-        <p class="lt">에이전트 파일럿 데몬 <span>컴퓨터에 하나 · 여러 앱이 같이 써요</span></p>
-        <div class="two">
-          <div class="box core"><p class="bt">코어 <span>이미 있어요</span></p><ul><li>에이전트 띄우고 살려 두기</li><li>출력 기록과 다시 보기</li><li>허가 요청을 앱과 폰에 전달</li><li>토큰 확인한 연결만 받기</li></ul></div>
-          <div class="box ext"><p class="bt">확장 <span>만드는 사람이 붙여요</span></p><ul><li>정한 시간에 일하기</li><li>폰에서 일 시키고 멈추기</li><li>폰으로 알림 보내기</li></ul><p class="bn">확장마다 따로 돌아서, 하나가 죽어도 에이전트는 살아 있어요.</p></div>
-        </div>
-      </div>
-      <div class="lay agt"><p class="lt">에이전트 <span>쓰는 사람 것</span></p><p class="lb">Claude Code, Codex, pi. 쓰는 사람이 설치하고 로그인한 그대로</p></div>
-      <p class="rule"><b>어디에 둘까</b> 앱을 닫아도 돌아야 하는 일, 폰처럼 밖에서 다룰 일은 확장으로. 나머지는 앱에.</p>
-      <p class="rule"><b>접속</b> LAN, Tailscale, SSH로 들어와도 데몬의 문 하나에서 토큰을 확인해요. 릴레이는 아직 없어요.</p>
-    </div>
+    <svg class="adg" viewBox="0 0 720 576" role="img" aria-label="앱, 데몬의 코어와 확장, 에이전트가 주고받는 구조">
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="ah"/></marker></defs>
+      <rect x="20" y="8" width="18" height="14" rx="3" class="mk"/><text x="46" y="20" class="lg">만드는 사람이 만들어요</text>
+      <rect x="230" y="8" width="18" height="14" rx="3" class="pd"/><text x="256" y="20" class="lg">에이전트 파일럿에 들어 있어요</text>
+      <rect x="470" y="8" width="18" height="14" rx="3" class="us"/><text x="496" y="20" class="lg">쓰는 사람 것</text>
+
+      <rect x="20" y="40" width="280" height="64" rx="12" class="mk"/>
+      <text x="40" y="68" class="t">데스크톱 앱</text><text x="40" y="91" class="s">화면과 버튼</text>
+      <rect x="420" y="40" width="280" height="64" rx="12" class="mk"/>
+      <text x="440" y="68" class="t">폰 앱</text><text x="440" y="91" class="s">밖에서 보고 시키기</text>
+
+      <line x1="160" y1="108" x2="160" y2="236" class="ln" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text x="174" y="140" class="al">일 시키기 ↓</text><text x="174" y="162" class="al">결과 · 허가 요청 ↑</text>
+      <line x1="560" y1="108" x2="560" y2="236" class="ln" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text x="546" y="140" class="al" text-anchor="end">시키기 · 멈추기 ↓</text><text x="546" y="162" class="al" text-anchor="end">결과 · 허가 · 알림 ↑</text>
+      <text x="546" y="184" class="s" text-anchor="end">LAN · Tailscale · SSH</text>
+
+      <rect x="10" y="196" width="700" height="254" rx="16" class="pd"/>
+      <text x="360" y="222" class="t" text-anchor="middle">에이전트 파일럿 데몬 · 컴퓨터에 하나</text>
+      <rect x="30" y="240" width="660" height="34" rx="8" class="wh"/>
+      <text x="360" y="262" class="s" text-anchor="middle">문 · 들어오는 연결은 모두 여기서 토큰을 확인해요</text>
+      <line x1="160" y1="276" x2="160" y2="296" class="ln" marker-end="url(#ah)"/>
+      <line x1="560" y1="276" x2="560" y2="296" class="ln" marker-end="url(#ah)"/>
+
+      <rect x="30" y="298" width="280" height="136" rx="12" class="wh"/>
+      <text x="48" y="324" class="t">코어</text>
+      <text x="48" y="350" class="i">에이전트 띄우고 살려 두기</text>
+      <text x="48" y="372" class="i">출력 기록과 다시 보기</text>
+      <text x="48" y="394" class="i">허가 요청을 앱과 폰에 전달</text>
+      <text x="48" y="416" class="i">확장 켜고 끄기</text>
+
+      <rect x="410" y="298" width="280" height="136" rx="12" class="mk"/>
+      <text x="428" y="324" class="t">확장</text>
+      <text x="428" y="350" class="i">정한 시간에 일하기</text>
+      <text x="428" y="372" class="i">폰에서 일 시키고 멈추기</text>
+      <text x="428" y="394" class="i">폰으로 알림 보내기</text>
+      <text x="428" y="420" class="s">따로 돌아서, 죽어도 에이전트는 살아요</text>
+
+      <line x1="406" y1="352" x2="314" y2="352" class="ln" marker-end="url(#ah)"/><text x="360" y="344" class="al" text-anchor="middle">일 시키기</text>
+      <line x1="314" y1="384" x2="406" y2="384" class="ln" marker-end="url(#ah)"/><text x="360" y="404" class="al" text-anchor="middle">결과</text>
+
+      <line x1="160" y1="436" x2="160" y2="508" class="ln" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text x="174" y="482" class="al">띄우고 지켜보기 ↓ · 출력 ↑</text>
+
+      <rect x="10" y="510" width="700" height="64" rx="12" class="us"/>
+      <text x="30" y="538" class="t ut">에이전트</text>
+      <text x="30" y="561" class="s us2">Claude Code, Codex, pi · 쓰는 사람이 설치하고 로그인한 그대로</text>
+    </svg>
+    <p class="rule"><b>어디에 둘까</b> 앱을 닫아도 돌아야 하는 일, 폰처럼 밖에서 다룰 일은 확장으로. 나머지는 앱에.</p>
   </section>
 
   <section class="grp" id="g-flow">
