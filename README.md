@@ -18,7 +18,7 @@ git clone https://github.com/dltldn333/launch-preview "$HOME\.claude\skills\laun
 
 - `SKILL.md`: 스킬 본문, 작업 순서
 - `references/conti-format.md`: 콘티 화면 규칙과 대본 규칙
-- `references/flow-templates.md`: 숏폼 흐름 템플릿 여섯 가지 (실제 도구·앱 소개 숏폼 36개 분석)
+- `references/flow-templates.md`: 숏폼 흐름 템플릿 여덟 가지 (실제 도구·앱 소개 숏폼 60개 분석: YouTube 36개, TikTok 24개)
 - `references/shorts-analysis.md`: 분석 방법과 영상별 분류
 - `assets/example-site.html`: 완성 예시 (세 탭)
 - `assets/example-directions.html`: 스타일 방향 시안 예시

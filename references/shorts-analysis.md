@@ -1,8 +1,8 @@
 # 숏폼 분석 기록
 
-`flow-templates.md`의 근거다. 다시 분석할 때 같은 방법을 쓸 수 있게 남긴다.
+`flow-templates.md`의 근거다. 다시 분석할 때 같은 방법을 쓸 수 있게 남긴다. YouTube 36개와 TikTok 24개, 모두 60개다.
 
-## 방법
+## 방법: YouTube
 
 - **수집일:** 2026-12-21
 - **도구:** yt-dlp. 영상은 받지 않고, 메타데이터와 자막만 받았다.
@@ -17,16 +17,35 @@
 - **분류:**
   - 자막을 시각과 함께 읽고 장면 역할을 나눴다.
   - 대사가 거의 없는 9개는 제목, 설명란, 대사 조각으로 분류했다. 화면은 보지 않았다.
-- **빠진 것:**
-  - TikTok과 Instagram은 넣지 않았다. Monid 키가 없어서다.
-  - 화면 구성(자막 위치, 컷 길이)은 자막만으로는 알 수 없어서 분석하지 않았다.
+
+## 방법: TikTok
+
+- **수집일:** 2026-12-21
+- **도구:** Monid 무료 기능 (`sft` 제공자). 비용은 호출마다 0달러였고, 무료 호출 44회를 썼다.
+  - 검색: `/free/tiktok/search`
+  - 자막: `/free/tiktok/transcript`
+- **검색어:** 12개, 각각 좋아요 순으로 20개씩 받았다.
+  - claude code, AI agent tool, ai coding agent, mcp server, vibe coding app, ai tool you need
+  - productivity app, chrome extension, new app launch, developer tools, 클로드 코드, AI 툴 추천
+- **거르기:**
+  - 15~90초 영상 145개 중에서 도구나 앱을 소개하는 영어·한국어 영상 32개를 골랐다. 마인크래프트 서버, 공구, 노래 영상 같은 것은 뺐다.
+  - 그중 5개는 자막이 없었다.
+  - 자막을 읽고 3개를 더 뺐다. 은행 뉴스, 축구 노래, 법적 체크리스트다.
+  - 남은 것은 24개다.
+- **분류:** YouTube와 같은 방법이다. 24개 모두 대사가 있었다.
+
+## 빠진 것
+
+- Instagram은 넣지 않았다.
+- 화면 구성(자막 위치, 컷 길이)은 자막만으로는 알 수 없어서 분석하지 않았다.
 
 ## 읽을 때 주의
 
 - 큰 브랜드 채널의 조회수는 광고 집행으로 부풀려져 있다. 예를 들어 Base44 광고는 조회수 10억에 좋아요가 2,841이다. 그래서 조회수나 좋아요 비율로 템플릿의 성과 순위를 매기지 않았다.
-- 표본이 36개라서 "몇 개 중 몇 개"는 경향일 뿐이다.
+- TikTok은 좋아요 순으로 뽑았다. 그래서 잘 된 영상 쪽으로 치우쳐 있다. 좋아요 비율은 YouTube 브랜드 영상보다 자연스럽지만, 이것도 템플릿의 성과 순위로 쓰지 않았다.
+- 표본이 작아서 "몇 개 중 몇 개"는 경향일 뿐이다.
 
-## 영상별 분류
+## 영상별 분류: YouTube
 
 | 템플릿 | 채널 | 제목 | 길이 | 조회수 | 좋아요 | 대사 |
 |---|---|---|---|---|---|---|
@@ -66,3 +85,32 @@
 | ⑥ 이야기형 | Base44 | [Introducing Base44’s Big Game Full Ad “It’s App…](https://www.youtube.com/watch?v=kLdaIxDM-_Y) | 55초 | 1,036,416,974 | 2,841 | 있음 |
 | ⑥ 이야기형 | Base44 | [Your ideas, your apps—Base44](https://www.youtube.com/watch?v=oIcP3BOvyeY) | 56초 | 726,969,699 | 920 | 있음 |
 | ⑥ 이야기형 | 김망상 | [바이브코딩으로 오버워치 만들 수 있을까? (1시간 걸렸어요)](https://www.youtube.com/watch?v=X1cJeubdxEM) | 40초 | 14,732 | 90 | 없음 |
+
+## 영상별 분류: TikTok
+
+| 템플릿 | 계정 | 첫 문구 (설명란) | 길이 | 조회수 | 좋아요 |
+|---|---|---|---|---|---|
+| ④ 소식 브리핑형 | @madimugc444 | [I wish I found this sooner 😫](https://www.tiktok.com/@madimugc444/video/7654996077086510349) | 42초 | 29,357,735 | 957,188 |
+| ④ 소식 브리핑형 | @kirkyuhnke | [Adobe Creative Suite has just been duplicate](https://www.tiktok.com/@kirkyuhnke/video/7694791889995762974) | 66초 | 7,946,557 | 748,808 |
+| ④ 소식 브리핑형 | @zackshutt | [ZeroHook is a new open-source Windows tool t](https://www.tiktok.com/@zackshutt/video/7717370059882007839) | 82초 | 906,661 | 98,178 |
+| ④ 소식 브리핑형 | @jackroberts____ | [Ten months of private Claude Code tuning jus](https://www.tiktok.com/@jackroberts____/video/7686206219912088865) | 40초 | 1,074,534 | 73,729 |
+| ④ 소식 브리핑형 | @zackshutt | [optimizerDuck is a free, open-source Windows](https://www.tiktok.com/@zackshutt/video/7713727009096092959) | 68초 | 717,386 | 70,635 |
+| ④ 소식 브리핑형 | @ai.amirtech | [Claude Can Now Act Like an AI Trading Desk. ](https://www.tiktok.com/@ai.amirtech/video/7708618905396268302) | 52초 | 957,242 | 61,880 |
+| ④ 소식 브리핑형 | @benkimball.ai | [This FREE AI Tool Turns YouTube Tutorials In](https://www.tiktok.com/@benkimball.ai/video/7712346103240248606) | 57초 | 573,527 | 61,367 |
+| ④ 소식 브리핑형 | @zackshutt | [Free Game Claimer is a free, open-source bro](https://www.tiktok.com/@zackshutt/video/7721018563779169567) | 72초 | 554,406 | 51,232 |
+| ④ 소식 브리핑형 | @chase_ai_ | [Craft Anything hit 35,000 GitHub stars in tw](https://www.tiktok.com/@chase_ai_/video/7709591746564427022) | 42초 | 524,940 | 40,882 |
+| ⑦ 리스트형 | @maverickgpt | [Best Ai tools in 2026](https://www.tiktok.com/@maverickgpt/video/7646676174059392286) | 28초 | 3,863,970 | 211,804 |
+| ⑦ 리스트형 | @sebintel | [Upgrade Claude Code with powerful plugins fo](https://www.tiktok.com/@sebintel/video/7695752696350903574) | 66초 | 1,503,599 | 102,779 |
+| ⑦ 리스트형 | @chase_ai_ | [link in bio to get my claude code masterclas](https://www.tiktok.com/@chase_ai_/video/7709023510118632718) | 81초 | 926,860 | 85,702 |
+| ⑦ 리스트형 | @ai.with.andrew | [Claude Code plugins help beat token limits w](https://www.tiktok.com/@ai.with.andrew/video/7712249063785254165) | 65초 | 1,087,927 | 76,304 |
+| ⑦ 리스트형 | @crystalchavis | [my top 5 free apps that have helped me get m](https://www.tiktok.com/@crystalchavis/video/7616104685421808926) | 61초 | 863,171 | 56,033 |
+| ⑦ 리스트형 | @nocode.joshua | [Claude can now make a cartoon, a 3D jet engi](https://www.tiktok.com/@nocode.joshua/video/7719625750252702996) | 72초 | 485,484 | 36,955 |
+| ⑧ 메이커 이야기형 | @lihfolk | [I built a 40GB+ Obsidian Vault for Roblox de](https://www.tiktok.com/@lihfolk/video/7701541453754862861) | 82초 | 1,108,806 | 87,974 |
+| ⑧ 메이커 이야기형 | @engineergirlfriend | [thank you everyone for the love and support ](https://www.tiktok.com/@engineergirlfriend/video/7270209708282252590) | 43초 | 736,004 | 77,059 |
+| ⑧ 메이커 이야기형 | @mason.carousel | [Just launched a new app as a solo developer.](https://www.tiktok.com/@mason.carousel/video/7637153325175049479) | 69초 | 217,353 | 33,282 |
+| ⑥ 이야기형 | @whatif.sim | [How to make viral 3D videos with Claude Code](https://www.tiktok.com/@whatif.sim/video/7701790220236131597) | 63초 | 2,169,716 | 159,423 |
+| ⑥ 이야기형 | @sophia.designsthings | [i thought this was a scam but apparently not](https://www.tiktok.com/@sophia.designsthings/video/7661119222595996958) | 74초 | 679,075 | 52,266 |
+| ⑥ 이야기형 | @daniel.corey1001 | [I gave an AI agent $200 and a 30 day directi](https://www.tiktok.com/@daniel.corey1001/video/7620561059778284831) | 58초 | 1,289,189 | 49,429 |
+| ③ 따라하기형 | @wchan28 | [1. Watermark remover: https://github.com/gui](https://www.tiktok.com/@wchan28/video/7710083096259038477) | 35초 | 762,968 | 55,654 |
+| ③ 따라하기형 | @ai.with.ni | [Everyone talks about vibe coding but nobody ](https://www.tiktok.com/@ai.with.ni/video/7609623318043380999) | 63초 | 1,260,626 | 51,563 |
+| ② 작업 시연형 | @mattupham | [Claude can now build custom iPhone Home Scre](https://www.tiktok.com/@mattupham/video/7720387714440269087) | 40초 | 1,199,763 | 70,283 |
