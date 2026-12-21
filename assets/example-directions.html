@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>에이전트 파일럿 · 방향 시안 3안</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=JetBrains+Mono:wght@400;600&family=Noto+Serif+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Pretendard Variable',Pretendard,system-ui,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased;background:#111}
+h1,h2,p{margin:0}
+.pick{position:sticky;top:0;z-index:30;background:#111;color:#fff;display:flex;gap:6px;align-items:center;padding:10px 20px;font-size:14px}
+.pick b{font-weight:600;margin-right:14px}
+.pick a{color:#bbb;text-decoration:none;padding:7px 12px;border-radius:6px}
+.pick a:hover{background:#222;color:#fff}
+.tag{position:absolute;bottom:18px;right:20px;font-family:'JetBrains Mono',monospace;font-size:12px;padding:6px 10px;border-radius:4px;background:rgba(0,0,0,.75);color:#fff;z-index:5}
+section.dir{position:relative;min-height:820px;overflow:hidden;scroll-margin-top:44px}
+
+/* ===== A. 관제탑 실물감 ===== */
+.a{background:#ECE6D9;color:#1C1B18;padding:0 56px}
+.a .top{display:flex;justify-content:space-between;align-items:center;height:72px;border-bottom:2px solid #1C1B18;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.02em}
+.a .top .logo{display:flex;align-items:center;gap:10px;font-family:'Pretendard Variable';font-weight:700;font-size:17px;letter-spacing:-.01em}
+.a .top .logo i{width:22px;height:22px;background:#FF4F00;clip-path:polygon(0 0,100% 50%,0 100%,22% 50%)}
+.a .grid{display:grid;grid-template-columns:1fr 560px;gap:56px;padding:64px 0 0;position:relative;z-index:2}
+.a .rwy{position:absolute;right:-30px;bottom:-90px;font-family:'Big Shoulders Stencil Display';font-weight:900;font-size:520px;line-height:1;color:#1C1B18;opacity:.06;z-index:1;pointer-events:none}
+.a .kicker{font-family:'JetBrains Mono',monospace;font-size:13px;display:flex;gap:10px;align-items:center}
+.a .kicker span{background:#1C1B18;color:#ECE6D9;padding:4px 8px}
+.a h1{font-size:96px;line-height:1.02;font-weight:800;letter-spacing:-.045em;margin-top:28px}
+.a h1 em{font-style:normal;color:#FF4F00}
+.a .sub{font-size:20px;line-height:1.6;margin-top:28px;max-width:500px;color:#45423B}
+.a .cta{display:flex;gap:0;margin-top:40px}
+.a .cta a{display:inline-flex;align-items:center;height:56px;padding:0 26px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid #1C1B18}
+.a .cta .go{background:#FF4F00;color:#1C1B18;border-color:#1C1B18}
+.a .cta .gh{color:#1C1B18;border-left:0}
+.a .board{display:flex;flex-direction:column;gap:10px}
+.a .board .hd{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:12px;padding:0 2px 4px;color:#6A665C}
+.a .strip{display:grid;grid-template-columns:18px 120px 1fr 132px;align-items:stretch;background:#FBF8F1;border:1.5px solid #1C1B18;height:78px;position:relative}
+.a .strip .hold{background:#3B6EA8}
+.a .strip .hold.y{background:#E8B931}
+.a .strip .hold.o{background:#FF4F00}
+.a .strip .cs{border-right:1.5px solid #1C1B18;display:flex;flex-direction:column;justify-content:center;padding:0 14px}
+.a .strip .cs b{font-family:'Big Shoulders Stencil Display';font-weight:900;font-size:34px;line-height:1;letter-spacing:.02em}
+.a .strip .cs small{font-family:'JetBrains Mono',monospace;font-size:11px;color:#6A665C;margin-top:2px}
+.a .strip .rt{display:flex;flex-direction:column;justify-content:center;padding:0 16px;border-right:1.5px dashed #9C978A}
+.a .strip .rt b{font-size:18px;font-weight:700}
+.a .strip .rt small{font-family:'JetBrains Mono',monospace;font-size:11px;color:#6A665C;margin-top:3px}
+.a .strip .st{display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600}
+.a .stamp{border:2px solid #FF4F00;color:#FF4F00;padding:6px 10px;transform:rotate(-5deg);letter-spacing:.04em}
+.a .marks{position:absolute;left:56px;right:56px;bottom:0;height:46px;display:flex;gap:22px;z-index:2}
+.a .marks i{flex:1;background:#1C1B18;opacity:.9}
+.a .foot{position:absolute;left:56px;bottom:66px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#6A665C;z-index:2}
+
+/* ===== B. 에디토리얼 ===== */
+.b{background:#FAF9F5;color:#121212;padding:0 72px;font-family:'Noto Serif KR',serif}
+.b .mast{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;padding-top:34px;padding-bottom:14px;border-bottom:1px solid #121212;font-family:'Pretendard Variable';font-size:13px;color:#555}
+.b .mast .name{font-family:'Noto Serif KR';font-weight:900;font-size:30px;color:#121212;letter-spacing:-.02em}
+.b .mast .r{text-align:right}
+.b .rule2{height:4px;border-bottom:1px solid #121212}
+.b .body{display:grid;grid-template-columns:1.35fr 1fr;gap:64px;padding-top:56px}
+.b h1{font-weight:900;font-size:132px;line-height:1.04;letter-spacing:-.05em}
+.b h1 span{display:block;color:#1F3BFF}
+.b .dek{font-size:22px;line-height:1.7;margin-top:36px;max-width:620px;color:#2A2A2A}
+.b .side{border-left:1px solid #121212;padding-left:36px;display:flex;flex-direction:column;gap:28px}
+.b .side .q{font-size:30px;line-height:1.45;font-weight:700;letter-spacing:-.02em}
+.b .side .q::before{content:"“";display:block;font-size:72px;line-height:.6;color:#1F3BFF}
+.b .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;font-size:15px;line-height:1.75;color:#333}
+.b .cols h3{font-family:'Pretendard Variable';font-size:12px;font-weight:600;color:#121212;margin:0 0 6px;letter-spacing:.02em}
+.b .figs{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid #121212}
+.b .figs div{padding:20px 24px 0 0}
+.b .figs big{display:block;font-size:64px;font-weight:900;letter-spacing:-.04em;line-height:1}
+.b .figs sup{font-size:16px;color:#1F3BFF;margin-left:4px}
+.b .figs p{font-family:'Pretendard Variable';font-size:14px;color:#555;margin-top:8px}
+.b .cta{margin-top:36px;font-family:'Pretendard Variable';font-size:16px;font-weight:600}
+.b .cta a{color:#121212;text-decoration:none;border-bottom:2px solid #1F3BFF;padding-bottom:3px;margin-right:28px}
+
+/* ===== C. 밝은 소비자 앱 톤 ===== */
+.c{background:#F2F4F6;color:#191F28;padding:0 56px;text-align:center}
+.c .top{display:flex;justify-content:space-between;align-items:center;height:76px;text-align:left}
+.c .top .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.c .top .logo i{width:28px;height:28px;border-radius:9px;background:#3182F6;display:grid;place-items:center}
+.c .top .logo i::after{content:"";width:10px;height:10px;border-radius:50%;background:#fff}
+.c .top a{background:#3182F6;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 18px;border-radius:12px}
+.c h1{font-size:76px;line-height:1.2;font-weight:800;letter-spacing:-.04em;margin-top:56px}
+.c h1 span{color:#3182F6}
+.c .sub{font-size:22px;line-height:1.6;color:#4E5968;margin-top:22px}
+.c .stage{position:relative;width:760px;height:430px;margin:48px auto 0}
+.c .phone{position:absolute;left:50%;top:0;transform:translateX(-50%);width:300px;height:520px;background:#fff;border-radius:44px;box-shadow:0 30px 60px -30px rgba(25,31,40,.35);padding:28px 22px;text-align:left}
+.c .phone .t{font-size:13px;color:#8B95A1;font-weight:600}
+.c .phone h2{font-size:24px;font-weight:800;letter-spacing:-.03em;margin-top:6px;line-height:1.35}
+.c .wl{margin-top:18px;display:flex;flex-direction:column;gap:10px}
+.c .w{background:#F2F4F6;border-radius:16px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.c .w b{font-size:17px;font-weight:700}
+.c .w span{font-size:14px;color:#4E5968}
+.c .w.new{background:#E8F3FF}
+.c .w.new span{color:#3182F6;font-weight:600}
+.c .chip{position:absolute;background:#fff;border-radius:20px;padding:16px 20px;box-shadow:0 16px 40px -20px rgba(25,31,40,.3);text-align:left}
+.c .chip small{display:block;font-size:13px;color:#8B95A1;font-weight:600}
+.c .chip b{display:block;font-size:26px;font-weight:800;letter-spacing:-.03em;margin-top:2px}
+.c .chip b em{font-style:normal;color:#3182F6}
+.c .c1{left:0;top:70px}
+.c .c2{right:0;top:30px}
+.c .c3{right:20px;top:210px;display:flex;gap:12px;align-items:center}
+.c .c3 .av{width:40px;height:40px;border-radius:12px;background:#191F28;color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+.c .fade{position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,#F2F4F6);z-index:3}
+</style>
+</head>
+<body>
+
+<nav class="pick"><b>방향 시안</b><a href="#A">A · 관제탑 실물감</a><a href="#B">B · 에디토리얼</a><a href="#C">C · 밝은 앱 톤</a></nav>
+
+<!-- A -->
+<section class="dir a" id="A">
+  <span class="tag">A · 관제탑 실물감</span>
+  <div class="top">
+    <span class="logo"><i></i>에이전트 파일럿</span>
+    <span>문서 · GitHub · 시작하기</span>
+  </div>
+  <div class="rwy" aria-hidden="true">27</div>
+  <div class="grid">
+    <div>
+      <div class="kicker"><span>오픈소스</span>에이전트 하우징 · v0</div>
+      <h1>스킬 다음은<br><em>앱</em>입니다</h1>
+      <p class="sub">당신이 만든 앱에 사용자 본인의 Claude Code가 탑승해 일합니다. API 비용도, 서버도 없이.</p>
+      <div class="cta"><a class="go" href="#A">시작하기 →</a><a class="gh" href="#A">GitHub</a></div>
+    </div>
+    <div class="board" aria-label="비행 진행 스트립 보드">
+      <div class="hd"><span>관제 보드 · 내 컴퓨터</span><span>12:41 KST</span></div>
+      <div class="strip"><div class="hold"></div><div class="cs"><b>PLT 01</b><small>CLAUDE</small></div><div class="rt"><b>단어장 앱</b><small>카드 9장 채우는 중</small></div><div class="st">비행 중</div></div>
+      <div class="strip"><div class="hold o"></div><div class="cs"><b>PLT 02</b><small>CODEX</small></div><div class="rt"><b>리서치 봇</b><small>노트 3개 수정 요청</small></div><div class="st"><span class="stamp">허가 요청</span></div></div>
+      <div class="strip"><div class="hold y"></div><div class="cs"><b>PLT 03</b><small>CLAUDE</small></div><div class="rt"><b>Maestro</b><small>다음 작업 대기</small></div><div class="st">대기</div></div>
+      <div class="strip"><div class="hold"></div><div class="cs"><b>PLT 04</b><small>PI</small></div><div class="rt"><b>일정 봇</b><small>내일 07:00 출발</small></div><div class="st">예정</div></div>
+    </div>
+  </div>
+  <p class="foot">₩0 API 비용 · 0대 서버 · 허가는 폰으로</p>
+  <div class="marks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+
+<!-- B -->
+<section class="dir b" id="B">
+  <span class="tag">B · 에디토리얼</span>
+  <div class="mast">
+    <span>제1호 · 2026년 12월</span>
+    <span class="name">에이전트 파일럿</span>
+    <span class="r">만드는 사람을 위한 오픈소스</span>
+  </div>
+  <div class="rule2"></div>
+  <div class="body">
+    <div>
+      <h1>스킬 다음은,<span>앱.</span></h1>
+      <p class="dek">스킬은 글을 돌려줍니다. 이제 당신이 만든 앱에 사용자 본인의 Claude Code가 탑승해, 화면을 돌려줍니다.</p>
+      <div class="figs">
+        <div><big>₩0<sup>1</sup></big><p>API 비용</p></div>
+        <div><big>0대<sup>2</sup></big><p>서버</p></div>
+        <div><big>폰<sup>3</sup></big><p>허가와 알림</p></div>
+      </div>
+      <div class="cta"><a href="#B">시작하기</a><a href="#B">GitHub에서 읽기</a></div>
+    </div>
+    <aside class="side">
+      <p class="q">에이전트가 도구를 부르던 시대에서, 도구가 에이전트를 맞이하는 시대로.</p>
+      <div class="cols">
+        <div><h3>1 · 비용</h3>사용자가 이미 내는 구독으로 돕니다. 청구서는 만드는 사람에게 오지 않습니다.</div>
+        <div><h3>2 · 자리</h3>에이전트는 사용자 컴퓨터를 떠나지 않습니다. 띄울 서버가 없습니다.</div>
+        <div><h3>3 · 사람</h3>앱을 닫아도 에이전트는 기다리고, 허가가 필요하면 폰을 두드립니다.</div>
+        <div><h3>원칙</h3>로그인 정보는 읽지 않습니다. 주인의 요청만 받습니다.</div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- C -->
+<section class="dir c" id="C">
+  <span class="tag">C · 밝은 앱 톤</span>
+  <div class="top">
+    <span class="logo"><i></i>에이전트 파일럿</span>
+    <a href="#C">시작하기</a>
+  </div>
+  <h1>내 스킬,<br><span>이제 앱으로</span> 만들어요</h1>
+  <p class="sub">사용자의 Claude Code가 내 앱에 탑승해요. API 비용 없이, 서버 없이.</p>
+  <div class="stage">
+    <div class="chip c1"><small>API 비용</small><b><em>0</em>원</b></div>
+    <div class="chip c2"><small>필요한 서버</small><b><em>0</em>대</b></div>
+    <div class="chip c3"><span class="av">AI</span><span><small>리서치 봇</small><b style="font-size:17px">허가해 주세요</b></span></div>
+    <div class="phone">
+      <span class="t">단어장 · 오늘</span>
+      <h2>오늘 읽은 글에서<br>단어 9개를 찾았어요</h2>
+      <div class="wl">
+        <div class="w"><b>frugal</b><span>검소한</span></div>
+        <div class="w"><b>headwind</b><span>역풍</span></div>
+        <div class="w"><b>stagnate</b><span>정체되다</span></div>
+        <div class="w new"><b>lucrative</b><span>채우는 중</span></div>
+      </div>
+    </div>
+    <div class="fade"></div>
+  </div>
+</section>
+
+</body>
+</html>
