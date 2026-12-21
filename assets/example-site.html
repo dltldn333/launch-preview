@@ -178,6 +178,17 @@ h1,h2{letter-spacing:-.035em;text-wrap:balance}
 .grp li span{font-size:14px;color:var(--mute);text-align:right}
 @media (max-width:960px){.docs{grid-template-columns:1fr;gap:0}.dnav{display:none}.grp ul{grid-template-columns:1fr}}
 
+/* usage flow in docs */
+.ph{font-family:var(--mono);font-size:12px;font-weight:400;color:var(--mute);margin-left:6px}
+.fg{font-size:14px;font-weight:700;color:var(--sub);margin-top:20px}
+.uflow{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.uflow li{display:flex;gap:14px;align-items:flex-start;justify-content:flex-start;border-bottom:0;text-align:left;background:var(--bg);border-radius:14px;padding:14px 16px}
+.uflow li.gap{background:transparent;border:1.5px dashed #C9CFD6}
+.uflow .sn{flex:none;text-align:center;color:var(--ink);width:28px;height:28px;border-radius:8px;background:#fff;display:grid;place-items:center;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+.uflow .sd{font-size:16px;font-weight:700}
+.uflow .sd code{font-family:var(--mono);font-size:13px;background:#fff;border-radius:6px;padding:2px 6px;font-weight:400;margin-left:4px}
+.uflow .ss{font-size:14px;color:var(--sub);margin-top:4px}
+
 /* card bits */
 .cbody{display:flex;flex-direction:column;gap:20px}
 .cb{display:inline-block;background:var(--blue);color:#fff;border-radius:14px 14px 4px 14px;padding:7px 12px;font-family:var(--mono);font-size:12px;margin-bottom:10px}
@@ -469,35 +480,55 @@ h1,h2{letter-spacing:-.035em;text-wrap:balance}
 <div class="view view-docs">
 <div class="docs">
 <aside class="dnav" aria-label="문서 목차">
+  <a href="#g-flow"><b>사용 흐름</b><span>가상</span></a>
   <a href="#g-start"><b>시작하기</b><span>3</span></a>
   <a href="#g-concept"><b>핵심 개념</b><span>5</span></a>
-  <a href="#g-guide"><b>가이드</b><span>7</span></a>
+  <a href="#g-guide"><b>가이드</b><span>6</span></a>
   <a href="#g-ref"><b>레퍼런스</b><span>6</span></a>
   <a href="#g-policy"><b>정책과 보안</b><span>3</span></a>
-  <a href="#g-ex"><b>예제</b><span>3</span></a>
   <a href="#g-etc"><b>그 밖</b><span>3</span></a>
 </aside>
 
 <article class="dbody">
-  <h1>문서 구조</h1>
-  <p class="dsub">앱을 만드는 개발자용 · 30쪽 · 모두 작성 전</p>
+  <h1>문서</h1>
+  <p class="dsub">개발자용 · 26쪽 · 모두 작성 전</p>
+
+  <section class="grp" id="g-flow">
+    <h2>사용 흐름 <span class="ph">가상 · 명령과 화면 문구는 자리표시</span></h2>
+    <p class="fg">만드는 사람</p>
+    <ol class="uflow">
+      <li><span class="sn">1</span><div><p class="sd">설치해요 <code>npm install agent-pilot</code></p></div></li>
+      <li><span class="sn">2</span><div><p class="sd">앱 코드에 한 줄 넣어요 <code>pilot.connect()</code></p></div></li>
+      <li><span class="sn">3</span><div><p class="sd">버튼마다 시킬 일을 적어요 <code>pilot.run("받은 파일 정리해 줘")</code></p></div></li>
+      <li><span class="sn">4</span><div><p class="sd">매일 할 일은 시간을 정해 둬요 <code>pilot.schedule("매일 9:00", …)</code></p><p class="ss">앱을 닫아 둬도 그 시간에 시작해요.</p></div></li>
+      <li class="gap"><span class="sn">5</span><div><p class="sd">앱을 배포해요</p><p class="ss">빈칸: 받는 사람 컴퓨터에 에이전트 파일럿이 없으면 어떻게 되는지 아직 몰라요.</p></div></li>
+    </ol>
+    <p class="fg">쓰는 사람</p>
+    <ol class="uflow">
+      <li><span class="sn">6</span><div><p class="sd">앱을 열면 “Claude Code 연결됨”이 떠요</p><p class="ss">구독한 에이전트가 없으면 “구독한 에이전트가 없어요”가 뜨고, 앱을 쓸 수 없어요.</p></div></li>
+      <li><span class="sn">7</span><div><p class="sd">버튼을 누르면 잠시 뒤 결과가 떠요</p></div></li>
+      <li><span class="sn">8</span><div><p class="sd">파일을 바꿀 때는 먼저 물어봐요</p><p class="ss">앱이나 폰에서 허락해야 바꿔요.</p></div></li>
+      <li><span class="sn">9</span><div><p class="sd">앱을 닫아도 에이전트는 일해요</p><p class="ss">컴퓨터를 끄면 멈춰요.</p></div></li>
+      <li><span class="sn">10</span><div><p class="sd">다시 열면 그동안 한 일이 보여요</p></div></li>
+    </ol>
+  </section>
 
   <section class="grp" id="g-start">
     <h2>시작하기</h2>
     <ul>
-      <li><b>개요</b><span>무엇이고 무엇이 아닌지</span></li>
-      <li><b>빠른 시작</b><span>5분 안에 첫 탑승</span></li>
-      <li><b>요구 사항</b><span>OS, Node, 지원 에이전트</span></li>
+      <li><b>에이전트 파일럿 소개</b><span>할 수 있는 것과 없는 것</span></li>
+      <li><b>빠른 시작</b><span>5분 만에 첫 연결</span></li>
+      <li><b>필요한 것</b><span>OS, Node, 지원 에이전트</span></li>
     </ul>
   </section>
 
   <section class="grp" id="g-concept">
     <h2>핵심 개념</h2>
     <ul>
-      <li><b>앱 · 파일럿 · 에이전트</b><span>세 역할과 경계</span></li>
-      <li><b>코어와 확장</b><span>데몬에 남는 것, 확장으로 가는 것</span></li>
-      <li><b>세션</b><span>탑승부터 하차까지의 수명</span></li>
-      <li><b>허가</b><span>요청이 사람에게 닿는 길</span></li>
+      <li><b>앱, 에이전트 파일럿, 에이전트</b><span>누가 무엇을 맡는지</span></li>
+      <li><b>코어와 확장</b><span>데몬에 두는 것과 확장으로 빼는 것</span></li>
+      <li><b>세션</b><span>에이전트가 일을 시작해서 끝낼 때까지</span></li>
+      <li><b>허가</b><span>에이전트가 묻고 사람이 답하는 방식</span></li>
       <li><b>연결</b><span>로컬, LAN, VPN, 릴레이</span></li>
     </ul>
   </section>
@@ -505,25 +536,24 @@ h1,h2{letter-spacing:-.035em;text-wrap:balance}
   <section class="grp" id="g-guide">
     <h2>가이드</h2>
     <ul>
-      <li><b>첫 앱 만들기</b><span>단어장을 처음부터</span></li>
-      <li><b>에이전트 탑승시키기</b><span>고르기, 작업 폴더, 없을 때</span></li>
+      <li><b>첫 앱 만들기</b><span>버튼 하나짜리 앱</span></li>
       <li><b>결과 받기</b><span>스트리밍, JSON, 파일</span></li>
-      <li><b>허가 요청 처리</b><span>앱 안에서, 폰에서</span></li>
-      <li><b>확장 만들기</b><span>앱이 꺼져도 도는 일</span></li>
+      <li><b>허가 요청 받기</b><span>앱에서, 폰에서</span></li>
+      <li><b>확장 만들기</b><span>앱을 닫아도 도는 일</span></li>
       <li><b>폰 연결</b><span>페어링과 알림</span></li>
-      <li><b>사용자에게 배포</b><span>파일럿이 없는 컴퓨터에 설치</span></li>
+      <li><b>배포</b><span>에이전트 파일럿이 없는 컴퓨터</span></li>
     </ul>
   </section>
 
   <section class="grp" id="g-ref">
     <h2>레퍼런스</h2>
     <ul>
-      <li><b>SDK</b><span>JS · Python</span></li>
+      <li><b>SDK</b><span>JS, Python</span></li>
       <li><b>CLI</b><span>pilot 명령 전체</span></li>
       <li><b>매니페스트</b><span>pilot.json 필드</span></li>
-      <li><b>권한</b><span>목록과 범위</span></li>
+      <li><b>권한</b><span>종류와 범위</span></li>
       <li><b>이벤트</b><span>output, approval, exit …</span></li>
-      <li><b>오류 코드</b><span>원인과 대처</span></li>
+      <li><b>오류 코드</b><span>원인과 해결</span></li>
     </ul>
   </section>
 
@@ -532,16 +562,7 @@ h1,h2{letter-spacing:-.035em;text-wrap:balance}
     <ul>
       <li><b>지키는 선</b><span>토큰, 공식 CLI, 주인 요청만</span></li>
       <li><b>인증</b><span>연결 토큰과 페어링</span></li>
-      <li><b>데이터가 머무는 곳</b><span>기록, 로그, 보관 기간</span></li>
-    </ul>
-  </section>
-
-  <section class="grp" id="g-ex">
-    <h2>예제</h2>
-    <ul>
-      <li><b>단어장</b><span>읽은 글에서 단어 카드</span></li>
-      <li><b>리서치 봇</b><span>노트 정리, 허가 흐름</span></li>
-      <li><b>Maestro</b><span>여러 에이전트를 지휘하는 앱</span></li>
+      <li><b>데이터 보관</b><span>무엇을 어디에 얼마나</span></li>
     </ul>
   </section>
 
@@ -549,7 +570,7 @@ h1,h2{letter-spacing:-.035em;text-wrap:balance}
     <h2>그 밖</h2>
     <ul>
       <li><b>변경 기록</b><span>버전별 바뀐 점</span></li>
-      <li><b>자주 묻는 질문</b><span></span></li>
+      <li><b>자주 묻는 질문</b><span>설치, 요금, 약관</span></li>
       <li><b>기여하기</b><span>저장소, 이슈, 확장 공유</span></li>
     </ul>
   </section>
