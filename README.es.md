@@ -57,3 +57,7 @@ Antes de crear la página, te enseña varios conceptos y paletas de color para q
 - `assets/example-directions.html`: un ejemplo para comparar estilos (en coreano)
 
 La skill y los documentos de referencia están escritos en inglés.
+
+## Licencia
+
+[MIT](LICENSE). Las reglas de diseño de `references/landing-design.md` adaptadas de [unslop](https://x.com/heydamir), de Damir Sokolovsky, siguen bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), así que conserva la atribución.

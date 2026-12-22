@@ -57,3 +57,7 @@ git clone https://github.com/dltldn333/launch-preview "$HOME\.claude\skills\laun
 - `assets/example-directions.html`：对比设计风格的示例（韩语）
 
 技能正文和参考文档用英语编写。
+
+## 许可证
+
+[MIT](LICENSE)。`references/landing-design.md` 中改编自 Damir Sokolovsky 的 [unslop](https://x.com/heydamir) 的设计规则仍适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，请保留出处。

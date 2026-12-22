@@ -57,3 +57,7 @@ Claude Codeでアイデアを伝えて、リリース後の姿を見せてほし
 - `assets/example-directions.html`: デザインの方向性を比べる例（韓国語）
 
 スキル本体と参考資料は英語で書かれています。
+
+## ライセンス
+
+[MIT](LICENSE)です。`references/landing-design.md`のうち、Damir Sokolovskyの[unslop](https://x.com/heydamir)をもとにしたデザインのルールには[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)が適用されるので、出典の表示を残してください。

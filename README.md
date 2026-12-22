@@ -55,3 +55,7 @@ Before building the page, it shows a few concepts and color palettes and asks yo
 - `references/docs-landing-tools.md`, `references/docs-landing/`: the 100 tools and the notes on each (notes in Korean)
 - `assets/example-site.html`: a finished example with three tabs (in Korean)
 - `assets/example-directions.html`: an example of comparing style directions (in Korean)
+
+## License
+
+[MIT](LICENSE). The design rules adapted from [unslop](https://x.com/heydamir) by Damir Sokolovsky in `references/landing-design.md` stay under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so keep that credit.

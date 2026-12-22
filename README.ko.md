@@ -57,3 +57,7 @@ Claude Code에서 아이디어를 말하고 출시 모습을 보여 달라고 �
 - `assets/example-directions.html`: 스타일 방향을 견주는 예시 (한국어)
 
 스킬 본문과 참고 문서는 영어로 쓰여 있습니다.
+
+## 라이선스
+
+[MIT](LICENSE)입니다. `references/landing-design.md`에서 Damir Sokolovsky의 [unslop](https://x.com/heydamir)을 고쳐 쓴 디자인 규칙은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)을 따르니 출처 표시를 남겨 주세요.
