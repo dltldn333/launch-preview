@@ -26,5 +26,6 @@ git clone https://github.com/dltldn333/launch-preview "$HOME\.claude\skills\laun
 - `references/shorts-analysis.md`: 분석 방법과 영상별 분류
 - `references/docs-landing-analysis.md`: 도구 100개의 문서와 상세페이지를 견준 결과. 기능 고르기, 배치와 그림, 소구 포인트와 차밍 포인트 잡는 규칙
 - `references/docs-landing-tools.md`, `references/docs-landing/`: 그 100개의 목록과 도구마다의 분석표
+- `references/landing-design.md`: 상세페이지 디자인 규칙 (일부는 unslop, CC BY 4.0)
 - `assets/example-site.html`: 완성 예시 (세 탭)
 - `assets/example-directions.html`: 스타일 방향 시안 예시
