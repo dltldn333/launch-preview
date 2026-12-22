@@ -24,5 +24,7 @@ git clone https://github.com/dltldn333/launch-preview "$HOME\.claude\skills\laun
 - `references/conti-format.md`: 프리셋 여덟 개 배치, 콘티 화면 규칙과 대본 규칙
 - `references/flow-templates.md`: 숏폼 흐름 템플릿 여덟 가지 (실제 도구·앱 소개 숏폼 60개 분석: YouTube 36개, TikTok 24개)
 - `references/shorts-analysis.md`: 분석 방법과 영상별 분류
+- `references/docs-landing-analysis.md`: 도구 100개의 문서와 상세페이지를 견준 결과. 기능 고르기, 배치와 그림, 소구 포인트와 차밍 포인트 잡는 규칙
+- `references/docs-landing-tools.md`, `references/docs-landing/`: 그 100개의 목록과 도구마다의 분석표
 - `assets/example-site.html`: 완성 예시 (세 탭)
 - `assets/example-directions.html`: 스타일 방향 시안 예시
