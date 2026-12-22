@@ -36,6 +36,8 @@ Describe your idea in Claude Code and ask for the launch.
 
 > I want to build an app that splits shared bills from a photo of the receipt. Pretend it already launched and show me.
 
+It starts by asking whether you have reference material such as a logo, a PRD or screenshots. If you do, it works from that. If not, it goes straight on.
+
 Before building the page, it shows a few concepts and color palettes and asks you to choose.
 
 ## What is inside

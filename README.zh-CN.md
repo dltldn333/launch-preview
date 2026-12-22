@@ -36,6 +36,8 @@ git clone https://github.com/dltldn333/launch-preview "$HOME\.claude\skills\laun
 
 > 我想做一个拍小票就能算好 AA 制的应用。假设它已经发布了，做给我看看。
 
+开始时会先问你有没有 Logo、PRD、界面截图之类的参考资料。有就照着来，没有就直接往下做。
+
 制作页面之前，它会先给出几种概念和配色让你选。
 
 ## 目录

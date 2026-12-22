@@ -13,7 +13,8 @@ Every source and every question sits inside the premise that this product has al
 - Ask instead: "if this were a launched product, what would work, and what would people who tried it say?"
 - A gap is not "not built yet". It is "cannot be said even if we pretend it launched". For example, the one sentence does not hold up, or the difference next to a competitor cannot be stated.
 - One product launched. Things other people made with it (example apps, customer cases, integration partners) do not exist unless the user says so. Fill scenes and results with what the product itself does. The same holds for the storyboards and the landing page. Do not fill an empty C4 with an example app.
-- So before drawing out sources, settle the layer being introduced in one line and write it at the top of `sources.md`.
+- So before drawing out sources, settle the layer being introduced in one line and write it at the top of `sources.md`, next to the list of reference material the user gave (step 1 in `SKILL.md`).
+- Fill sources from that material first and note the file each came from. If a PRD describes a feature as planned, write it as launched. If it says a feature was dropped, leave it out.
 
 ## The sources
 

@@ -36,6 +36,8 @@ Cuenta tu idea en Claude Code y pide ver el lanzamiento.
 
 > Quiero hacer una app que divida la cuenta a partir de una foto del ticket. Haz como si ya se hubiera lanzado y enséñamela.
 
+Lo primero que hace es preguntarte si tienes material de referencia: un logo, un PRD, capturas de pantalla. Si lo tienes, trabaja a partir de él; si no, sigue adelante.
+
 Antes de crear la página, te enseña varios conceptos y paletas de color para que elijas.
 
 ## Contenido

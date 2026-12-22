@@ -56,7 +56,7 @@ Write these for each concept candidate. Record the chosen one under "Design dire
 - **Scenes:** the one or two places (three at most) that get the color and the effort. Leave the other sections quiet.
 - **Mark:** one small device only this product has.
 
-If the user has a set brand color or typeface, that comes first.
+If the user has a logo, a set brand color or a typeface, that comes first. Put the logo in the top bar as it is, and check it on both the light ground and the colored scene. If it disappears on one of them, ask for a second version instead of recoloring it.
 
 ## 2. Color
 
