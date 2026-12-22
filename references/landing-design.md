@@ -1,137 +1,138 @@
-# 상세페이지 디자인
+# Landing page design
 
-소스를 뽑은 뒤, 사이트를 만들기 전에 읽는다. 목표는 둘이다. AI가 만든 티를 빼고, 제품 이름을 가려도 이 제품인 줄 알아보게 한다. 깨끗하기만 하고 어느 제품에나 맞는 화면은 실패다. 실제로 토스 파란색(#3182F6)에 둥근 흰 카드로 만든 판이 그래서 다시 그려졌다.
+Read this after drawing out the sources and before building the site. There are two goals: remove the look of something AI made, and make the page recognizable as this product even with the name covered. A screen that is merely clean and would suit any product is a failure. A version in Toss blue (#3182F6) with rounded white cards was redrawn for exactly that reason.
 
-## 먼저 묻기
+## Ask first
 
-컨셉과 색은 만들기 전에 사용자가 고른다. 한 번에 하나씩, 컨셉 다음에 색을 묻는다.
+The user chooses the concept and the colors before anything is built. Ask one at a time, concept first, then color, in the user's language.
 
-### 컨셉 묻기
+### Asking about the concept
 
-1. 제품에서 세계를 여섯쯤 떠올린다. 이름이나 A1의 비유, 쓰는 사람의 하루, 제품이 하는 일의 순서, 오가는 물건에서 하나씩 찾는다.
-2. 서로 가장 먼 서너 개만 남긴다. 색만 다른 것은 같은 컨셉이다. 세계, 그림의 재료, 글자 느낌, 밝기 가운데 셋 이상이 달라야 한다. 하나는 그림 없이 글자만으로 가는 안이어도 좋다.
-3. 후보마다 아래의 "방향 다섯 줄"을 채우고 첫 화면을 만든다. 제목과 버튼은 모두 같은 소스를 쓴다. 문구가 다르면 디자인이 아니라 문구를 고르게 된다.
-4. 한 페이지에 나란히 놓고, 후보마다 이만큼만 적는다.
+1. Think of about six worlds for the product. Take one each from the name or the metaphor in A1, a day in the user's life, the order in which the product works, and the objects that change hands.
+2. Keep only the three or four that are furthest apart. Different colors alone are the same concept. At least three of these must differ: world, material of the pictures, feel of the type, brightness. One of them may be type only, with no pictures.
+3. For each candidate, fill in "The direction in five lines" below and make a first screen. Use the same sources for headline and buttons in all of them. If the copy differs, people choose the copy rather than the design.
+4. Put them side by side on one page, with only this much text for each.
 
 ```
-1. [컨셉 이름] (추천)
-그림: [첫 화면에 보이는 것 한 줄]
-느낌: [구체적인 말 두세 개]
-어울리는 까닭: [이 제품이라서 맞는 점 한 줄]
-걸리는 점: [약한 점 한 줄]
+1. [Concept name] (recommended)
+Picture: [what the first screen shows, one line]
+Feel: [two or three concrete words]
+Why it fits: [what makes it right for this product, one line]
+Drawback: [one weak point, one line]
 ```
 
-추천은 하나만 하고 까닭을 말한다. 모두 좋다고 하지 않는다. "깔끔한", "모던한"처럼 어디에나 붙는 이름은 고르는 데 도움이 안 된다. "종이로 오린 하늘", "관제탑 상황판"처럼 눈에 그려지는 이름을 붙인다.
+Recommend only one and say why. Do not call them all good. Names that suit anything, like "clean" or "modern", do not help anyone choose. Use names people can picture, like "a sky above the clouds" or "a control tower board".
 
-### 색 묻기
+### Asking about color
 
-고른 컨셉의 첫 화면은 그대로 두고 팔레트만 바꿔 세 개를 보여 준다. 사진을 쓰는 컨셉이면 색이 사진에서 나오므로, 사진과 색을 한 벌로 묶어 세 벌을 보여 준다. 색 이름만 늘어놓지 않고, 화면에 입힌 모습과 색 조각을 같이 보인다.
+Leave the chosen concept's first screen as it is, change only the palette, and show three. If the concept uses photos, the colors come from the photo, so pair photo and colors and show three pairs. Do not just list color names. Show the colors applied to the screen together with swatches.
 
-| 자리 | 쓰는 곳 |
+| Role | Where it is used |
 |---|---|
-| 바탕 | 조용한 섹션 |
-| 장면 | 히어로와 색을 몰아 주는 섹션 |
-| 글자 | 제목, 버튼 |
-| 옅은 글자 | 설명 |
-| 강조 | 뜻 하나에만. 그 뜻을 한 줄로 적는다 |
+| Ground | Quiet sections |
+| Scene | The hero and the sections that carry the color |
+| Text | Headings, buttons |
+| Faint text | Descriptions |
+| Accent | One meaning only. Write that meaning in one line |
 
-- 세 팔레트는 밝기나 온도가 확실히 달라야 한다. 파랑 셋은 선택지가 아니다.
-- 하나는 그 세계에서 가장 자연스러운 색, 하나는 예상을 벗어난 색으로 한다.
-- 보여 주기 전에 글자 대비를 잰다. 4.5:1이 안 되는 팔레트는 고쳐서 낸다.
-- 유명한 제품의 대표색과 겹치면 그 제품처럼 보인다. 겹치면 말한다.
+- The three palettes must clearly differ in brightness or temperature. Three blues are not a choice.
+- Make one the most natural colors of that world, and one that goes against expectation.
+- Measure text contrast before showing them. Fix any palette below 4.5:1 first.
+- If a palette matches the signature color of a famous product, the page will look like that product. Say so if it does.
 
-### 묻는 방법
+### How to ask
 
-- 화면을 먼저 보여 주고 묻는다. 묻는 도구에 미리보기 칸이 있으면 거기에도 후보를 요약해 넣는다.
-- 질문만 봐도 고를 수 있게 선택지에 이름과 한 줄 설명을 넣는다. 추천을 맨 앞에 둔다.
-- 셋 다 아니라고 하면 무엇이 걸리는지 하나만 묻고, 그것을 뺀 새 후보를 낸다.
+- Show the screens first, then ask. If the asking tool has a preview slot, put a summary of each candidate there too.
+- Put a name and a one-line description in each option, so the question can be answered on its own. The recommendation comes first.
+- If the answer is "none of these", ask just one thing, what bothers them, and come back with new candidates without it.
 
-## 1. 방향 다섯 줄
+## 1. The direction in five lines
 
-컨셉 후보마다 적는다. 고른 것은 `sources.md`의 "디자인 방향"에 색 값과 함께 남긴다. 유행이 아니라 제품이 하는 일에서 뽑는다.
+Write these for each concept candidate. Record the chosen one under "Design direction" in `sources.md` with its color values. Take it from what the product does, not from trends.
 
-- **제품:** 무엇을 누구에게 해 주나. 한 문장.
-- **성격:** 구체적인 말 두세 개. "깔끔한, 모던한, 세련된"은 모든 제품에 맞는 말이라 쓰지 않는다.
-- **세계:** 제품이 사는 장소나 재료. 이름이나 A1의 비유가 있으면 거기서 시작한다. 바탕의 색감, 강조색, 그림이 모두 여기서 나온다.
-- **장면:** 색과 공을 몰아 줄 자리 한두 곳(많아야 셋). 나머지 섹션은 조용하게 둔다.
-- **표식:** 이 제품만의 작은 장치 하나.
+- **Product:** what it does for whom. One sentence.
+- **Character:** two or three concrete words. "Clean, modern, sleek" fit every product, so do not use them.
+- **World:** the place or material the product lives in. If the name or A1 has a metaphor, start there. The tint of the ground, the accent and the pictures all come from here.
+- **Scenes:** the one or two places (three at most) that get the color and the effort. Leave the other sections quiet.
+- **Mark:** one small device only this product has.
 
-사용자가 정한 브랜드 색이나 글꼴이 있으면 그것이 먼저다.
+If the user has a set brand color or typeface, that comes first.
 
-## 2. 색
+## 2. Color
 
-- 바탕, 선, 글자는 세계의 색감이 살짝 도는 무채색 한 벌로 맞춘다. 글자는 진한 것, 중간, 옅은 것 셋이면 된다.
-- 강조색은 하나고, **뜻도 하나**다. 층이 있는 제품이면 우리 제품의 자리에만 쓴다. 버튼, 링크, 숫자에까지 쓰면 뜻이 사라진다. 그런 곳은 진한 글자색으로 한다.
-- 색이 여럿 필요하면 장면 안에서만 쓴다.
-- 글자와 바탕의 대비는 4.5:1을 넘긴다. 흰 글자를 얹은 강조색 버튼, 옅은 회색 설명 글을 꼭 재 본다.
-- 색이 번지는 배경, 글자 그라데이션, 빛나는 그림자, 흐릿한 색 얼룩은 쓰지 않는다.
-- 바탕은 하나로 가다가 장면에서만 뒤집는다.
+- Ground, lines and text share one set of neutrals with a slight tint of the world. Three levels of text are enough: dark, medium, faint.
+- There is one accent, and it has **one meaning**. For a product in a stack, use it only where our product sits. Spread over buttons, links and numbers, it stops meaning anything. Use the dark text color there.
+- If you need several colors, keep them inside a scene.
+- Text contrast exceeds 4.5:1. Always measure white text on an accent button and faint gray descriptions.
+- No bleeding color backgrounds, gradient text, glowing shadows or blurry blobs of color.
+- Keep one ground throughout and invert it only in the scenes.
 
-## 3. 장면 그리기
+## 3. Making the scenes
 
-- 히어로에는 세계의 한 장면을 화면 끝까지 깔고, 빈 하늘 같은 조용한 자리에 제목을 얹는다. 그 위에 제품 그림을 놓는다. 장식만 있고 제품이 안 보이면 안 된다.
-- 같은 세계를 히어로, 가운데, 끝에서 시간이나 각도를 바꿔 다시 쓴다. 장면마다 그 섹션의 말과 맞아야 한다. 밤 장면은 밤에 일어나는 일을 말하는 섹션에 둔다.
-- 장면은 진짜 사진으로 만든다. 순서는 사용자가 가진 이미지, 상업적으로 써도 되는 무료 사진, 그림 만드는 도구다. 코드로 구름이나 산 같은 풍경을 그리지 않는다. 동그라미를 겹친 구름이 실제로 "짜친다"고 반려됐다. 코드로 그리는 것은 제품 구조, 화면, 표처럼 원래 도형인 것만이다.
-- 맞는 사진이 없는 세계라면 억지로 풍경을 넣지 말고, 글자와 제품 그림만으로 가는 안으로 바꾼다.
-- 유료 그림 도구는 프롬프트와 값을 보이고 허락을 받은 뒤에 쓴다.
-- 좁은 화면에서는 글자나 제품 그림을 가리는 소품부터 뺀다.
+- In the hero, run one scene of the world edge to edge and set the headline in a calm part such as empty sky. Put the product picture on top. Decoration without a visible product is not acceptable.
+- Reuse the same world in the hero, middle and end, changing the time of day or the angle. Each scene must match what its section says. A night scene belongs to the section about what happens at night.
+- Make scenes from real photos. In order: images the user has, free photos cleared for commercial use, an image generation tool. Do not draw scenery such as clouds or mountains in code. Clouds made of overlapping circles were rejected as tacky. Draw in code only what is a figure to begin with: product structure, screens, tables.
+- If no photo suits the world, do not force scenery in. Switch to a version with type and product pictures only.
+- Use a paid image tool only after showing the prompt and the price and getting permission.
+- On narrow screens, drop props that cover text or the product picture first.
 
-### 무료 사진 고르기
+### Choosing free photos
 
-1. 상업적으로 써도 되는 곳에서 찾는다: Unsplash(유료인 Unsplash+는 뺀다), Pexels, NASA, 위키미디어의 CC0. 사이트 조건만 믿지 말고 고른 사진의 쪽에서 사용 조건을 다시 본다.
-2. 세계의 낱말로 여러 번 찾아 후보를 한 장에 늘어놓고 눈으로 고른다. 장면이 둘 이상이면 색감, 시점, 빛의 방향이 이어지는 것끼리 한 벌로 묶는다.
-3. 제목이 놓일 자리가 비어 있는 사진을 고른다. 수평선이나 밝은 구름이 글자를 지나가면 자르는 위치를 옮기거나 다른 사진을 쓴다. 어둡게 덮어서 억지로 읽히게 하지 않는다.
-4. 알아볼 수 있는 사람, 다른 회사 로고나 제품이 나온 사진은 쓰지 않는다.
-5. 후보를 보일 때는 사진 주소로 불러와서 보이고, 고른 뒤에 파일 이름, 출처, 크기를 알리고 허락을 받아 내려받는다. 사이트에는 내려받아 줄인 파일을 넣는다.
-6. 찍은 사람, 사진 쪽 주소, 사용 조건을 `sources.md`에 적는다. 표기가 의무가 아니어도 푸터에 작게 적는다.
-7. 강조색은 사진 안에 있는 색에서 뽑거나 사진에서 잘 떠 보이는 색으로 맞춘다.
+1. Look where commercial use is allowed: Unsplash (not the paid Unsplash+), Pexels, NASA, CC0 works on Wikimedia. Do not rely on the site's general terms alone. Check the terms again on the page of each photo you choose.
+2. Search several times with words from the world, lay the candidates out on one sheet and choose by eye. If there are two or more scenes, group photos whose color, viewpoint and direction of light carry over.
+3. Choose photos with empty space where the headline goes. If a horizon or a bright cloud crosses the text, move the crop or use another photo. Do not force legibility with a dark overlay.
+4. Do not use photos with recognizable people or with other companies' logos or products.
+5. Show candidates by loading them from the photo's address. After one is chosen, state the file name, source and size, get permission, and then download it. The site uses the downloaded file, scaled down.
+6. Record the photographer, the photo's page and the terms in `sources.md`. Add a small credit in the footer even where it is not required.
+7. Take the accent from a color inside the photo, or one that stands out clearly against it.
 
-## 4. 글자
+## 4. Type
 
-- 히어로 54~72px, 섹션 제목 36~56px. 섹션 제목 크기는 하나로 고정한다.
-- 굵기는 둘이나 셋(400, 500, 600). 크기와 색으로 순서를 만들고, 800으로 굵게 해서 만들지 않는다.
-- 18px보다 작은 글자는 자간을 좁히지 않는다.
-- 긴 제목은 왼쪽 맞춤이 읽기 좋다. 줄은 뜻이 끊기는 곳에서 바꾼다. "파일럿이 / 되어"처럼 말을 가르지 않는다.
-- 숫자는 폭이 같은 숫자(`tabular-nums`)로 쓴다.
+- Hero 54-72px, section headings 36-56px. Keep one size for all section headings.
+- Two or three weights (400, 500, 600). Build order from size and color, not from a heavy 800.
+- Do not tighten the letter spacing of text smaller than 18px.
+- Long headings read better left-aligned. Break lines where the meaning breaks, never inside a phrase.
+- Set numbers in figures of equal width (`tabular-nums`).
+- Fonts and line breaking per language are in "Language settings" in `conti-format.md`. Headline sizes were measured on English pages, so adjust them if the language runs longer or its characters are denser.
 
-## 5. 간격과 모양
+## 5. Spacing and shape
 
-- 간격은 4의 배수. 섹션 사이는 넓은 화면 96~128px, 폰 80~88px.
-- 묶음 안의 간격은 묶음 사이보다 좁다. 제목, 카드, 표의 왼쪽 끝을 한 줄로 맞춘다.
-- 모서리는 버튼 8~10px, 카드 12px, 큰 판 16px. 전부 알약처럼 둥글게 하지 않는다. 안쪽 모서리는 바깥보다 작다.
-- 카드 안에 카드를 넣지 않는다. 가는 선과 여백으로 나눌 수 있으면 카드를 쓰지 않는다.
-- 이모지는 쓰지 않는다. 아이콘은 뜻이 있을 때만 한 벌로 맞춘다.
-- 점선은 한 가지 뜻으로만 쓴다(붙일 수 있는 것, 꺼져 있는 것).
+- Spacing in multiples of 4. Between sections, 96-128px on wide screens and 80-88px on phones.
+- Spacing inside a group is smaller than between groups. Align the left edges of headings, cards and tables on one line.
+- Corners: buttons 8-10px, cards 12px, large panels 16px. Do not round everything into pills. Inner corners are smaller than outer ones.
+- No cards inside cards. If a thin line and some space can separate things, skip the card.
+- No emoji. Icons only where they mean something, all from one set.
+- A dashed line has one meaning only (can be attached, or is switched off).
 
-## 6. 움직임
+## 6. Motion
 
-- 무엇이 오가는지 설명하는 움직임 하나면 된다. 한 번 돌고 멈춘다.
-- 떠다니는 장식, 숨 쉬는 빛, 스크롤마다 날아드는 카드는 뺀다. 스크롤해야 나타나는 글은 빨리 내리면 빈 화면으로 보인다.
-- 움직임을 끈 설정(`prefers-reduced-motion`)에서는 멈춘 그림으로 보인다.
+- One movement that explains what passes between things is enough. It plays once and stops.
+- Drop floating decorations, breathing lights and cards that fly in on scroll. Text that appears only on scroll shows as an empty screen when someone scrolls fast.
+- With motion turned off (`prefers-reduced-motion`), show a still picture.
 
-## 7. 다 만든 뒤 묻기
+## 7. Questions after building
 
-1. 제품 이름을 다른 이름으로 바꿔도 화면이 말이 되나? 되면 세계와 장면을 더 민다.
-2. 화면마다 가장 먼저 눈이 가는 것이 하나인가?
-3. 강조색이 뜻 하나로만 쓰였나?
-4. 폭 1440, 1280, 800, 390에서 넘치는 것, 겹치는 글자, 이상한 줄바꿈이 없나?
-5. 첫 화면만 보고 무엇을 하는 제품인지 알 수 있나?
+1. Would the screen still make sense with another product's name on it? If so, push the world and the scenes further.
+2. Does each screen have one thing the eye goes to first?
+3. Does the accent carry only one meaning?
+4. At widths 1440, 1280, 800 and 390, is anything overflowing, overlapping or breaking oddly?
+5. Can someone tell what the product does from the first screen alone?
 
-## 100개를 재 본 숫자
+## Numbers measured from 100 pages
 
-2026-12-22에 찍은 화면을 셌다. 많이 하는 방식이라는 뜻이고, 더 잘 팔린다는 근거는 아니다.
+Counted from screens captured on 2026-12-22. They show what is common, not what sells better.
 
-| 잰 것 | 결과 |
+| Measured | Result |
 |---|---|
-| 첫 화면에서 진한 색이 차지하는 넓이 | 가운데값 1.8%. 위쪽 4분의 1은 8.3% 이상 |
-| 첫 화면에 보이는 색의 가짓수 | 없거나 하나인 곳이 76개 |
-| 페이지 바탕 (읽힌 91곳) | 어두움 47, 밝음 44. 순백이나 순흑이 58 |
-| 바탕을 뒤집는 횟수 (설명 글로 어림) | 한 번도 안 뒤집음 33, 한 곳만 뒤집음 26 |
-| 히어로 제목 크기 | 가운데값 60px, 절반이 54~72px |
-| 섹션 제목 크기의 가짓수 (읽힌 94곳) | 셋 이하가 80 |
+| Share of the first screen in strong color | Median 1.8%. The top quarter has 8.3% or more |
+| Number of colors on the first screen | None or one on 76 pages |
+| Page ground (91 readable) | Dark 47, light 44. Pure white or pure black on 58 |
+| How often the ground inverts (estimated from descriptions) | Never on 33, in one place on 26 |
+| Hero heading size | Median 60px, half of them 54-72px |
+| Number of section heading sizes (94 readable) | Three or fewer on 80 |
 
-대부분 색을 아주 적게 쓴다. 눈에 남는 몇 곳은 반대로 한 장면에 색을 몰아 준다: 산 풍경을 히어로와 끝에 다시 쓴 Railway(044), 분홍 한 색으로 민 Bun(060), 그림 하나로 첫 화면을 채운 Sentry(071). 그래서 "나머지는 조용하게, 장면 한두 곳에 몰아서"를 기본으로 삼는다.
+Most pages use very little color. The few that stay in memory do the opposite and pour color into one scene: Railway (044) reusing a mountain landscape in the hero and at the end, Bun (060) going all in on a single pink, Sentry (071) filling the first screen with one picture. Hence the default here: quiet everywhere else, everything into one or two scenes.
 
 ---
 
-디자인 규칙의 일부는 Damir Sokolovsky([@heydamir](https://x.com/heydamir))의 unslop 스킬을 바탕으로 우리말로 줄이고 바꿨다. CC BY 4.0.
+Some of the design rules are shortened and adapted from the unslop skill by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), CC BY 4.0.

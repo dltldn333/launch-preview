@@ -1,186 +1,191 @@
-# 소스 브레인스토밍
+# Source brainstorm
 
-콘티 여덟 개와 랜딩페이지를 만들기 전에, 거기 들어갈 재료(소스)를 한 번에 뽑는다. 프리셋마다 따로 생각하면 같은 걸 여러 번 묻게 되고, 프리셋끼리 말이 어긋난다. 소스를 먼저 한 장에 모으면 콘티와 랜딩이 같은 재료로 조립된다.
+Before making the eight storyboards and the landing page, draw out all the material (sources) that goes into them in one go. Thinking preset by preset means asking the same thing several times and ending up with presets that contradict each other. Collect the sources on one page first, and storyboards and landing page are assembled from the same material.
 
-빈칸은 실패가 아니다. 이 스킬의 목적은 검증이라서, 채우지 못한 소스가 곧 출시 전에 고칠 약점이다.
+A gap is not a failure. This skill exists to validate, so a source you cannot fill is a weakness to fix before launch.
 
-## 전제: 이미 출시됐다
+Ask the questions and write `sources.md` in the user's language ("Language" in `SKILL.md`).
 
-모든 소스와 질문은 "이 제품은 이미 출시됐다"는 전제 안에 있다.
-- 개발 진행 상황은 묻지 않는다. "지금 어디까지 만들었나", "지금 실제로 되나" 같은 질문은 이 스킬에서 나오지 않는다.
-- 대신 "출시된 제품이라면 무엇이 되고, 써 본 사람은 뭐라고 할까"를 묻는다.
-- 빈칸은 "아직 안 만들어서"가 아니라 "출시됐다고 쳐도 말할 수 없어서" 생기는 칸이다. 예를 들어 한 문장이 안 서거나, 경쟁 도구 옆에서 차이를 못 말하는 경우다.
-- 출시된 것은 제품 하나다. 그 제품으로 남이 만든 것(예시 앱, 고객 사례, 연동 파트너)은 사용자가 있다고 하지 않으면 없다고 본다. 장면과 결과는 제품 자체가 하는 일로 채운다. 콘티와 상세페이지를 만들 때도 똑같이 지킨다. 빈칸인 C4를 예시 앱으로 메우지 않는다.
-- 그래서 소스를 뽑기 전에 소개하는 레이어를 한 줄로 정해 `sources.md` 맨 위에 적는다.
+## Premise: it has already launched
 
-## 소스 목록
+Every source and every question sits inside the premise that this product has already launched.
+- Do not ask about development status. Questions like "how much have you built?" or "does it work right now?" do not belong in this skill.
+- Ask instead: "if this were a launched product, what would work, and what would people who tried it say?"
+- A gap is not "not built yet". It is "cannot be said even if we pretend it launched". For example, the one sentence does not hold up, or the difference next to a competitor cannot be stated.
+- One product launched. Things other people made with it (example apps, customer cases, integration partners) do not exist unless the user says so. Fill scenes and results with what the product itself does. The same holds for the storyboards and the landing page. Do not fill an empty C4 with an example app.
+- So before drawing out sources, settle the layer being introduced in one line and write it at the top of `sources.md`.
 
-프리셋 번호는 `flow-templates.md`의 템플릿 번호다. "랜딩" 칸은 `landing-assembly.md`의 섹션이다.
+## The sources
 
-### A. 정체
+Preset numbers are the template numbers in `flow-templates.md`. The "Landing" column names sections in `landing-assembly.md`.
 
-| 소스 | 무엇 | 쓰는 프리셋 | 랜딩 |
+### A. Identity
+
+| Source | What | Used in presets | Landing |
 |---|---|---|---|
-| A1 한 문장 | 듣는 사람 쪽에서 "이제 무엇이 달라졌나"를 짧게 말하는 문장. 꼴은 "이제 `[듣는 사람이 이미 가진 것]`이 `[새로 하는 일]`". 기술 설명, 기능 나열, 정체 설명(데몬, SDK)은 넣지 않는다. 정체는 A2와 히어로 설명이 맡는다 | ①S1, ⑤S2 | 히어로 |
-| A2 범주 | 사람들이 이 범주를 이미 아는가. 모르면 범주 정의 한 문장 | ⑤ | 히어로 설명 |
-| A3 대상 | 실제로 쓰는 사람과 돈 내는 사람. 둘이 다르면 둘 다 | ①, ⑦S1, ⑧ | 히어로, 비교 |
+| A1 One sentence | Says briefly, from the listener's side, what has changed. Shape: "Now `[something the listener already has]` `[does something new]`". No technical description, feature list or definition (daemon, SDK). A2 and the hero description handle the definition | ①S1, ⑤S2 | Hero |
+| A2 Category | Do people already know this category? If not, one sentence defining it | ⑤ | Hero description |
+| A3 Audience | Who really uses it and who pays. Both, if they differ | ①, ⑦S1, ⑧ | Hero, comparison |
 
-### B. 불편
+### B. Pain
 
-| 소스 | 무엇 | 쓰는 프리셋 | 랜딩 |
+| Source | What | Used in presets | Landing |
 |---|---|---|---|
-| B1 대상의 불편 | 대상이 겪는 장면 하나. 감정 말고 행동으로 ("매번 복사해서 붙여 넣는다") | ③S1, ④훅, ⑤S1, ⑦S1 | 지금은 / 이제는 |
-| B2 만든 사람의 불편 | 만든 사람이 직접 겪어서 만들게 된 일과 그 배경 | ⑧S1~S2 | 만든 사람 |
-| B3 지금의 우회법 | 지금 사람들이 이 불편을 어떻게 넘기는가 | ④S3, ⑦ | 지금은 / 이제는 |
+| B1 The audience's pain | One scene the audience lives through. An action, not a feeling ("copies and pastes it every time") | ③S1, ④ hook, ⑤S1, ⑦S1 | Now / from now on |
+| B2 The maker's pain | What the maker went through that led to building it, and the background | ⑧S1-S2 | Who made it |
+| B3 Today's workaround | How people get by with this pain today | ④S3, ⑦ | Now / from now on |
 
-### C. 작동
+### C. How it works
 
-| 소스 | 무엇 | 쓰는 프리셋 | 랜딩 |
+| Source | What | Used in presets | Landing |
 |---|---|---|---|
-| C1 기능 셋 + 그래서 | 기능 하나에 이득 하나. 이득은 숫자면 숫자로 | ①S2~S4, ⑦ 항목 | 기능 |
-| C2 한 단계 더 | 연동, 확장, 여러 개 엮기 | ①S5 | 기능 |
-| C3 요청과 결과 두 쌍 | 하나는 묻기(읽기), 하나는 바꾸기(쓰기). 결과는 숫자나 이름. 제품 자체가 내는 결과다. 개발 도구라면 개발자가 부르는 한 줄과 그때 일어나는 일이다 | ②S2~S5 | 히어로 장면, 동작 |
-| C4 일상의 예 | 범주를 모르는 사람도 아는 장면 | ⑤S3 | 히어로 설명 |
-| C5 구조 | 개발 도구나 플랫폼일 때만. 제품이 이미 하는 것, 만드는 사람이 붙이는 것, 밖에 두는 것, 그리고 무엇을 어디에 둘지 정하는 기준 | ⑤S4 | 이렇게 돌아가요, 문서 구조·사용 흐름 |
+| C1 Three features + so what | One benefit per feature. As a number if there is one | ①S2-S4, ⑦ item | Features |
+| C2 One step further | Integrations, extensions, combining several | ①S5 | Features |
+| C3 Two pairs of request and result | One asks (reads), one changes (writes). The result is a number or a name, and it is what the product itself produces. For a developer tool, it is the one line a developer calls and what happens then | ②S2-S5 | Hero scene, how it works |
+| C4 An everyday example | A scene known even to people who do not know the category | ⑤S3 | Hero description |
+| C5 Structure | Only for developer tools and platforms. What the product already does, what the builder adds, what stays outside, and the rule for deciding what goes where | ⑤S4 | How it works, docs structure and usage flow |
 
-### D. 시작
+### D. Getting started
 
-| 소스 | 무엇 | 쓰는 프리셋 | 랜딩 |
+| Source | What | Used in presets | Landing |
 |---|---|---|---|
-| D1 시작 세 단계 | 단계마다 어디서 무엇을 누르는지, 그리고 됐는지 확인하는 법 | ③S2~S5 | 시작하기 |
-| D2 설치 한 줄 | 명령 한 줄이나 "검색해서 받기" 한 줄 | ④S4 | 시작하기 |
-| D3 어디서, 얼마에 | 가격, 라이선스, 지원 플랫폼, 받는 곳 | ①S6, ⑧S5 | 마지막 행동 유도 |
-| D4 초기 혜택 | 기한이 있는 혜택. 없으면 없다고 둔다 | ⑧S5 | 마지막 행동 유도 |
+| D1 Three steps to start | For each step, where to click what, and how to tell it worked | ③S2-S5 | Getting started |
+| D2 One-line install | One command, or one line on searching for it and downloading | ④S4 | Getting started |
+| D3 Where, how much | Price, license, platforms, where to get it | ①S6, ⑧S5 | Final call to action |
+| D4 Early offer | An offer with a deadline. If there is none, say none | ⑧S5 | Final call to action |
 
-### E. 남의 눈
+### E. Other people's eyes
 
-| 소스 | 무엇 | 쓰는 프리셋 | 랜딩 |
+| Source | What | Used in presets | Landing |
 |---|---|---|---|
-| E1 사실과 숫자 | 두 종류만 쓴다. 설계에서 바로 나오는 숫자(예: API 비용 0원)와 바깥 사실(시장, 경쟁, 약관)이다. 바깥 사실에는 출처를 단다. 출시 뒤에만 생기는 숫자(별, 사용자 수, 후기)는 지어내지 않는다 | ④S3 | 기능, 히어로 |
-| E2 한계 둘 | 남이 소개할 때 짚을 주의점. 이 스킬에서 가장 중요한 칸이다 | ④S5 | 지키는 약속과 한계 |
-| E3 훅 후보 | 질문, 숫자, "알고 보니", 과장된 충격 네 가지로 하나씩 | ④S1 | 히어로 헤드라인 후보 |
-| E4 같은 목록의 도구 넷 | 같은 대상이 함께 쓸 도구 넷과 우리 항목 한 줄. 경쟁일 필요는 없다. "○○이면 깔아야 할 5가지"에 같이 오를 도구다 | ⑦ | 쓰지 않음 |
-| E6 직접 경쟁 | 같은 일을 하는 도구와 우리 한 줄 차이. 없으면 "없음"이라고 적는다. 없으면 범주가 새롭다는 신호라서 ⑤가 중요해진다 | ⑤, ④S3 | 비교 |
-| E5 솔직한 평 | 출시된 제품을 써 본 사람이 "생각보다 `[여기]`까지만 돼요"라고 말할 지점. 설계상 피할 수 없는 경계에서 나온다 | ⑥ 검증 도전 | 지키는 약속과 한계 |
+| E1 Facts and numbers | Two kinds only. Numbers that follow directly from the design (zero API cost) and outside facts (market, competitors, terms). Outside facts carry their source. Do not invent numbers that only exist after launch (stars, users, reviews) | ④S3 | Features, hero |
+| E2 Two limits | The caveats others would raise when introducing it. The most important slot in this skill | ④S5 | Promises and limits |
+| E3 Hook candidates | One each of four kinds: question, number, "it turns out", exaggerated shock | ④S1 | Hero headline candidates |
+| E4 Four tools on the same list | Four tools the same audience would use alongside it, plus one line for ours. They need not compete. They are tools that would appear together in "5 things every ○○ should install" | ⑦ | Not used |
+| E6 Direct competitors | Tools that do the same job and our one-line difference. If there are none, write "none". None signals a new category, so ⑤ becomes important | ⑤, ④S3 | Comparison |
+| E5 Honest verdict | The point where someone who tried the launched product would say "it only goes as far as `[here]`". It comes from a boundary the design cannot avoid | ⑥ putting it to the test | Promises and limits |
 
-### F. 이야기
+### F. Story
 
-| 소스 | 무엇 | 쓰는 프리셋 | 랜딩 |
+| Source | What | Used in presets | Landing |
 |---|---|---|---|
-| F1 의외의 인물 | 이 제품을 쓸 거라고 아무도 생각 못 한 사람. 확장된 대상이다 | ⑥ 장면극 | 쓰지 않음 |
-| F2 도전 과제 | "`[제품]`으로 `[어려운 것]` 할 수 있을까?" | ⑥ 연재 도전 | 쓰지 않음 |
-| F3 대화 한 토막 | 사람이 걱정을 말하고 제품이 답하는 짧은 대화 | ⑥ 대화극 | 쓰지 않음 |
-| F4 다음 계획 | 다음에 만들 것, 함께할 곳 | ⑧S6 | 만든 사람 |
+| F1 An unexpected person | Someone nobody would imagine using this product. The extended audience | ⑥ scene play | Not used |
+| F2 A challenge | "Can you do `[something hard]` with `[product]`?" | ⑥ serial challenge | Not used |
+| F3 A scrap of dialogue | A short exchange where a person voices a worry and the product answers | ⑥ dialogue | Not used |
+| F4 What comes next | What will be built next, and where to join in | ⑧S6 | Who made it |
 
-## 진행
+## How to run it
 
-1. **재료에서 먼저 채운다.** 1단계 재료 모으기와 대화에서 이미 나온 것은 다시 묻지 않는다. 설계 메모, 이전 기획 문서, 메모리에 있는 구조·배포 방식은 빈칸으로 두기 전에 꼭 찾아본다. 재료에 답이 있는데 빈칸으로 두면 검증이 아니라 누락이다.
-2. **나머지는 묶음 하나씩 후보를 보여 준다.** A~F 묶음마다 빈 소스에 후보를 두세 개씩 만들어 보여 주고 고르게 한다. 한 번에 스무 개를 묻지 않는다.
-   - 질문에는 소스 번호(A1, F4)나 프리셋 이름(메이커 이야기형)을 쓰지 않는다. 사용자는 이 목록을 모른다.
-   - 무엇을 묻는지 평범한 말로 쓴다. 답이 어디에 쓰이는지도 풀어 쓴다. 예: "영상 끝에서 만든 사람이 '다음엔 ○○을 만들어요'라고 한다면?"
-   - A1부터 묻는다. A1이 안 서면 다른 소스도 흔들린다. A1은 아래 "카피 짓기"를 따른다.
-   - 사용자가 A1 후보를 세 번 넘게 물리면 더 짜내지 않는다. A1을 빈칸으로 두고, 그것을 이번 검증의 첫 결과로 보고한다. 랜딩 규칙대로 사이트는 만들지 않는다.
-3. **사실은 지어내지 않는다.**
-   - E1 숫자, D3 가격, E4·E6 도구 정보는 사용자에게 묻거나 웹에서 확인한다. 후보 도구를 고를 때는 용도부터 확인한다. 용도가 다른 도구를 경쟁으로 묶지 않는다. 확인한 것에는 출처를 적는다.
-   - 확인이 안 되면 "빈칸"으로 둔다.
-   - 아직 없는 명령어나 이름은 "자리표시"로 표시한다.
-4. **E2 한계와 E5 솔직한 평은 꼭 묻는다.** 둘 다 출시 전제 안에서 묻는다.
-   - E2: "남이 이 제품을 소개하면서 '다만…' 하고 짚을 말은 무엇일까요?"
-   - E5: "써 본 사람이 '생각보다 ○○까지만 돼요'라고 한다면, ○○은 무엇일까요?"
-   - 후보는 설계에서 뽑는다. 예를 들어 사용자 컴퓨터에서 돈다면 "컴퓨터를 끄면 멈춰요"가 후보다.
-   - 사용자가 고르지 않으면 빈칸으로 둔다.
-5. **결과를 `sources.md`로 저장한다.** 사이트 파일 옆에 둔다.
+1. **Fill from the material first.** Do not ask again for what came up in step 1 or in the conversation. Before leaving a gap, always look through design notes, earlier planning documents and what memory holds about structure and distribution. A gap where the material has the answer is an omission, not a validation result.
+2. **For the rest, show candidates one group at a time.** For each group A to F, make two or three candidates per empty source and let the user pick. Do not ask twenty things at once.
+   - Do not use source numbers (A1, F4) or preset names (maker story) in questions. The user does not know this list.
+   - Ask in plain words, and explain where the answer will be used. Example: "What if the maker says 'next I'm building ○○' at the end of the video?"
+   - Start with A1. If A1 does not stand, the other sources wobble. A1 follows "Writing copy" below.
+   - If the user turns down A1 candidates more than three times, stop squeezing. Leave A1 as a gap and report it as the first result of this validation. By the landing page rules, the site is then not built.
+3. **Do not make up facts.**
+   - Ask the user for E1 numbers, D3 prices and E4/E6 tool information, or check them on the web. When choosing candidate tools, check what they are for first. Do not group tools with different purposes as competitors. Write the source next to anything you checked.
+   - If you cannot confirm it, leave a gap.
+   - Mark commands and names that do not exist yet as placeholders.
+4. **Always ask for E2 limits and E5 the honest verdict.** Ask both inside the launch premise.
+   - E2: "When someone else introduces this product and says 'however…', what comes next?"
+   - E5: "If someone who tried it says 'it only goes as far as ○○', what is ○○?"
+   - Take candidates from the design. If it runs on the user's computer, "it stops when you turn the computer off" is a candidate.
+   - If the user does not choose, leave a gap.
+5. **Save the result as `sources.md`** next to the site file.
 
-## 카피 짓기
+## Writing copy
 
-A1 한 문장, E3 훅, 대사처럼 사람이 듣는 문장은 모두 이 규칙을 따른다. A1에 가장 엄하게 쓴다.
+Every sentence a person hears (the A1 sentence, E3 hooks, spoken lines) follows these rules. Apply them most strictly to A1. For Korean output, `copy-ko.md` has the original rejected sentences and Korean-only rules.
 
-### 꼴
+### Shape
 
-"이제, `[듣는 사람이 이미 가진 것]`이 `[살아 있는 동작]`." 하나의 그림만 그린다.
+"Now `[something the listener already has]` `[a living action]`." It paints exactly one picture. Use whatever opening is natural in the output language. The shape matters, not the word "now".
 
-- 좋은 예: "이제, 내가 구독한 에이전트가 파일럿이 되어 앱을 움직입니다."
-  - 주어가 듣는 사람의 것이다 (이미 돈 내고 쓰는 에이전트).
-  - 동작이 살아 있다 (파일럿이 되어 움직인다).
-  - 제품 이름의 비유(파일럿)와 같은 그림이다.
+- A good example (translated from Korean): "Now the agent I subscribe to becomes the pilot and flies my app."
+  - The subject belongs to the listener (an agent they already pay for).
+  - The action is alive (becomes the pilot and flies).
+  - It is the same picture as the metaphor in the product name (pilot).
 
-### 거르는 법
+### Filtering
 
-후보는 안에서 열 개 넘게 써 보고, 아래를 모두 통과한 것만 두세 개 보여 준다. 통과한 게 없으면 보여 주지 말고 다시 쓴다. 넷 다 같은 결함인 보기를 내밀면, 사용자는 틀 전체를 물리는 수밖에 없다.
+Write more than ten candidates privately, and show only the two or three that pass everything below. If none pass, do not show any, write again. Offer four options with the same flaw and the user can only reject the whole frame.
 
-| 확인 | 떨어지는 예 (실제로 물린 후보) |
+| Check | Fails (candidates that were really rejected, translated) |
 |---|---|
-| 주어가 듣는 사람의 것인가. 앱, 도구, 데몬, 3인칭 "사용자"가 주어면 떨어진다 | "에이전트 파일럿으로 만든 앱은 사용자 본인의 Claude Code로 돌아갑니다" |
-| 동사가 동작인가. 작동 설명(돌아간다, 돌린다, 띄운다)이나 허락(~하게 해 준다, 쓸 수 있다)이면 떨어진다 | "앱이 사용자 컴퓨터의 Claude Code에게 일을 시키게 해 주는 데몬과 SDK" |
-| 그림이 하나인가. 절 둘, 이득 둘, 고유명사 나열이면 떨어진다 | "사용자 컴퓨터에 상주하며 Claude Code·Codex를 띄워 두고, 앱의 요청을 받아 돌리는 데몬" |
-| 새로 생긴 것을 말하는가. 없어지는 것(비용, 서버, "~ 없이")만 말하면 떨어진다 | "API 비용도 서버도 없이, 사용자의 Claude Code로 도는 앱을 만듭니다" |
-| 이 제품만의 말인가. 어디나 붙는 틀이면 떨어진다 | "스킬을 앱으로", "버튼만 누르면", "AI판 '구글로 로그인'", "~가 게임기라면" |
-| 핵심 변화인가. 기능 하나를 앞세우면 떨어진다 | "이제 Claude Code가 채팅창을 닫아도 알아서 일할 수 있습니다" |
-| 서른 자 안팎인가 | 두 문장짜리 비포·애프터 |
+| Does the subject belong to the listener? Fails if it is the app, the tool, the daemon or a third-person "user" | "Apps made with Agent Pilot run on the user's own Claude Code" |
+| Is the verb an action? Fails if it explains operation (runs, launches) or permission (lets you, can be used) | "A daemon and SDK that lets an app give work to the Claude Code on the user's computer" |
+| Is there one picture? Fails with two clauses, two benefits or a list of proper nouns | "A daemon that lives on the user's computer, keeps Claude Code and Codex running and handles requests from apps" |
+| Does it say what is new? Fails if it only says what goes away (cost, servers, "without ~") | "Build apps that run on the user's Claude Code, with no API cost and no server" |
+| Could only this product say it? Fails if the frame fits anywhere | "Turn skills into apps", "just press a button", "the AI version of 'Sign in with Google'", "if ~ were a game console" |
+| Is it the core change? Fails if it leads with a single feature | "Now Claude Code can work on its own even after you close the chat window" |
+| Is it short enough to say in one breath (about 30 characters in Korean, about 12 words in English)? | A two-sentence before and after |
 
-- 제품 이름에 비유가 있어도 다른 비유를 새로 끌어오지 않는다.
+- Even if the product name is a metaphor, do not bring in another one.
 
-### 비유는 한 번만
+### One metaphor, once
 
-비유는 처음 듣는 사람에게 그림 하나를 주는 데만 쓴다. 그 뒤로는 실제 말로 쓴다.
+A metaphor serves only to give a first-time listener one picture. After that, use literal words.
 
-| 쓰는 곳 | 쓰지 않는 곳 |
+| Use it in | Do not use it in |
 |---|---|
-| A1 한 문장 (한 번) | E3 훅, 대사, 기능, 시연 설명 |
-| 제품 이름 | E1 사실과 숫자, E2 한계, E5 솔직한 평, D 시작 단계 |
+| A1 the one sentence (once) | E3 hooks, lines, features, demo descriptions |
+| The product name | E1 facts and numbers, E2 limits, E5 honest verdict, D setup steps |
 
-- 비유 낱말로 실제 낱말을 바꾸지 않는다. 떨어지는 예 (실제로 물린 것):
-  - "에이전트"를 "파일럿"으로: "알고 보니, 다들 이미 파일럿을 한 명씩 구독하고 있었어요."
-  - "멈춘다"를 "내린다"로: "컴퓨터를 끄면 내려요."
-  - "일한다, 실행된다"를 "난다, 탑승한다"로: "앱을 닫아도 계속 난다."
-- 한계와 사실을 비유로 말하면 흐려져서 숨기는 것처럼 들린다. 한계는 가장 평범한 말로 쓴다.
-- 이름 자체가 비유(파일럿)라는 것과, 문장마다 비유를 이어 가는 것은 다르다. 이어 가면 추상적이 되고 유치해진다.
-- 같은 대상은 한 낱말로 부른다. "Claude Code", "Claude 구독", "에이전트"를 오가지 않는다.
+- Do not replace real words with metaphor words. Rejected in practice:
+  - "agent" as "pilot": "It turns out everyone already subscribes to a pilot."
+  - "stops" as "gets off": "Turn the computer off and it gets off."
+  - "works, runs" as "flies, boards": "It keeps flying after you close the app."
+- Limits and facts told in metaphors turn vague and sound like hiding something. State limits in the plainest words there are.
+- A name that is a metaphor (pilot) is one thing, carrying the metaphor through every sentence is another. Carried on, it becomes abstract and childish.
+- Call one thing by one word. Do not switch between "Claude Code", "Claude subscription" and "agent".
 
-### 사용자가 물렸을 때
+### When the user turns something down
 
-- 고치기 전에 무엇이 빠져서 물렸는지 한 줄로 적는다. 사용자의 말을 글자 그대로 따르지 않는다.
-  - 예: "도구를 설명한다고 느껴지지 않는다"는 "기술을 더 설명하라"가 아니라 "핵심이 안 잡힌다"였다.
-  - 예: "'이제 ~할 수 있습니다'로 가라"는 그 틀에 기능을 부으라는 게 아니라 "듣는 사람에게 생긴 변화"를 말하라는 것이었다.
-- 사용자가 직접 문장을 주면 낱말과 어순을 그대로 옮긴다. "내가 구독한 에이전트"를 "내 에이전트 구독"으로 바꾸면 주어가 계약으로 바뀌어 그림이 깨진다.
+- Before fixing it, write one line on what was missing that got it rejected. Do not follow the user's words to the letter.
+  - "It doesn't feel like it explains the tool" did not mean "explain the technology more". It meant "the point does not come across".
+  - "Go with 'now you can ~'" did not mean pouring features into that frame. It meant saying what changes for the listener.
+- If the user gives you a sentence, keep its words and word order. Turning "the agent I subscribe to" into "my agent subscription" makes the contract the subject and breaks the picture.
 
-### 한국어로 말하듯
+### Sounding native
 
-번역체로 들리면 읽는 사람이 바로 걸린다. 소리 내 읽어서 말로 하듯 들리는지 본다.
+Readers trip over translated-sounding text at once. Read it aloud and check that it sounds like someone talking in that language. These hold in every language:
 
-| 피할 것 | 실제로 걸린 문장 | 고친 문장 |
-|---|---|---|
-| "~을 위한" | "앱을 만드는 사람을 위한 도구예요" | 빼거나, 누가 무엇을 하는지로 쓴다 |
-| 수단을 "~로"로 붙인 동사 | "쓰는 사람이 구독한 에이전트로 일해요" | "일은 쓰는 사람이 구독한 에이전트가 해요" |
-| 사물을 사람처럼 | "에이전트는 컴퓨터를 떠나지 않아요" | "에이전트는 그 컴퓨터 밖에서 돌지 않아요" |
-| 같은 동사 되풀이 | 한 페이지에 "일해요" 열 번 넘게 | 한 생각에 한 번만 쓰고, 나머지는 뺀다 |
-| 문서체 단어 | "계기가 오면", "진행 상태를 쌓아요" | "정한 시간이 되면", "하던 데서 이어 가요" |
+| Avoid | Do instead |
+|---|---|
+| "A tool for people who ~" and its equivalents | Drop it, or say who does what |
+| Things acting like people ("the agent never leaves the computer") | Say what really happens ("the agent does not run anywhere else") |
+| The same verb over and over ("work" ten times on a page) | Say it once per idea and cut the rest |
+| Document words in speech ("upon the trigger", "accumulates state") | What people say ("when it's time", "picks up where it left off") |
+| Word order, idioms and connectives carried over from another language, English included | Rebuild the sentence from the meaning |
+| English words where the language has a common one of its own | The everyday word. Keep English only for names and terms the audience really says |
 
-- 한 화면 안에서 말투를 섞지 않는다. 해요체로 쓰면 제목까지 해요체다.
-- 대사는 실제로 말하는 줄임과 어순을 쓴다. "근데", "~더라고요", "전"처럼.
+- Do not mix registers on one page. Choose the level of politeness for the audience and keep it, headings included (해요체 in Korean, です・ます in Japanese, tú or usted in Spanish, 你 or 您 in Chinese).
+- Spoken lines use the contractions and word order people really use.
 
-## sources.md 형식
+## Format of sources.md
+
+Headings and status words go in the user's language. Keep the source codes (A1, E2) as they are, because the gap table and the storyboards refer to them.
 
 ```markdown
-# [제품] 소스
+# [Product] sources
 
-소개하는 레이어: [제품] / 위: [이걸로 만드는 것] / 아래: [제품이 부리는 것] (층이 없으면 "없음")
+Layer introduced: [product] / above: [what is made with it] / below: [what the product drives] ("none" if there is no stack)
 
-상태: 확정 = 사용자가 고르거나 사실로 확인함 / 자리표시 = 아직 없는 이름 / 빈칸 = 못 채움
+Status: confirmed = chosen by the user or checked as fact / placeholder = a name that does not exist yet / gap = could not be filled
 
-| 소스 | 내용 | 상태 | 출처 |
+| Source | Content | Status | From |
 |---|---|---|---|
-| A1 한 문장 | ... | 확정 | 대화 |
-| E1 사실과 숫자 | ... | 확정 | (링크) |
-| E2 한계 둘 | ... | 확정 | 대화 |
-| E6 직접 경쟁 | — | 빈칸 | |
+| A1 One sentence | ... | confirmed | conversation |
+| E1 Facts and numbers | ... | confirmed | (link) |
+| E2 Two limits | ... | confirmed | conversation |
+| E6 Direct competitors | — | gap | |
 ...
 
-## 빈칸 때문에 약한 곳
+## Weak because of gaps
 
-| 빈칸 | 비는 프리셋 장면 | 비는 랜딩 섹션 |
+| Gap | Empty preset scenes | Empty landing sections |
 |---|---|---|
-| E6 | ④S3 비교 한 줄 | 비교 |
+| E6 | ④S3 one-line comparison | Comparison |
 ```
 
-마지막 표가 사용자에게 보여 줄 검증 결과의 뼈대다.
+The last table is the backbone of the validation result you show the user.

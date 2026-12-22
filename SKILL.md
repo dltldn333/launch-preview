@@ -1,142 +1,157 @@
 ---
 name: launch-preview
-description: 아직 만들지 않은 제품을 "이미 출시됐다"고 치고, 그 출시 모습을 사이트 하나로 미리 만들어 본다. 먼저 소스를 브레인스토밍으로 한 번에 뽑고, 그 소스로 숏폼 콘티 여덟 개(실제 숏폼 60개에서 뽑은 프리셋)와 랜딩페이지를 조립한다. 탭 세 개(상세페이지, 숏폼 콘티, 문서 구조)가 든 HTML 한 장이다. 목적은 홍보물이 아니라 검증이다. 출시 화면을 실제로 보면서 이 제품이 설득되는지, 무엇이 약한지 찾는다. 사용자가 아이디어나 기획 중인 제품을 두고 "출시됐다 치고 보자", "역발상으로 홍보물부터", "랜딩/상세페이지부터 만들어 보자", "콘티 짜 줘", "출시 미리보기", "working backwards" 같은 말을 하면 꼭 이 스킬을 쓴다. 제품이 아직 없거나 반쯤 만들어진 상태에서 홍보 페이지, 카드뉴스, 쇼츠 대본, 문서 목차를 묶어 달라고 할 때도 쓴다.
+description: Treat a product that does not exist yet as if it had already launched, and build that launch as a single site, always in the language the user writes in. Brainstorm the raw material (sources) once, then assemble a landing page, eight short-form video storyboards (presets drawn from 60 real shorts) and a docs outline into one HTML file with three tabs. The goal is validation, not promotion - seeing the launch shows whether the product convinces and where it is weak. Use this skill whenever the user has an idea or a half-built product and says things like "pretend it launched", "start from the landing page", "launch preview", "working backwards", "write a storyboard", "출시됐다 치고 보자", "상세페이지부터 만들어 보자", "콘티 짜 줘", "假设已经发布", "リリースした前提で", "como si ya se hubiera lanzado", or asks for a promo page, card news, shorts script or docs outline together before the product exists.
 ---
 
 # Launch Preview
 
-제품을 만들기 전에 출시된 모습부터 만든다. 아마존의 "working backwards"처럼 결과물 쪽에서 거꾸로 거슬러 오는 방식이다. 산출물은 아래 세 탭이 든 HTML 파일 한 장이다.
+## Language: write in the user's language
 
-| 탭 | 무엇 | 왜 |
+This comes before every other rule. The skill is written in English, but **the preview is made in the language of the user's prompt**. A Korean prompt gets a Korean site, a Spanish prompt gets a Spanish site.
+
+- **Which language.** Go by the sentences the user wrote to you. Pasted documents, code, product names and the language of this skill do not count. If the user names an output language, use that one for the site and keep talking to them in their own. If the prompt mixes languages, follow the one that carries the request. Ask only if you still cannot tell.
+- **What it covers.** Everything a person reads: the landing page, storyboard labels and lines, the docs outline, tab names, buttons, preset names, gap boxes, placeholder marks, alt text, `<title>`, `sources.md`, your questions, the concept and palette choices, and the final report.
+- **What stays as it is.** Product names, commands, code, file names, CSS classes and ids.
+- **Write it, do not translate it.** Think of each sentence in that language from the start. English wording in these files (section names, line templates, examples) shows what goes in a slot. It is not copy to translate. A line that reads like a translation gets rejected.
+- **Set the page up for the language.** Set `<html lang>` (`ko`, `en`, `ja`, `zh-Hans`, `zh-Hant`, `es` and so on), use a font that has its characters, and break lines the way it does. The table is in `references/conti-format.md` under "Language settings".
+- **Korean output:** also read `references/copy-ko.md`. It holds the Korean sentences that were actually rejected and how they were fixed. For any other language, apply the general rules in `references/source-brainstorm.md`, then read the copy aloud as a native speaker would say it.
+- `assets/example-site.html` and `assets/example-directions.html` are in Korean. Reuse their structure and replace every visible string.
+
+## What it makes
+
+Build the launched product before the product itself, moving backwards from the result as in Amazon's "working backwards". The output is one HTML file with three tabs.
+
+| Tab | What | Why |
 |---|---|---|
-| 상세페이지 | 소스로 조립한 출시 랜딩 페이지 | 첫인상, 한 문장, 약속이 통하는지 본다 |
-| 콘티 | 프리셋 여덟 개의 세로 숏폼 콘티와 대본 | 실제 숏폼에서 쓰는 여덟 가지 흐름 중 어디서 설득되고 어디서 비는지 본다 |
-| 문서 | 가상의 사용 흐름과 문서 구조(목차와 쪽별 한 줄) | 실제로 쓰는 순서가 끊기지 않는지, 제품의 범위와 빈 곳이 드러난다 |
+| Landing page | A launch landing page assembled from the sources | Shows whether the first impression, the one sentence and the promises work |
+| Storyboards | Vertical short-form storyboards and scripts for eight presets | Shows which of eight real-world flows convince and which have holes |
+| Docs | An imagined usage flow and the docs structure (contents, one line per page) | Shows whether the order of use holds together, and the scope and holes of the product |
 
-완성 예시는 `assets/example-site.html`에 있다. 사용자가 여러 번 고쳐서 승인한 버전이다. 새 사이트는 이 파일을 복사해서 시작한다. 탭 구조, 콘티의 장면 배치, 대본 서식은 이미 맞춰져 있으니 그대로 둔다. 상세페이지의 색, 카드 모양, 그림은 그대로 쓰지 않는다. 제품마다 3단계에서 묻고 새로 정한다. 예시의 콘티 탭은 덱이 하나뿐이라, 프리셋 여덟 개를 고르는 칩 줄은 `references/conti-format.md`의 틀대로 더한다.
+`assets/example-site.html` is a finished example that the user approved after many revisions. Start a new site from a copy of it. The tab structure, the storyboard scene layout and the script formatting are already tuned, so leave them alone. Do not reuse the landing page's colors, card shapes or pictures: ask in step 3 and set them anew for each product. The example's storyboard tab has a single deck, so add the chip row that picks among eight presets as described in `references/conti-format.md`.
 
-## 이 스킬의 태도
+## Attitude
 
-목적은 검증이다. 그래서 두 가지를 지킨다.
+The goal is validation, so keep to two things.
 
-- **꾸미지 않는다.** 없는 후기, 사용자 수, 출처 없는 수치는 넣지 않는다. 아직 없는 명령어나 API 이름은 자리표시라고 사용자에게 말한다. 증거 장면은 비포·애프터처럼 제품 구조에서 바로 나오는 것으로 채운다.
-- **약한 곳을 먼저 말한다.** 다 만들고 보니 "그냥 기존 것의 업그레이드"처럼 읽히면, 그게 이 스킬이 찾아야 할 결과다. 예쁘게 덮지 말고 원인(무엇만 팔고 있는지)과 대안 축 몇 개를 짚는다.
+- **Do not dress it up.** No invented reviews, user counts or unsourced figures. Tell the user that commands and API names that do not exist yet are placeholders. Fill proof scenes with what follows directly from how the product works, such as a before and after.
+- **Name the weak spot first.** If the finished preview reads as "just an upgrade of something that exists", that is the very result this skill is meant to find. Do not cover it up. Point to the cause (what the page is really selling) and offer a few other angles.
 
-## 진행 순서
+## Steps
 
-### 1. 재료 모으기
+### 1. Gather material
 
-대화에 이미 있는 것은 다시 묻지 않는다. 비어 있는 것만 짧게 묻는다.
+Do not ask again for what the conversation already contains. Ask briefly for what is missing.
 
-- **제품이 무엇이고 누가 사는가.** 실제로 쓰고 돈을 내는 사람이 누구인지 따져 본다. 예: 개발 도구라면 사용자는 앱을 쓰는 사람이 아니라 앱을 만드는 사람이다. 이걸 틀리면 카피 전체가 엇나간다.
-- **소개하는 레이어 하나.** 제품이 다른 것과 층을 이루면(이걸로 만든 앱 / 제품 / 제품이 부리는 것) 우리가 소개하는 층을 한 줄로 적고 시작한다. 예: "소개하는 것은 에이전트 파일럿이다. 위는 이걸로 만든 앱, 아래는 구독한 에이전트다." 화면, 문구, 대사의 주인공은 늘 이 층이다. 위아래 층은 이름 없는 상자로만 나온다. 실제로 제품을 설명하려고 예시 앱을 지어냈다가, 페이지가 그 앱 소개가 되어 통째로 반려된 적이 있다.
-- **한 문장.** 듣는 사람이 이미 가진 것이 주어가 되어 새로 하는 일을 말한다. 기술 설명이나 비용 절감으로 쓰지 않는다. 짓는 법은 `references/source-brainstorm.md`의 "카피 짓기"를 따른다.
-- **스킬이나 경쟁 제품이 구조적으로 못 하는 것.** 결과 모양(글 대신 화면)만 다르면 업그레이드로 읽힌다.
-- **비유는 한 번, 방향 하나.** 비유는 한 문장(헤드라인)에서만 쓰고, 훅·대사·한계·시작 단계는 실제 말로 쓴다. "에이전트"를 "파일럿"으로 바꿔 부르지 않는다. 방향도 섞지 않는다: "에이전트가 앱에 탑승한다"와 "앱이 에이전트를 태운다"를 함께 쓰지 않는다.
-- **약속 두세 개.** 숫자로 말할 수 있으면 숫자로 쓴다(예: API 비용 0원). 단, 사실일 때만 쓴다.
+- **What the product is and who buys it.** Work out who really uses it and who pays. For a developer tool, the user is the person building an app, not the person using that app. Get this wrong and all the copy misses.
+- **The one layer being introduced.** If the product sits in a stack (apps built with it / the product / what the product drives), write one line naming the layer you are introducing before you start. Example: "We introduce Agent Pilot. Above it are apps built with it, below it is the agent the person subscribes to." That layer is always the lead in pictures, copy and lines. The layers above and below appear only as unnamed boxes. A page was once rejected outright because an invented example app, meant to explain the product, turned it into a page about that app.
+- **One sentence.** Something the listener already has is the subject, and the sentence says what it now does. It is not a technical description or a cost saving. Follow "Writing copy" in `references/source-brainstorm.md`.
+- **What skills or competing products structurally cannot do.** If only the shape of the result differs (a screen instead of text), it reads as an upgrade.
+- **One metaphor, once, in one direction.** Use it in one sentence, the headline. Hooks, lines, limits and setup steps use literal words. Do not rename "agent" to "pilot". Do not mix directions either: "the agent boards the app" and "the app carries the agent" cannot both appear.
+- **Two or three promises.** Use a number where there is one (for example, zero API cost), and only if it is true.
 
-### 2. 소스 브레인스토밍
+### 2. Brainstorm the sources
 
-`references/source-brainstorm.md`를 읽고 따른다. 핵심만 적으면 이렇다.
-- 콘티 여덟 개와 랜딩페이지에 들어갈 소스 스물네 개를 한 번에 뽑는다. 묶음은 여섯 개다: A 정체, B 불편, C 작동, D 시작, E 남의 눈, F 이야기.
-- 재료에서 채울 수 있는 것은 먼저 채운다. 나머지는 묶음 하나씩 후보를 두세 개 보여 주고 고르게 한다.
-- 모든 질문은 "이미 출시됐다"는 전제 안에서 한다. "지금 어디까지 만들었나" 같은 개발 상황은 묻지 않는다.
-- 사실은 지어내지 않는다. 바깥 사실(경쟁, 시장, 약관)은 확인하고, 출시 뒤에만 생기는 숫자(별, 사용자 수, 후기)는 만들지 않는다. 모르면 빈칸으로 둔다.
-- E2 한계와 E5 솔직한 평(써 본 사람이 "생각보다 여기까지만"이라고 할 지점)은 꼭 묻는다.
-- 결과를 `sources.md`로 저장한다. 빈칸 목록이 이 출시 미리보기의 검증 결과가 된다.
+Read and follow `references/source-brainstorm.md`. In short:
+- Draw out, in one go, the 24 sources that feed the eight storyboards and the landing page. They come in six groups: A identity, B pain, C how it works, D getting started, E other people's eyes, F story.
+- Fill in what the material already answers. For the rest, go one group at a time, showing two or three candidates to choose from.
+- Ask every question on the premise that the product has already launched. Do not ask about development status, such as how much is built.
+- Do not make up facts. Check outside facts (competitors, market, terms), and never create numbers that only exist after launch (stars, users, reviews). Leave a gap when you do not know.
+- Always ask for E2 limits and E5 an honest verdict (the point where someone who tried it would say "it only goes this far").
+- Save the result as `sources.md`. The list of gaps is the validation result of the preview.
 
-### 3. 컨셉과 색 고르기
+### 3. Choose the concept and colors
 
-사이트를 만들기 전에 꼭 묻는다. 컨셉과 색은 취향이 갈리고, 다 만든 뒤에 바꾸면 처음부터 다시 만들게 된다. `references/landing-design.md`의 "먼저 묻기"를 읽고 두 번에 나눠 묻는다.
+Always ask before building the site. Concept and color are matters of taste, and changing them afterwards means starting over. Read "Ask first" in `references/landing-design.md` and ask in two rounds.
 
-1. **컨셉:** 이 제품에서 뽑은 컨셉 서너 개를 첫 화면(히어로)으로 만들어 한 페이지에 나란히 보여 준다. 하나를 추천하고 까닭을 한 줄 붙인다.
-2. **색:** 고른 컨셉의 첫 화면에 색상 팔레트 세 개를 입혀 보여 준다. 여기서도 하나를 추천한다.
+1. **Concept:** make first screens (heroes) for three or four concepts drawn from this product and show them side by side on one page. Recommend one, with a one-line reason.
+2. **Color:** show the chosen concept's first screen in three palettes. Recommend one here too.
 
-- 답을 받기 전에는 4단계로 가지 않는다. "알아서 해"라고 하면 추천한 것으로 가고, 무엇으로 정했는지 알린다.
-- 사용자가 이미 정해 준 것(브랜드 색, 원하는 느낌)은 다시 묻지 않고, 안 정한 것만 묻는다.
-- 섞어 달라는 답("1번 그림에 3번 색")도 받는다.
-- 고른 것은 `sources.md`의 "디자인 방향"에 적는다.
+- Do not move to step 4 without an answer. If the user says "you decide", go with your recommendation and tell them what you chose.
+- Do not ask again about what the user has already settled (brand color, desired feel). Ask only about the rest.
+- Accept mixed answers ("picture 1 with colors 3").
+- Record the choice under "Design direction" in `sources.md`.
 
-여러 컨셉을 한 페이지에 놓는 틀은 `assets/example-directions.html`에 있다. 틀만 쓰고, 그 안의 컨셉은 가져오지 않는다. 흔한 다크 개발 도구 템플릿, 둥근 판을 겹겹이 쌓은 레이어, 장식용 그라데이션은 후보에 넣지 않는다. 사용자가 실제로 "GPT-3.5 수준"이라고 반려했던 모양이다.
+`assets/example-directions.html` is a frame for showing several concepts on one page. Use only the frame, not its concepts. Leave out the usual dark developer-tool template, stacks of round discs as layers, and decorative gradients. The user rejected exactly those as "GPT-3.5 level".
 
-### 4. 사이트 만들기
+### 4. Build the site
 
-`assets/example-site.html`을 복사해서 내용을 바꾼다. 탭은 CSS만으로 전환된다(라디오 버튼 세 개). 그래서 스크립트가 꺼진 미리보기에서도 동작한다.
+Copy `assets/example-site.html` and replace the content. The tabs switch with CSS alone (three radio buttons), so they work in previews with scripts turned off.
 
-**상세페이지**: `references/landing-assembly.md`를 따라 `sources.md`의 소스를 조립한다.
-- 섹션 순서는 이렇다. 기능은 고른 소구 포인트마다 한 섹션씩 나눈다: 히어로, 지금은 / 이제는, 이렇게 돌아가요, 기능, 시작하기, 다른 도구와 비교, 만든 사람, 지키는 약속과 한계, 마지막 행동 유도.
-- 문구를 새로 짓지 않고 소스를 쓴다.
-- 조립하기 전에 보여 줄 기능을 고르고, 소구 포인트 다섯쯤과 차밍 포인트 셋쯤을 정한다. 고르는 질문과 증명 표는 `references/landing-assembly.md`에 있다.
-- 섹션마다 배치는 `references/landing-assembly.md`의 "경우별 배치"로 고른다. 담을 것의 수, 그림의 종류, 바로 앞 섹션의 배치 순서로 본다.
-- 색과 그림은 3단계에서 고른 디자인 방향을 따른다. 만들다가 바꾸고 싶어지면 다시 묻는다. 만든 뒤에는 그 문서의 "다 만든 뒤 묻기"로 확인한다.
-- 모든 그림의 주인공은 소개하는 레이어다. 예시 앱, 예시 고객, 예시 대화를 지어내지 않는다. 배치 전에 `references/landing-assembly.md`의 "레이어"를 본다.
-- 소스가 빈 섹션은 회색 점선 "빈칸" 상자로 남긴다. 예쁘게 메우지 않는다.
+**Landing page**: assemble the sources in `sources.md` following `references/landing-assembly.md`.
+- Section order: hero, now / from now on, how it works, features, getting started, comparison, who made it, promises and limits, final call to action. Features get one section per selling point.
+- Use the sources. Do not write new copy.
+- Before assembling, choose the features to show, then about five selling points and about three charm points. The questions to ask and the table of proofs are in `references/landing-assembly.md`.
+- Pick each section's layout from "Layout by case" in `references/landing-assembly.md`, looking at the number of items, then the kind of picture, then the layout of the section before it.
+- Colors and pictures follow the direction chosen in step 3. If you want to change it midway, ask again. When done, check with "Questions after building" in that document.
+- The layer being introduced is the lead in every picture. Do not invent example apps, customers or conversations. Read "Layers" in `references/landing-assembly.md` before laying anything out.
+- A section with an empty source stays as a gray dashed "gap" box. Do not fill it in nicely.
 
-**콘티**: 형식은 `references/conti-format.md`, 흐름은 `references/flow-templates.md`를 읽고 따른다. 핵심만 적으면 이렇다.
-- 프리셋 여덟 개를 모두 만든다: ① 출시 선언형, ② 작업 시연형, ③ 따라하기형, ④ 소식 브리핑형, ⑤ 개념 설명형, ⑥ 이야기형, ⑦ 리스트형, ⑧ 메이커 이야기형. 실제 도구·앱 소개 숏폼 60개(YouTube 36개, TikTok 24개)를 분석해서 뽑았다.
-- 대사는 `sources.md`의 소스로 채운다. 빈칸 소스가 필요한 장면은 지우지 않고 "빈칸"으로 표시한다.
-- 콘티 탭 맨 위에 프리셋을 고르는 칩 줄을 두고, 빈칸이 있는 프리셋 칩에는 빨간 점을 단다.
-- 장면은 프리셋을 따르고(대부분 5~6개), 세로 9:16 화면이다.
-- 화면에는 다이어그램만 둔다. 노드 이름 같은 짧은 라벨은 괜찮고, 문장이나 대사는 넣지 않는다.
-- 대본은 화면 오른쪽에 둔다. 창 폭과 상관없이 늘 좌우 배치이고, 화면 높이에 맞춰 줄어서 스크롤이 생기지 않는다.
-- 대본은 평범한 글씨로 쓴다. 메타 줄(S1 · 0:00 · 역할), 작은 회색 "화면" 설명, 구분선, 그 아래 더 크고 진한 "대사" 순서다. 색 태그, 카드 배경, 따옴표 강조는 넣지 않는다.
-- 장면별 시각은 대사를 읽는 속도로 어림한 값이라고 사용자에게 말한다.
+**Storyboards**: read and follow `references/conti-format.md` for the format and `references/flow-templates.md` for the flows. In short:
+- Make all eight presets: ① launch announcement, ② task demo, ③ walkthrough, ④ news brief, ⑤ concept explainer, ⑥ story, ⑦ list, ⑧ maker story. They come from an analysis of 60 real shorts introducing tools and apps (36 YouTube, 24 TikTok).
+- Fill the lines from `sources.md`. A scene that needs an empty source is not removed, it is marked as a gap.
+- Put a row of chips for choosing a preset at the top of the tab, with a red dot on presets that have gaps.
+- Scenes follow the preset (mostly 5 or 6) on a vertical 9:16 screen.
+- The screen holds only a diagram. Short labels such as node names are fine, sentences and spoken lines are not.
+- The script sits to the right of the screen. The two stay side by side at any window width and shrink to the window height, so nothing scrolls.
+- The script is plain text, in this order: meta line (S1 · 0:00 · role), a small gray description of the screen, a divider, then the spoken line, larger and darker. No colored tags, card backgrounds or quotation-mark styling.
+- Tell the user that scene times are estimates based on reading speed.
 
-**문서**: 맨 위에 가상의 사용 흐름을 쓰고, 그 아래에 문서 구조를 잡는다.
-- 개발 도구나 플랫폼이면 사용 흐름 앞에 구조(C5)를 그린다. 제품이 이미 하는 것, 만드는 사람이 붙이는 것, 밖에 두는 것을 칸으로 나누고, 무엇을 어디에 둘지 기준 한 줄을 붙인다.
-  - 칸의 표시는 "누가 만드나"로 나눈다(만드는 사람, 제품, 쓰는 사람). 만드는 사람이 만드는 칸은 앱이든 확장이든 모두 같은 표시를 단다. 확장에만 표시를 달면 앱도 만드는 사람 몫이라는 게 안 보인다.
-  - 칸 사이에 오가는 것을 화살표로 그리고, 화살표마다 무엇이 어느 쪽으로 가는지 적는다(일 시키기 ↓, 결과 ↑). 칸만 나열하면 둘이 어떻게 통하는지 안 보인다.
-  - 같은 일을 다루는 화면이 둘 이상이면(데스크톱 앱과 폰 앱) 같은 칸을 거치게 그린다. 하나는 코어로, 하나는 확장으로 가면 같은 일을 두 군데서 따로 하게 된다. 예외 경로(확장 없는 단순한 앱)는 점선으로 구분한다.
-- 만드는 사람의 흐름은 그 구조를 따라 쓴다. "할 일을 나눈다 → 붙일 것을 만든다 → 등록한다 → 연결한다 → 배포한다"처럼, 구조의 칸이 흐름 단계에 그대로 나와야 한다. 화면 카피(버튼, 결과)에서 흐름을 거꾸로 만들지 않는다.
-- 사용 흐름은 출시된 제품을 처음부터 끝까지 쓰는 순서다. 단계마다 누가, 무엇을 하고, 무엇을 보는지 한 줄씩 쓴다.
-  - 만드는 사람과 쓰는 사람이 다르면(개발 도구) 둘로 나눠 쓴다.
-  - 명령, 함수 이름, 화면 문구는 지어낸 것이라 "자리표시"로 표시한다.
-  - 한계(E2)와 솔직한 평(E5)이 드러나는 단계를 빼지 않는다. 예: 구독한 에이전트가 없는 사람이 앱을 열면 무엇을 보는가.
-  - 순서가 끊기거나 무엇을 보는지 못 쓰는 단계는 빈칸 상자로 남긴다. 그것도 검증 결과다.
-  - 문장은 실제 말로 쓴다. 비유를 쓰지 않는다.
-  - 단계는 한 줄이다. 누가 하는지는 묶음 제목(만드는 사람, 쓰는 사람)에만 쓰고 단계마다 되풀이하지 않는다.
-  - 뻔한 결과("설치 완료")는 쓰지 않는다. 결과 줄은 예상 밖이거나 한계가 드러날 때만 붙인다.
-- 문서 구조는 본문 없이 묶음과 쪽, 쪽마다 다룰 내용 한 줄, 그리고 "모두 작성 전" 표시를 넣는다.
-  - 같은 주제가 두 묶음에 나오면 하나로 합친다. 실제로 "허가"가 핵심 개념, 가이드, 예제 세 곳에 있었고, 예제 묶음은 가이드와 전부 겹쳐서 뺐다.
-  - 쪽 설명도 말하듯 쓴다. 걸렸던 것: "무엇이고 무엇이 아닌지" → "할 수 있는 것과 없는 것", "요청이 사람에게 닿는 길" → "에이전트가 묻고 사람이 답하는 방식", "데이터가 머무는 곳" → "데이터 보관".
-- 개발 도구라면 개발자 문서 구조로 짠다: 시작하기 · 핵심 개념 · 가이드 · 레퍼런스 · 정책과 보안 · 예제 · 그 밖.
-- 개발 도구가 아니면 사용법 중심으로 짠다.
+**Docs**: an imagined usage flow at the top, the docs structure below it.
+- For a developer tool or platform, draw the structure (C5) before the usage flow. Divide it into boxes for what the product already does, what the builder adds and what stays outside, with one line on how to decide what goes where.
+  - Mark boxes by who makes them (builder, product, person using it). Every box the builder makes gets the same mark, app and extension alike. Mark only the extension and nobody sees that the app is the builder's work too.
+  - Draw arrows between boxes, and write on each what goes which way (work ↓, result ↑). Boxes alone do not show how the two sides talk.
+  - If two or more screens deal with the same work (a desktop app and a phone app), route them through the same box. If one goes to the core and the other through an extension, the same work is done in two places. Show the exceptional route (a simple app with no extension) with a dashed line.
+- Write the builder's flow along that structure: split the work → make the part to attach → register it → connect it → ship it. The boxes of the structure must reappear as steps. Do not work the flow out backwards from screen copy (buttons, results).
+- The usage flow is the order of using the launched product from start to finish. One line per step: who, does what, sees what.
+  - If the builder and the user are different people (developer tools), write two flows.
+  - Commands, function names and screen text are invented, so mark them as placeholders.
+  - Keep the steps where the limits (E2) and the honest verdict (E5) show. Example: what does someone without a subscribed agent see when they open the app?
+  - If the order breaks, or you cannot say what the person sees, leave a gap box. That is a validation result too.
+  - Use literal words, no metaphors.
+  - One line per step. State who only in the group title (builder, user), not in every step.
+  - Skip obvious results ("installation complete"). Add a result line only when it is unexpected or shows a limit.
+- The docs structure has groups, pages, one line on what each page covers and an "all unwritten" mark. No body text.
+  - If a topic appears in two groups, merge it. "Permissions" once sat in core concepts, guides and examples, and the whole examples group was cut because it repeated the guides.
+  - Write page descriptions the way people talk: "what it can and cannot do", not "what it is and is not"; "how the agent asks and a person answers", not "the path by which a request reaches a human".
+- For a developer tool, use a developer docs structure: getting started · core concepts · guides · reference · policy and security · examples · other.
+- For anything else, organize around how to use it.
 
-**공통**:
-- 한국어 문구에는 `word-break: keep-all`을 넣는다. 폰트는 Pretendard, 코드에는 모노체를 쓴다.
-- UI 문구는 짧게 쓴다. 설명하는 문장을 늘어놓지 않는다.
+**Everywhere**:
+- Apply the language settings (font, line breaking) from `references/conti-format.md`, and a monospace font for code.
+- Keep interface text short. Do not string explanations together.
 
-### 5. 보여 주기 전에 직접 본다
+### 5. Look before you show
 
-화면을 보지 않고 보여 주지 않는다. 확인 순서는 이렇다.
+Never show the user a screen you have not seen. Check in this order.
 
-1. 파일이 있는 폴더를 `python -m http.server <port> --bind 127.0.0.1`로 잠깐 띄운다.
-2. 브라우저에서 1440×900, 1280×800, 800×640 세 크기를 본다.
-3. 세 탭이 전환되는지 확인한다.
-4. 콘티 탭에서 `document.documentElement.scrollHeight === innerHeight`인지 확인한다. 같아야 스크롤이 없다.
-5. 프리셋 칩 여덟 개를 모두 눌러 보고, 프리셋마다 모든 장면을 넘겨 본다. 방향키로도 넘어가는지 본다.
-6. 상세페이지와 대사를 처음부터 소리 내 읽는다. 같은 말이 두 번 나오는 곳, 자리만 채우는 문장, 번역체를 찾아 고친다.
-7. 섹션마다 "이 그림의 주인공이 우리 제품인가"를 묻는다. 제품 이름을 지웠을 때 다른 제품 소개로 읽히면 고친다. 붙어 있는 두 섹션의 배치가 같은지도 본다.
-8. 글자가 단어 중간에서 잘리거나 칩이 한 칸만 줄바꿈되는 곳은 고친다.
-9. 확인이 끝나면 서버를 끈다.
+1. Serve the file's folder for a moment with `python -m http.server <port> --bind 127.0.0.1`.
+2. View it at 1440×900, 1280×800 and 800×640.
+3. Check that the three tabs switch.
+4. On the storyboard tab, check `document.documentElement.scrollHeight === innerHeight`. If they are equal, nothing scrolls.
+5. Click all eight preset chips and go through every scene of each. Check the arrow keys too.
+6. Read the landing page and the lines aloud from the beginning. Fix anything said twice, sentences that only fill space, and anything that sounds translated.
+7. Check that every visible string is in the user's language: tabs, buttons, chips, gap boxes, `<title>`, alt text and `<html lang>`. Copying the example leaves Korean behind easily.
+8. For each section ask "is our product the lead in this picture?" If it still reads as a page for another product with the name removed, fix it. Check that neighboring sections do not share a layout.
+9. Fix words broken in the middle and chips that wrap by a single item.
+10. Stop the server when done.
 
-### 6. 마무리
+### 6. Wrap up
 
-사용자에게 알릴 것:
-- 파일 위치 (사이트와 `sources.md`)
-- 무엇을 확인했고 무엇을 확인하지 못했는지
-- 자리표시로 지어낸 이름이 무엇인지
-- 빈칸 소스와 그 때문에 비는 프리셋·랜딩 섹션 (`sources.md`의 마지막 표)
-- 우리 채널 프리셋(①②③⑤⑧)과 남의 입 프리셋(④⑥⑦) 중 어느 쪽이 약한지
-- 주력으로 추천하는 프리셋 하나와 그 이유
-- 이 출시 모습에서 약해 보이는 점 한두 개
+Tell the user, in their language:
+- Where the files are (the site and `sources.md`)
+- What you checked and what you could not
+- Which names are invented placeholders
+- Which sources are gaps, and which presets and landing sections are empty because of them (the last table in `sources.md`)
+- Which side is weaker: the presets for our own channel (①②③⑤⑧) or the ones in other people's mouths (④⑥⑦)
+- One preset you recommend leading with, and why
+- One or two things that look weak in this launch
 
-사용자가 원하면 지금까지의 논의를 다른 AI에게 의견을 묻는 프롬프트로 뽑아 준다. 구성은 다음과 같다.
-- 무엇인가
-- 구조
-- 지키는 선
-- 포지셔닝
-- 막힌 문제
-- 듣고 싶은 질문
+If the user wants, turn the discussion so far into a prompt asking another AI for its opinion. It contains:
+- What it is
+- Structure
+- Lines it does not cross
+- Positioning
+- Where it is stuck
+- The questions to answer
 
-첫 줄에 "칭찬보다 약한 곳을 짚어 달라"고 쓰고, 개인 정보는 넣지 않는다.
+Open with "point out the weak spots rather than praising it", and leave out personal information.

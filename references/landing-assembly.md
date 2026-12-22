@@ -1,147 +1,149 @@
-# 랜딩페이지 조립
+# Assembling the landing page
 
-상세페이지는 `sources.md`의 소스를 조립해서 만든다. 문구를 새로 지어내지 않는다. 콘티와 같은 소스를 쓰니까, 영상과 페이지가 같은 말을 하게 된다.
+The landing page is assembled from the sources in `sources.md`. Do not make up new copy. The storyboards use the same sources, so the videos and the page say the same thing.
 
-섹션 순서는 예시 사이트(`assets/example-site.html`)의 순서를 바탕으로, 프리셋에서 나온 섹션 셋(동작, 비교, 만든 사람)을 끼워 넣은 것이다. 섹션 순서는 근거 연구로 정한 것이 아니다. 섹션 안의 배치는 도구 100개를 집계한 "경우별 배치"를 따른다.
+The section order starts from the example site (`assets/example-site.html`) with three sections that came out of the presets added (how it works, comparison, who made it). The order itself is not backed by research. Layout inside a section follows "Layout by case", counted from 100 tools.
 
-만드는 순서: 레이어 → 기능 고르기 → 소구 포인트 → 차밍 포인트 → 섹션과 소스 → 경우별 배치 → 디자인 방향(`landing-design.md`) → 조립 → 겹침 빼기. 기능, 소구, 차밍 규칙의 숫자와 도구별 보기는 `docs-landing-analysis.md` 2, 6, 7절에 있다.
+Order of work: layers → choosing features → selling points → charm points → sections and sources → layout by case → design direction (`landing-design.md`) → assembly → removing overlap. The numbers behind the rules on features, selling points and charm points, with examples by tool, are in sections 2, 6 and 7 of `docs-landing-analysis.md`.
 
-## 레이어
+All visible text is in the user's language, including section headings and gap boxes. English names in this file are labels for you.
 
-`sources.md` 맨 위의 "소개하는 레이어"가 모든 섹션의 주인공이다. 만들기 전에 섹션마다 그림의 주인공을 한 낱말로 적어 보고, 다른 층이 적힌 섹션은 다시 짠다.
+## Layers
 
-| 층 | 어떻게 나오나 | 하지 않는 것 |
+The "layer introduced" at the top of `sources.md` is the lead of every section. Before building, write the lead of each section's picture in one word, and rework any section that names another layer.
+
+| Layer | How it appears | What not to do |
 |---|---|---|
-| 위 (이걸로 만든 앱) | 글자 없는 창과 버튼. 이름은 "앱" | 앱 이름, 앱 속 자료, 그 앱을 쓰는 사람의 이야기 |
-| 우리 제품 | 가운데에 가장 크게. 무엇을 받아서 무엇을 넘기는지 보인다 | |
-| 아래 (제품이 부리는 것) | 실제 이름만 (Claude Code, Codex) | 그쪽이 한 일을 우리 자랑으로 쓰기 |
+| Above (apps made with it) | A window and button without text. Its name is "app" | App names, data inside the app, stories about people using that app |
+| Our product | In the middle, largest. Shows what it receives and what it passes on | |
+| Below (what the product drives) | Real names only (Claude Code, Codex) | Claiming what they do as our merit |
 
-- 눈에 안 보이는 제품이라도 결과물로 대신하지 않는다. 층 사이에 오가는 것(시킬 일, 결과, 물음, 답)과 상태(켜짐, 꺼짐, 기다림)를 그린다.
-- 코드의 인자도 지어낸 일감 대신 "시킬 일"로 쓴다.
-- 만든 결과물이 주인공이어도 되는 때는 하나다. 실제로 있는 결과물이고, 사용자가 넣자고 했을 때.
+- Even if the product cannot be seen, do not let something made with it stand in. Draw what passes between the layers (work, result, question, answer) and the states (on, off, waiting).
+- In code, write arguments as "the work to do" rather than an invented task.
+- Something made with the product may take the lead in one case only: it really exists, and the user asked to include it.
 
-## 기능 고르기
+## Choosing features
 
-문서에서 비중이 큰 기능이라고 크게 보이지 않는다. C1, C2, C5와 문서 목차에 나온 기능을 모두 적고, 위에서부터 묻는다.
+A feature with a large share of the docs does not automatically get shown large. List every feature from C1, C2, C5 and the docs contents, and ask from the top.
 
-1. 처음 듣는 사람이 써 보지 않고도 좋은 줄 아는가? 아니면 뺀다.
-2. 고르는 이유인가, 고른 뒤의 일인가? 설정, 운영, 권한표, 옮겨 오기, API 자료는 문서로 보낸다.
-3. 새로 배워야 하는 말인가? 구조 이름과 문법은 빼고, 그걸로 되는 일만 말한다.
-4. A1과 부딪치는가? 앞쪽에서 뺀다. 단, 쓰는 사람이 손해 볼 조건은 그 기능 바로 옆이나 한계 섹션에 적는다.
-5. 다른 도구에도 다 있는가? 이름만 적거나 뺀다.
+1. Can someone hearing about it for the first time see why it is good without trying it? If not, drop it.
+2. Is it a reason to choose the product, or something you do after choosing? Settings, operations, permission tables, migration and API material go to the docs.
+3. Is it a word people have to learn? Drop names of structures and syntax, and say only what they make possible.
+4. Does it clash with A1? Leave it out of the upper part. But put any condition that could cost the user right next to that feature or in the limits section.
+5. Do other tools all have it? Mention the name only, or drop it.
 
-남은 것을 크기로 나눈다: 히어로 하나(많아야 둘), 크게 여섯까지, 작게 여섯까지, 나머지는 이름만 적거나 문서로. 남은 것이 적으면 억지로 채우지 않는다.
+Sort what remains by size: one in the hero (two at most), up to six large, up to six small, the rest by name only or in the docs. If little remains, do not pad it.
 
-기능 이름은 그대로 쓰지 않는다.
+Do not use feature names as they are.
 
-| 이런 기능이면 | 이렇게 바꾼다 |
+| If the feature is like this | Turn it into |
 |---|---|
-| 하는 일이 눈에 보인다 | 결과로 |
-| 안정성, 보안처럼 눈에 안 보인다 | 안 일어나는 나쁜 일로 |
-| 사람들이 아는 제품이 있다 | 그것과 견줘서 |
-| 많다는 것이 장점이다 | 숫자로. 셀 수 있을 때만 |
+| What it does is visible | The result |
+| Invisible, like stability or security | The bad thing that does not happen |
+| There is a product people know | A comparison with it |
+| Its strength is quantity | A number, only when it can be counted |
 
-## 소구 포인트
+## Selling points
 
-읽는 사람이 "나 이거 써야겠다"고 마음먹게 하는 이득이다. 다섯쯤 고르고, 섹션 하나에 하나씩 맡긴다.
+Benefits that make a reader decide "I should use this". Choose about five, and give each its own section.
 
-1. 남은 기능마다 "이게 없으면 무슨 일이 생기나?"를 묻는다.
-2. 답을 A3 대상의 하루에서 일어나는 장면으로 적는다. "안정성이 높다"가 아니라 "새벽에 깨지 않는다"다.
-3. 가장 센 것 하나를 히어로에 둔다. 1순위로는 "못 하던 걸 하게 됨"과 "걱정을 없앰"이 많이 쓰인다.
-4. 나머지는 되도록 다른 종류로 고른다.
-5. 종류에 맞는 증명을 붙인다. 증명을 못 붙이면 순위를 내리거나 뺀다.
+1. For each remaining feature, ask "what happens without this?"
+2. Write the answer as a scene from the day of the audience in A3. Not "high stability" but "nobody wakes you at dawn".
+3. Put the strongest one in the hero. The most common first choices are "can do what was impossible" and "removes a worry".
+4. Choose the rest from different kinds where you can.
+5. Attach a proof that suits the kind. If you cannot, move it down or drop it.
 
-| 종류 | 붙일 증명 |
+| Kind | Proof to attach |
 |---|---|
-| 못 하던 걸 하게 됨 | 우리 제품이 그 일을 해내는 장면 |
-| 걱정을 없앰 | 막히거나, 묻거나, 되살아나는 장면 |
-| 시간·수고를 줄임 | 줄어든 일을 보이는 제품 화면 |
-| 한곳에 모음 | 모인 모습을 한 그림으로 |
-| 쓰던 것과 잘 맞음 | 아는 이름과 우리 제품을 잇는 그림 |
-| 시작이 쉬움 | 명령이나 코드, 바로 옆에 결과 |
-| 내 마음대로 통제 | 고르거나 허락하는 화면 |
-| 돈을 아낌, 빠름 | 숫자. 견줄 것과 재는 조건을 같이 적는다 |
-| 남들도 쓴다 | 고객 이름, 숫자, 후기. 출시 전이라 없으니 쓰지 않는다 |
+| Can do what was impossible | A scene of our product pulling it off |
+| Removes a worry | A scene of it being blocked, asking, or coming back to life |
+| Saves time and effort | A product screen showing the reduced work |
+| Brings things together | One picture of everything in one place |
+| Fits what you already use | A picture linking familiar names to our product |
+| Easy to start | A command or code, with the result right beside it |
+| Under my control | A screen for choosing or allowing |
+| Saves money, fast | A number, with what it is compared to and how it was measured |
+| Others use it too | Customer names, numbers, reviews. None exist before launch, so do not use it |
 
-- AI에게 맡기는 제품이면 "맡겨라" 옆에 "멋대로 못 한다"를 둔다.
+- For a product you hand work to an AI with, put "it cannot act on its own" next to "leave it to it".
 
-## 차밍 포인트
+## Charm points
 
-빼도 이득은 그대로인데, 있으면 기억에 남는 장치다. 셋이면 충분하고, 하나는 히어로에 둔다.
+Touches that leave the benefit unchanged if removed, but make the page memorable if present. Three are enough, one of them in the hero.
 
-1. 제품 이름이나 하는 일에서 세계를 하나 정한다. 그림으로만 이어 가고, 말의 비유는 A1 한 번에서 끝낸다.
-2. 그 그림을 두세 자리에 다시 쓴다. 히어로, 가운데, 끝이 좋다.
-3. 새 장식을 만들기보다 꼭 있어야 하는 자리에 숨긴다. 버튼 문구, 표의 마지막 줄, 그림 속 이름표, 푸터가 그런 자리다.
-4. 솔직함도 장치다. 약한 줄 하나를 먼저 보인다.
-5. 농담은 읽는 사람이 겪는 일로 한다. 제품 밖의 인물이나 사건을 지어내지 않는다.
+1. Choose one world from the product's name or what it does. Carry it on in pictures only. The verbal metaphor ends with its single use in A1.
+2. Use that picture again in two or three places. Hero, middle and end work well.
+3. Hide it in a place that has to exist anyway rather than adding decoration: button text, the last row of a table, a label inside a picture, the footer.
+4. Honesty is a touch too. Show one weak line first.
+5. Make jokes out of what the reader goes through. Do not invent people or events outside the product.
 
-넣기 전에 확인한다.
-- 빼면 이득 설명이 약해지는가? 그러면 소구 포인트다. 앞자리로 옮긴다.
-- 다른 제품 페이지에 옮겨도 말이 되는가? 그러면 우리 것이 아니다.
-- 글자나 버튼을 가리는가, 무엇을 하는 제품인지 늦게 알게 하는가? 그러면 뺀다.
+Check before adding.
+- Does removing it weaken the explanation of a benefit? Then it is a selling point. Move it forward.
+- Would it still make sense on another product's page? Then it is not ours.
+- Does it cover text or a button, or delay understanding what the product is? Then drop it.
 
-## 섹션과 소스
+## Sections and sources
 
-기능 섹션은 하나로 묶지 않는다. 고른 소구 포인트마다 섹션을 하나씩 둔다. 정한 것은 "섹션 · 소스 · 소구 포인트 · 그림" 표로 `sources.md` 끝에 적는다.
+Do not lump features into one section. Give each chosen selling point its own. Write the decision as a "section · source · selling point · picture" table at the end of `sources.md`.
 
-| 순서 | 섹션 | 들어가는 소스 | 없으면 |
+| Order | Section | Sources | If missing |
 |---|---|---|---|
-| 1 | 히어로 | 헤드라인 A1 (또는 E3 훅), 설명 A3·A2·C4, 버튼 D3, 화면 장면 C3의 결과 하나 | A1이 없으면 사이트를 만들지 않고 A1부터 다시 잡는다 |
-| 2 | 지금은 / 이제는 | 지금은 B1·B3, 이제는 C1에서 가장 센 이득 | 빈칸 상자 |
-| 3 | 이렇게 돌아가요 | C3 두 쌍. 요청 문장, 화살표, 결과 | 빈칸 상자 |
-| 4 | 기능 (소구 포인트마다 한 섹션) | C1 셋(기능 + 그래서), C2, C5, 숫자는 E1 | 빈칸 상자 |
-| 5 | 시작하기 | D1 세 단계, D2 | 빈칸 상자 |
-| 6 | 다른 도구와 비교 | E6 직접 경쟁과 우리 한 줄 차이 | E6가 "없음"이면 섹션을 뺀다. 빈칸이면 빈칸 상자 |
-| 7 | 만든 사람 | B2, F4. 1인 개발이나 초기 제품일 때만 | 섹션을 뺀다 |
-| 8 | 지키는 약속과 한계 | 약속(숫자로 말할 수 있으면 숫자), E2 한계 둘, E5 솔직한 평. E5는 후기처럼 따옴표로 쓰지 않고 한계 문장으로 쓴다 | E2가 비면 빈칸 상자 |
-| 9 | 마지막 행동 유도 | D3, D4, 상표 표기 | D3가 비면 자리표시로 채우고 알린다 |
+| 1 | Hero | Headline A1 (or an E3 hook), description A3·A2·C4, button D3, one result from C3 as the scene | Without A1, do not build the site. Go back to A1 |
+| 2 | Now / from now on | Now: B1·B3. From now on: the strongest benefit in C1 | Gap box |
+| 3 | How it works | The two pairs in C3. Request sentence, arrow, result | Gap box |
+| 4 | Features (one section per selling point) | The three in C1 (feature + so what), C2, C5, numbers from E1 | Gap box |
+| 5 | Getting started | The three steps in D1, D2 | Gap box |
+| 6 | Comparison with other tools | E6 direct competitors and our one-line difference | If E6 is "none", drop the section. If it is a gap, gap box |
+| 7 | Who made it | B2, F4. Only for solo or early products | Drop the section |
+| 8 | Promises and limits | Promises (as numbers where possible), the two limits in E2, the honest verdict E5. Write E5 as a limit, not in quotation marks like a review | If E2 is empty, gap box |
+| 9 | Final call to action | D3, D4, trademark notice | If D3 is empty, use a placeholder and say so |
 
-## 경우별 배치
+## Layout by case
 
-배치는 섹션 이름이 아니라 담을 것으로 고른다. 섹션마다 아래 순서로 정하고, 만들기 전에 "섹션 · 담을 것의 수 · 그림 · 배치"를 한 줄씩 적어 본다.
+Choose the layout by what goes in, not by the section's name. Decide in the order below, and before building write one line per section: "section · number of items · picture · layout".
 
-**1. 담을 것의 수로 후보 둘을 고른다.** 수는 그 섹션이 말하는 기능이나 항목의 개수다.
+**1. Pick two candidates by the number of items.** The number is how many features or items the section talks about.
 
-| 담을 것 | 먼저 써 볼 것 | 다음 후보 |
+| Items | Try first | Next candidate |
 |---|---|---|
-| 하나 | 글 왼쪽, 그림 오른쪽 | 가운데 글, 아래 큰 그림 |
-| 둘 | 가운데 글, 아래 큰 그림 | 같은 크기 카드 |
-| 셋~다섯 | 같은 크기 카드 | 글 왼쪽, 그림 오른쪽 |
-| 여섯 이상 | 크기 다른 카드 (중요한 칸을 크게) | 같은 크기 카드, 탭 |
+| One | Text left, picture right | Centered text, large picture below |
+| Two | Centered text, large picture below | Cards of equal size |
+| Three to five | Cards of equal size | Text left, picture right |
+| Six or more | Cards of different sizes (important ones larger) | Cards of equal size, tabs |
 
-**2. 그림의 종류로 하나를 정한다.** 1번 후보와 다르면 이 표를 따른다.
+**2. Settle on one by the kind of picture.** If it disagrees with the candidates in 1, follow this table.
 
-| 그림 | 배치 |
+| Picture | Layout |
 |---|---|
-| 구조도, 움직이는 그림, 직접 만지는 데모 | 가운데 글, 아래 큰 그림 |
-| 코드 | 여러 개면 탭, 하나면 글 왼쪽 코드 오른쪽 |
-| 일러스트 | 글과 그림을 좌우로 |
-| 아이콘만 있음 | 같은 크기 카드 |
-| 그림이 없음 | 목록이나 표 |
-| 다듬은 제품 화면 | 1번에서 고른 것 그대로 |
+| Structure diagram, moving picture, hands-on demo | Centered text, large picture below |
+| Code | Tabs if there are several, text left and code right if there is one |
+| Illustration | Text and picture side by side |
+| Icons only | Cards of equal size |
+| No picture | List or table |
+| Polished product screen | As chosen in 1 |
 
-**3. 바로 앞 섹션과 같으면 다음 후보로 바꾼다.** 좌우 배치가 이어지면 글과 그림의 자리를 바꾼다.
+**3. If it matches the section before it, take the next candidate.** When side-by-side layouts follow one another, swap the sides of text and picture.
 
-후보 사이에서 못 고르겠으면 설득하려는 것을 본다. 앞의 둘보다 약한 경향이라 마지막에만 쓴다.
+If you still cannot decide, look at what the section is trying to convince people of. This tendency is weaker than the two above, so use it last.
 
-| 설득하려는 것 | 기우는 배치 |
+| Convincing them that | Leans towards |
 |---|---|
-| 남들도 쓴다 | 가로로 흐르는 줄, 크기 다른 카드 |
-| 한곳에 모인다 | 크기 다른 카드, 탭 |
-| 못 하던 걸 하게 된다 | 그림 왼쪽, 글 오른쪽 |
-| 시작이 쉽다 | 가운데 글, 아래 큰 그림 |
+| Others use it too | A row that flows sideways, cards of different sizes |
+| It brings things together | Cards of different sizes, tabs |
+| It does what was impossible | Picture left, text right |
+| It is easy to start | Centered text, large picture below |
 
-- 많이 쓰인 배치라는 뜻이다. 더 잘 팔린다는 근거는 없다. 내용에 안 맞으면 벗어나고, 까닭을 한 줄 남긴다.
-- 히어로와 마지막 행동 유도는 이 표에서 뺀다. 섹션마다 많이 쓴 배치, 폭, 글자 크기, 집계 숫자는 `docs-landing-analysis.md` 4절에 있다.
+- These are the layouts used most often. There is no evidence that they sell better. Depart from them when the content does not fit, and leave a one-line reason.
+- The hero and the final call to action are outside these tables. The most common layout, width and text size per section, with the counts, are in section 4 of `docs-landing-analysis.md`.
 
-## 빈칸 상자
+## Gap boxes
 
-소스가 비어서 채울 수 없는 섹션은 지우지 않는다. 회색 점선 테두리 상자로 남긴다.
+Do not remove a section you cannot fill because its source is empty. Leave it as a box with a gray dashed border, with its text in the user's language.
 
 ```html
 <section class="band gap-box">
-  <p class="gap-tag">빈칸 · E6</p>
-  <p class="gap-what">다른 도구와 비교</p>
+  <p class="gap-tag">Gap · E6</p>
+  <p class="gap-what">Comparison with other tools</p>
 </section>
 ```
 
@@ -151,22 +153,22 @@
 .gap-what{font-size:17px;margin:0}
 ```
 
-빈칸 상자가 페이지에 보이는 것 자체가 검증 결과다. 예쁘게 메우지 않는다.
+A gap box visible on the page is itself the validation result. Do not fill it in nicely.
 
-## 지키는 것
+## Lines to keep
 
-- 히어로 헤드라인은 A1이나 E3 후보 중 하나를 그대로 쓴다. 섞어서 새 문장을 만들지 않는다.
-- 숫자는 E1이나 약속에서만 가져온다. 출처가 없는 숫자는 넣지 않는다.
-- 섹션 8의 한계는 숨기지 않는다. 남이 소개할 때(④) 나올 말을 우리가 먼저 하는 자리다.
-- 섹션 6의 비교는 경쟁 도구를 깎아내리지 않는다. 우리 한 줄 차이만 말한다.
+- Use A1 or one of the E3 candidates as the hero headline, unchanged. Do not blend them into a new sentence.
+- Take numbers only from E1 or the promises. No number without a source.
+- Do not hide the limits in section 8. That is where we say first what others would say when introducing us (④).
+- The comparison in section 6 does not run down competitors. It states only our one-line difference.
 
-## 조립한 뒤 겹침 빼기
+## Removing overlap after assembly
 
-소스는 여러 섹션에 들어가므로, 조립하면 같은 말이 되풀이되기 쉽다. 다 만든 뒤 한 번 훑어서 뺀다.
+Sources feed several sections, so an assembled page easily repeats itself. Go through it once when done and cut.
 
-- 생각 하나는 한 섹션에만 둔다. 섹션마다 핵심 말을 한 줄씩 적어 보고, 두 번 나오는 것은 더 잘 맞는 섹션에만 남긴다.
-  - 실제로 겹쳤던 것: "API 요금 0원"이 히어로와 기능에, "앱을 닫아도 계속 일한다"가 히어로, 동작, 기능에, "프롬프트를 몰라도 된다"가 동작과 기능에 있었다.
-- 눈썹 글(eyebrow)과 제목이 같은 말이면 하나만 둔다. 제목이 할 말이 없으면 제목을 뺀다. "세 가지가 달라져요" 같은 자리 채우기 제목은 쓰지 않는다.
-- 마지막 행동 유도에서 히어로 헤드라인을 되풀이하지 않는다. 할 일 한 줄만 쓴다.
-- 문장 둘이 같은 말을 하면 하나를 지운다. 설명 줄이 제목을 다시 말하면 설명 줄을 지운다.
-- 문장은 `source-brainstorm.md`의 "한국어로 말하듯"을 따른다.
+- One idea lives in one section. Write the key point of each section in one line, and where something appears twice, keep it only where it fits best.
+  - Overlaps that really happened: "zero API cost" in the hero and in features; "keeps working after you close the app" in the hero, how it works and features; "no need to know prompts" in how it works and features.
+- If the small text above a heading (eyebrow) says the same as the heading, keep one. If the heading has nothing to say, drop the heading. No filler headings like "Three things change".
+- Do not repeat the hero headline in the final call to action. Write one line on what to do.
+- If two sentences say the same, delete one. If a description restates its heading, delete the description.
+- Sentences follow "Sounding native" in `source-brainstorm.md`, and `copy-ko.md` for Korean.

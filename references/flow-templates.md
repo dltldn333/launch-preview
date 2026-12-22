@@ -1,277 +1,278 @@
-# 숏폼 흐름 템플릿
+# Short-form flow templates
 
-도구, 에이전트, 앱을 소개하는 실제 숏폼 60개를 장면 단위로 나눠 보고 뽑은 흐름이다. YouTube 36개, TikTok 24개다. 표본, 방법, 영상별 분류는 `shorts-analysis.md`에 있다.
+Flows drawn from a scene-by-scene look at 60 real shorts introducing tools, agents and apps: 36 on YouTube, 24 on TikTok. The sample, the method and the classification of each video are in `shorts-analysis.md`.
 
-- **어디에나 쓴다.** 템플릿은 제품에 매이지 않는다. `[제품]`, `[기능]` 같은 빈칸만 채우면 어떤 도구나 앱에도 쓸 수 있다.
-- **구조 근거다.** 템플릿은 "실제로 이렇게들 만든다"는 근거다. "이게 더 잘 된다"는 성과 근거는 아니다.
-  - YouTube는 큰 브랜드의 광고 조회수가 섞여 있다.
-  - TikTok은 좋아요 순으로 뽑아서 잘 된 영상 쪽으로 치우쳐 있다.
-- **장면 시각은 어림값이다.** 45초짜리를 기준으로 잡았다. 실제 길이는 YouTube가 27~75초(중앙값 약 55초), TikTok이 28~82초(중앙값 약 63초)였다.
+- **They work for anything.** A template is not tied to a product. Fill blanks like `[product]` and `[feature]` and it suits any tool or app.
+- **They are evidence of structure.** The templates show "this is how people really make them", not "this performs better".
+  - On YouTube, view counts include advertising by large brands.
+  - On TikTok, videos were picked by likes, so the sample leans towards ones that did well.
+- **Scene times are estimates**, based on a 45-second video. Real lengths ran 27-75 seconds on YouTube (median about 55) and 28-82 on TikTok (median about 63).
+- **The line blanks show what a line does, not its wording.** Write the line fresh in the user's language, the way someone would say it.
 
-## 한눈에
+## At a glance
 
-| 템플릿 | 이럴 때 고른다 | YouTube | TikTok | 출시 검증에서 드러나는 것 |
+| Template | Choose it when | YouTube | TikTok | What it reveals in a launch check |
 |---|---|---|---|---|
-| ① 출시 선언형 | 회사가 이름을 걸고 "이런 게 나왔다"고 알린다 | 14 | 0 | 기능마다 "그래서 뭐가 좋은지"를 한 문장으로 말할 수 있는가 |
-| ② 작업 시연형 | 요청 하나에 결과가 바로 나온다 | 8 | 1 | 보여 줄 만한 "요청 → 결과" 한 쌍이 실제로 있는가 |
-| ③ 따라하기형 | 설치나 연결이 핵심 장벽이다 | 4 | 2 | 시작하기가 세 단계 안에 끝나는가 |
-| ④ 소식 브리핑형 | 제3자 크리에이터가 "이런 게 나왔다"고 전한다 | 3 | 9 | 남이 소개하면 "주의할 점"에 무엇이 들어가는가 |
-| ⑤ 개념 설명형 | 범주 자체가 낯설다 | 4 | 0 | 범주를 한 문장으로 정의할 수 있는가 |
-| ⑥ 이야기형 | 기능보다 상황과 사람으로 보여 준다 | 3 | 3 | 의외의 인물이나 써 본 사람의 솔직한 평이 그려지는가 |
-| ⑦ 리스트형 | 여러 도구 중 하나로 소개된다 | 0 | 6 | 같은 목록의 다른 도구 옆에서 한 줄로 서는가 |
-| ⑧ 메이커 이야기형 | 만든 사람이 직접 왜, 무엇을 만들었는지 말한다 | 0 | 3 | 만든 이유(개인 불편)가 대상의 불편과 같은가 |
+| ① Launch announcement | A company puts its name to "here is something new" | 14 | 0 | Can you say in one sentence, for each feature, what it is good for? |
+| ② Task demo | One request leads straight to a result | 8 | 1 | Is there really a "request → result" pair worth showing? |
+| ③ Walkthrough | Installing or connecting is the main barrier | 4 | 2 | Does getting started end within three steps? |
+| ④ News brief | A third-party creator reports "this came out" | 3 | 9 | When someone else introduces it, what goes under "watch out for"? |
+| ⑤ Concept explainer | The category itself is unfamiliar | 4 | 0 | Can the category be defined in one sentence? |
+| ⑥ Story | Shows situations and people rather than features | 3 | 3 | Can you picture an unexpected user, or the honest verdict of someone who tried it? |
+| ⑦ List | Introduced as one of several tools | 0 | 6 | Does it stand in one line next to the other tools on the list? |
+| ⑧ Maker story | The maker says why and what they built | 0 | 3 | Is the reason for building it (a personal pain) the same as the audience's pain? |
 
-## 공통으로 보인 것
+## What they had in common
 
-**플랫폼마다 주인이 다르다.**
-- YouTube는 회사 채널이 많았다. ① 출시 선언형과 ② 작업 시연형이 대부분이다.
-- TikTok은 크리에이터와 만든 사람이 직접 올린 것이 대부분이었다. ④ 소식 브리핑형과 ⑦ 리스트형이 주를 이룬다.
-- 출시 미리보기 콘티를 짤 때는 "우리 채널에 올릴 영상인가, 남이 우리를 소개하는 영상인가"부터 정한다.
+**Different people own each platform.**
+- YouTube had many company channels, mostly ① launch announcement and ② task demo.
+- TikTok was mostly posted by creators and makers themselves, mainly ④ news brief and ⑦ list.
+- When planning storyboards for a launch preview, first decide whether the video goes on our channel or is someone else introducing us.
 
-**이름이 나오는 시점이 다르다.**
-- YouTube에서 대사가 있고 제품 이름을 말하는 16개 중 13개는 4초 안에 이름을 말했다.
-- TikTok의 ④ 9개 중 이름을 말한 7개는 6~51초에 처음 말했다. 나머지 2개는 끝까지 말하지 않고 설명란과 댓글로 넘겼다. 훅이 먼저고 이름은 그다음이다.
+**The name comes at different moments.**
+- Of the 16 YouTube videos that have speech and say the product's name, 13 say it within 4 seconds.
+- Of the 9 TikTok ④ videos, 7 say the name for the first time between 6 and 51 seconds. The other 2 never say it and leave it to the description and comments. The hook comes first, the name after.
 
-**기능에는 "그래서"가 붙는다.**
-- 기능만 말하지 않고, 그 기능 때문에 생기는 이득을 같은 문장에 붙인다.
-- 예: "에이전트마다 작업 폴더가 따로 있어서, 서로 파일을 덮어쓰지 않는다."
-- TikTok에서는 이득을 숫자로 말하는 경우가 많았다. "토큰 사용 50% 이상 감소", "깃허브 별 35,000개" 같은 식이다.
+**Features come with a "so".**
+- They do not stop at the feature. The benefit it brings is in the same sentence.
+- Example: "Each agent has its own working folder, so they never overwrite each other's files."
+- On TikTok the benefit was often a number: "cuts token use by more than 50%", "35,000 GitHub stars".
 
-**대사 없는 판은 YouTube 큰 브랜드에만 있었다.**
-- YouTube 36개 중 9개는 대사가 거의 없이 음악과 화면만 나왔다.
-- TikTok 24개는 모두 말로 끌고 갔다.
+**Versions without speech came only from large brands on YouTube.**
+- 9 of the 36 YouTube videos had almost no speech, only music and screens.
+- All 24 TikTok videos were carried by speech.
 
-**마무리**
-- 회사 영상의 마무리:
-  - 무료, 오픈소스, 지원 플랫폼
-  - 해 보라, 가입하라
-  - 브랜드 한 줄만
-- 크리에이터 영상의 마무리:
-  - 댓글로 질문하기
-  - 팔로우나 구독
-  - 댓글로 단어를 남기면 링크를 보내 준다는 방식. 예를 들면 "댓글에 '플러그인'이라고 남기면 링크 보내 드려요." TikTok 24개 중 6개가 이렇게 끝났다.
+**Endings**
+- Company videos end with:
+  - Free, open source, supported platforms
+  - Try it, sign up
+  - The brand line alone
+- Creator videos end with:
+  - A question to answer in the comments
+  - Follow or subscribe
+  - Leave a word in the comments and get the link, for example "comment 'plugin' and I'll send you the link". 6 of the 24 TikTok videos ended this way.
 
-## ① 출시 선언형
+## ① Launch announcement
 
-`[제품]`을 소개하는 선언으로 열고, 기능을 이득과 묶어서 차례로 보여 준 뒤, 어디서 어떻게 쓰는지로 닫는다.
+Opens by announcing `[product]`, shows features one by one tied to their benefits, and closes with where and how to use it.
 
-| 장면 | 시각 | 역할 | 대사 빈칸 |
+| Scene | Time | Role | Line blank |
 |---|---|---|---|
-| S1 | 0:00 | 이름과 정의 | "`[제품]`은 `[누가]` `[무엇을]` 하는 `[범주]`예요." |
-| S2 | 0:05 | 기능 1 + 그래서 | "`[기능1]`이라서, `[이득1]`." |
-| S3 | 0:12 | 기능 2 + 그래서 | "`[기능2]`. 그래서 `[이득2]`." |
-| S4 | 0:19 | 기능 3 + 그래서 | 가장 센 기능을 셋째에 둔다 |
-| S5 | 0:27 | 한 단계 더 | 조합, 연동, 확장. "그다음엔 `[여러 개를 엮는 방식]`." |
-| S6 | 0:36 | 어디서, 얼마에 | "`[가격·라이선스]`, `[지원 플랫폼]`에서 써요." |
+| S1 | 0:00 | Name and definition | "`[product]` is a `[category]` that `[does what]` for `[whom]`." |
+| S2 | 0:05 | Feature 1 + so what | "`[feature 1]`, so `[benefit 1]`." |
+| S3 | 0:12 | Feature 2 + so what | "`[feature 2]`. That means `[benefit 2]`." |
+| S4 | 0:19 | Feature 3 + so what | Put the strongest feature third |
+| S5 | 0:27 | One step further | Combination, integration, extension. "And then `[a way of linking several]`." |
+| S6 | 0:36 | Where, how much | "`[price, license]`, on `[platforms]`." |
 
-- 표본: Agentty, Anvil, MATLAB MCP Server, ElevenLabs, Gemini in Chrome, Mac mini, IKEA Place 등 YouTube 14개.
-- 기능은 셋에서 다섯 개다. 기능마다 "그래서"가 없으면 이득이 아니라 기능 목록으로 들린다.
-- 앱 출시 판에서는 "덜 이렇게, 더 이렇게" 대비 한 줄이 S4나 S5에 들어간 예가 있다(IKEA Place).
-- 검증 포인트: 기능 셋 각각에 "그래서"를 한 문장으로 못 붙이면, 그 기능은 상세페이지에서도 약하다.
+- Sample: 14 YouTube videos, including Agentty, Anvil, MATLAB MCP Server, ElevenLabs, Gemini in Chrome, Mac mini and IKEA Place.
+- Three to five features. Without a "so" on each, it sounds like a feature list rather than benefits.
+- App launches sometimes put one line of contrast, "less of this, more of that", in S4 or S5 (IKEA Place).
+- Check: if you cannot add a one-sentence "so" to each of the three features, that feature is weak on the landing page too.
 
-## ② 작업 시연형
+## ② Task demo
 
-무엇을 무엇에 연결했는지 한 줄로 말하고, 실제 요청과 그 결과를 두 번 보여 준다.
+Says in one line what was connected to what, then shows a real request and its result twice.
 
-| 장면 | 시각 | 역할 | 대사 빈칸 |
+| Scene | Time | Role | Line blank |
 |---|---|---|---|
-| S1 | 0:00 | 연결 한 줄 | "`[제품]`을 `[이미 쓰는 도구]`에 붙였어요." 또는 "이제 `[제품]`이 `[할 수 있는 일]`을 해요." |
-| S2 | 0:06 | 요청 1 (묻기) | 실제로 입력하는 문장 그대로. "`[질문]`?" |
-| S3 | 0:13 | 결과 1 | 숫자나 이름으로. "`[구체적인 답]`." |
-| S4 | 0:20 | 요청 2 (바꾸기) | 이번엔 읽기가 아니라 바꾸거나 만드는 요청 |
-| S5 | 0:28 | 결과 2 | "`[몇 개]`가 `[어떻게]` 바뀌었어요." |
-| S6 | 0:36 | 해 보라 | "`[어디서]` 해 보세요." |
+| S1 | 0:00 | The connection in one line | "I hooked `[product]` up to `[a tool already in use]`." or "Now `[product]` does `[something it can do]`." |
+| S2 | 0:06 | Request 1 (asking) | The exact sentence typed in. "`[question]`?" |
+| S3 | 0:13 | Result 1 | As a number or a name. "`[specific answer]`." |
+| S4 | 0:20 | Request 2 (changing) | This time a request that changes or makes something, not one that reads |
+| S5 | 0:28 | Result 2 | "`[how many]` changed `[how]`." |
+| S6 | 0:36 | Try it | "Try it at `[where]`." |
 
-- 표본: AutoCAD용 MCP 서버, Claude 스킬 만들기, Claude 위젯, Claude 안의 앱, Unity AI, GPT-6 Intelligent UI 등 YouTube 8개와 TikTok 1개.
-  - YouTube 8개 중 7개는 대사 없이 음악과 화면만으로 갔다.
-  - TikTok 1개(Claude 위젯 소개)는 혼자 묻고 답하는 말투로 갔다. "그런데 실제로 뭘 할 수 있죠?" 하고 묻고, 바로 요청과 결과를 보여 준다.
-- 첫 요청은 읽기(묻기)이고, 둘째 요청은 쓰기(바꾸기)다. 이 순서라야 "이해한다"에서 "대신 해 준다"로 넘어간다.
-- 결과는 숫자나 고유명사로 보여 준다. "잘 해 준다" 같은 말은 결과가 아니다.
-- 대사 없는 판을 고르면, 대본 칸의 "대사" 대신 "화면 글자"를 쓴다. 화면 글자는 장면당 다섯 단어 안이다.
-- 검증 포인트: 보여 줄 만한 요청과 결과 한 쌍을 못 찾으면, 제품이 아직 한 문장짜리 가치를 못 만든 것이다.
+- Sample: 8 YouTube videos, including an MCP server for AutoCAD, making Claude skills, Claude widgets, apps inside Claude, Unity AI and GPT-6 Intelligent UI, and 1 on TikTok.
+  - 7 of the 8 on YouTube had no speech, only music and screens.
+  - The one on TikTok (introducing Claude widgets) had one person asking and answering. They ask "so what can it actually do?" and go straight to the request and result.
+- The first request reads (asks), the second writes (changes). That order moves people from "it understands" to "it does it for me".
+- Show results as numbers or proper names. "Does it well" is not a result.
+- If you choose the version without speech, use "On-screen text" instead of "Line" in the script, at most five words per scene.
+- Check: if you cannot find one request and result worth showing, the product has not yet produced a value you can say in one sentence.
 
-## ③ 따라하기형
+## ③ Walkthrough
 
-목표를 한 줄로 말하고, 단계를 위치까지 말로 짚으며 따라가고, 됐는지 확인하고 끝낸다.
+States the goal in one line, goes through the steps naming where things are, checks that it worked, and ends.
 
-| 장면 | 시각 | 역할 | 대사 빈칸 |
+| Scene | Time | Role | Line blank |
 |---|---|---|---|
-| S1 | 0:00 | 목표 (또는 막히는 지점) | "`[제품]`을 `[어디]`에 연결하는 법이에요." 더 센 판은 "다들 `[그것]` 얘기만 하고, 실제로 어떻게 하는지는 안 보여 주죠." |
-| S2 | 0:05 | 단계 1 | 위치를 말로. "`[어디]`에서 `[무엇]`을 눌러요." |
-| S3 | 0:12 | 단계 2 | |
-| S4 | 0:19 | 단계 3 | |
-| S5 | 0:27 | 확인 | "됐는지 보려면 `[어디]`를 보면 돼요." |
-| S6 | 0:34 | 끝 | "이게 다예요." + 다음 편 예고나 "다 되면 댓글로 알려 주세요" |
+| S1 | 0:00 | Goal (or where people get stuck) | "Here's how to connect `[product]` to `[where]`." A stronger version: "Everyone talks about `[it]`, but nobody shows you how it's done." |
+| S2 | 0:05 | Step 1 | Say where. "In `[where]`, click `[what]`." |
+| S3 | 0:12 | Step 2 | |
+| S4 | 0:19 | Step 3 | |
+| S5 | 0:27 | Check | "To see if it worked, look at `[where]`." |
+| S6 | 0:34 | End | "That's all." + a preview of the next video, or "let me know in the comments when it works" |
 
-- 표본: YouTube 4개(Kimi Code 설치, Codex 기기 코드 인증, ChatGPT에 MCP 연결, 크롬 확장)와 TikTok 2개(초보자용 Claude Code 설치, AI 탐지를 피하는 스킬 두 개 쓰기).
-- 막히는 지점이나 "다들 말만 한다"로 여는 판이 문제 해결형 후킹을 쓰는 자리다.
-- 설치가 명령 한 줄이면 S2~S4가 "복사, 붙여넣기, 엔터"로 줄어든다. 그 짧음 자체가 메시지가 된다.
-- 검증 포인트: 단계가 S2~S4 세 장면에 안 들어가면 시작하기가 길다는 신호다.
+- Sample: 4 on YouTube (installing Kimi Code, device code authorization in Codex, connecting an MCP server to ChatGPT, a Chrome extension) and 2 on TikTok (installing Claude Code for beginners, using two skills that avoid AI detection).
+- Opening with where people get stuck, or with "everyone only talks about it", is where a problem-solving hook belongs.
+- If installing takes one command, S2 to S4 shrink to "copy, paste, enter". That shortness becomes the message.
+- Check: if the steps do not fit into the three scenes S2 to S4, getting started is too long.
 
-## ④ 소식 브리핑형
+## ④ News brief
 
-훅으로 열고, 무엇이 나왔는지와 핵심 사실을 말한 뒤, 한계를 짚고 내 판단과 질문으로 닫는다. 제3자 크리에이터의 말투다. TikTok에서 가장 많았다.
+Opens with a hook, says what came out and the key facts, points out a limit, and closes with a personal judgment and a question. The voice is a third-party creator. This was the most common on TikTok.
 
-| 장면 | 시각 | 역할 | 대사 빈칸 |
+| Scene | Time | Role | Line blank |
 |---|---|---|---|
-| S1 | 0:00 | 훅 | 아래 훅 네 가지 중 하나 |
-| S2 | 0:05 | 무엇이 나왔나 | "`[누가]`가 `[제품]`을 만들었어요." 이름은 여기서 처음 나와도 된다 |
-| S3 | 0:10 | 핵심 사실 | 두세 가지. 숫자에는 출처를 붙인다: "`[누구]` 말로는 `[수치]`." |
-| S4 | 0:20 | 쓰는 법 한 줄 | "`[어디서]` 받아서 `[한 줄]`이면 돼요." |
-| S5 | 0:26 | 주의할 점 | "다만 `[한계]`. `[이렇게]` 조심하세요." |
-| S6 | 0:33 | 내 판단 + 질문 | "제 생각엔 `[판단]`. 여러분은 `[질문]`?" 또는 "댓글에 `[단어]` 남기면 링크 보내 드려요." |
+| S1 | 0:00 | Hook | One of the four hooks below |
+| S2 | 0:05 | What came out | "`[who]` made `[product]`." The name may appear here for the first time |
+| S3 | 0:10 | Key facts | Two or three. Give the source with a number: "according to `[whom]`, `[figure]`." |
+| S4 | 0:20 | How to use it, one line | "Get it from `[where]`, and `[one line]` is all it takes." |
+| S5 | 0:26 | Watch out for | "But `[limit]`. Be careful to `[how]`." |
+| S6 | 0:33 | My take + question | "I think `[judgment]`. What about you, `[question]`?" or "Comment `[word]` and I'll send you the link." |
 
-S1 훅은 표본에서 네 가지가 나왔다.
+The sample had four kinds of S1 hook.
 
-| 훅 | 빈칸 | 표본 |
+| Hook | Blank | Sample |
 |---|---|---|
-| 질문 | "아직도 `[불편]`하세요? `[다른 방법]`이면요?" | YouTube MiniCPM5 |
-| 숫자 | "`[큰 숫자]`, `[작은 숫자]`." 예: 별 55,000개, 스킬 177개 | YouTube 과학 스킬 모음 |
-| "알고 보니" 문제 | "알고 보니 `[불편]`은 `[원인]` 때문이래요." | TikTok 윈도우 도구 소개 3개 |
-| 과장된 충격 | "`[기존 강자]`가 큰일 났어요." / "지금 가장 위험한 `[범주]`예요." | TikTok Adobe 복제판, 데이 트레이더 스킬, Craft Anything |
+| Question | "Still `[pain]`? What if `[another way]`?" | YouTube MiniCPM5 |
+| Number | "`[big number]`, `[small number]`." For example 55,000 stars, 177 skills | YouTube science skill collection |
+| "It turns out" problem | "It turns out `[pain]` happens because of `[cause]`." | Three TikTok introductions of Windows tools |
+| Exaggerated shock | "`[the current leader]` is in trouble." / "The most dangerous `[category]` right now." | TikTok Adobe clone, day trader skill, Craft Anything |
 
-- 표본: YouTube 3개, TikTok 9개.
-- 한계를 말하는 S5가 있어서 광고가 아니라 소개로 들린다.
-  - TikTok 9개 중 3개에 명시적인 주의가 있었다. 예: "34% 향상은 한 사람이 한 게임에서 잰 값이다", "만든 사람의 실제 결과는 동전 던지기 수준이었다", "안티치트에 걸릴 수 있다".
-  - 그중 두 개를 만든 계정은 비슷한 소개 영상을 여러 편 올렸고, 모두 같은 흐름이었다.
-- "보통은 `[이렇게]`인데, 이건 `[저렇게]`" 같은 비포·애프터 대비 한 줄이 S3에 들어가기도 한다.
-- 통념 뒤집기 기법도 독립된 흐름이 아니라 S3의 한 줄로 나왔다.
-- 사용자가 발견한 것처럼 말하는 판도 있다. "이런 게 진짜 있다니. 누가 `[무엇]`을 하는 앱을 만들었는데…" 하고 감탄으로 열고, 입력과 결과를 차례로 말한 뒤 "심지어 `[추가 기능]`까지 돼요"로 끝낸다(TikTok 식단 앱 소개).
-- 검증 포인트: 남이 우리 제품을 이 형식으로 소개한다고 치고 S5를 채워 본다. 거기 들어가는 말이 출시 전에 고칠 약점이다.
+- Sample: 3 on YouTube, 9 on TikTok.
+- S5, which states a limit, is what makes it sound like an introduction and not an ad.
+  - 3 of the 9 TikTok videos had an explicit caution: "the 34% gain was measured by one person in one game", "the maker's real results were no better than a coin toss", "anti-cheat may flag it".
+  - The account behind two of them posted several similar introductions, all with the same flow.
+- A one-line before and after, "usually it's `[this way]`, but this one is `[that way]`", sometimes goes into S3.
+- Overturning a common belief also appeared as one line in S3, not as a flow of its own.
+- Some speak as a user who discovered it. They open in amazement, "I can't believe this exists. Someone built an app that does `[what]`…", go through input and result, and end with "it even does `[extra feature]`" (a TikTok introduction of a diet app).
+- Check: imagine someone else introducing our product in this form and fill in S5. Whatever goes there is the weakness to fix before launch.
 
-## ⑤ 개념 설명형
+## ⑤ Concept explainer
 
-질문으로 열고, 한 문장으로 정의하고, 일상의 예 하나로 보여 준 뒤, 그래서 누가 무엇을 할 수 있는지로 닫는다.
+Opens with a question, defines it in one sentence, shows one everyday example, and closes with who can now do what.
 
-| 장면 | 시각 | 역할 | 대사 빈칸 |
+| Scene | Time | Role | Line blank |
 |---|---|---|---|
-| S1 | 0:00 | 질문 후킹 | "`[A]`와 `[B]`, 차이가 뭘까요?" 또는 "`[일]`이 어렵게만 느껴졌나요?" |
-| S2 | 0:05 | 정의 한 문장 | "`[개념]`은 `[한 문장 정의]`예요." |
-| S3 | 0:12 | 일상의 예 | "예를 들어 `[누구나 아는 장면]`." |
-| S4 | 0:20 | 짝이나 핵심 | 비교형이면 다른 쪽 정의, "60초 만에"형이면 핵심 기능 두세 개 |
-| S5 | 0:28 | 그래서 | "그래서 `[누구]`도 `[무엇]`을 할 수 있어요." |
-| S6 | 0:35 | 요약 + 해 보라 | "한 줄로 `[요약]`. 한번 해 보세요." |
+| S1 | 0:00 | Question hook | "`[A]` and `[B]`, what's the difference?" or "Did `[task]` always seem too hard?" |
+| S2 | 0:05 | One-sentence definition | "`[concept]` is `[a one-sentence definition]`." |
+| S3 | 0:12 | Everyday example | "For example, `[a scene everyone knows]`." |
+| S4 | 0:20 | The other half, or the core | In a comparison, the other definition. In an "in 60 seconds" video, two or three key features |
+| S5 | 0:28 | So | "So even `[whom]` can `[do what]`." |
+| S6 | 0:35 | Summary + try it | "In one line, `[summary]`. Give it a try." |
 
-- 표본: YouTube 4개(MCP 서버와 서비스의 차이, 초등학생 버전 바이브 코딩, 60초 레플릿, 바이브 코딩 강의 예고).
-- 제품 이름 없이 범주부터 설명하고, 제품은 S4나 S5에 예시로 나온다.
-- 검증 포인트: 새 범주를 여는 제품이면 이 템플릿을 먼저 써 본다. S2를 한 문장으로 못 쓰면 상세페이지 첫 화면도 흐려진다.
+- Sample: 4 on YouTube (MCP server versus service, vibe coding for schoolchildren, Replit in 60 seconds, a trailer for a vibe coding course).
+- It explains the category first without naming the product, which appears as an example in S4 or S5.
+- Check: for a product that opens a new category, try this template first. If S2 cannot be written in one sentence, the first screen of the landing page will be vague as well.
 
-## ⑥ 이야기형
+## ⑥ Story
 
-기능 설명보다 사람과 상황으로 보여 준다. 표본에서 네 가지 판이 나왔다.
+Shows people and situations rather than explaining features. The sample had four versions.
 
-**장면극 판** (YouTube Base44 광고)
+**Scene play** (YouTube, Base44 ad)
 
-| 장면 | 역할 | 내용 |
+| Scene | Role | Content |
 |---|---|---|
-| S1 | 의외의 등장 | 코딩을 못하는 줄 알던 사람이 결과물을 들고 나온다 |
-| S2 | 주변 반응 | 놀라고, 하나 더 묻는다. "`[추가 기능]`도 돼?" "이제 돼." |
-| S3 | 너도나도 | 모두가 각자 하나씩 만든다. 빠른 컷 나열 |
-| S4 | 펀치라인 | 웃음이나 반전 한 줄 |
-| S5 | 이름 한 컷 | 제품 이름과 한 줄 |
+| S1 | Unexpected entrance | Someone everyone thought could not code walks in with a finished thing |
+| S2 | People react | They are surprised and ask for one more. "Can it do `[extra feature]`?" "It can now." |
+| S3 | Everyone joins in | Everybody makes one of their own. A run of quick cuts |
+| S4 | Punchline | One line that is funny or a twist |
+| S5 | The name, one shot | Product name and one line |
 
-**대화극 판** (TikTok Claude Code로 3D 영상 만들기)
+**Dialogue** (TikTok, making 3D videos with Claude Code)
 
-| 장면 | 역할 | 내용 |
+| Scene | Role | Content |
 |---|---|---|
-| S1 | 결과 대비 | 사람: "내 영상은 6회, 이건 260만 회." AI: "그거 제가 만들었어요." |
-| S2 | 요청 | 사람: "아무도 방법을 안 보여 줘. 1단계 보여 줘." |
-| S3~S5 | 단계 공개 | AI가 단계마다 한 줄로 말한다. 사람은 "근데 나 코딩 못해", "비용은?" 같은 걱정을 끼워 넣는다 |
-| S6 | 끝 | "그게 다야?" "그게 다예요." + 자세한 건 프로필 링크 |
+| S1 | Results side by side | Person: "My video got 6 views, this one got 2.6 million." AI: "I made that one." |
+| S2 | Request | Person: "Nobody shows how. Show me step 1." |
+| S3-S5 | The steps revealed | The AI says one line per step. The person cuts in with worries like "but I can't code" and "what does it cost?" |
+| S6 | End | "Is that all?" "That's all." + the details are in the profile link |
 
-**검증 도전 판** (TikTok 노코드 앱 빌더 체험)
+**Putting it to the test** (TikTok, trying a no-code app builder)
 
-| 장면 | 역할 | 내용 |
+| Scene | Role | Content |
 |---|---|---|
-| S1 | 의심 | "솔직히 사기인 줄 알았어요." |
-| S2 | 남의 주장 | 다른 사람이 말한 방법을 그대로 보여 준다 |
-| S3~S4 | 직접 해 봄 | 그 단계를 따라 한다 |
-| S5 | 솔직한 결과 | 크게 성공한 게 아니라 작게라도 된 결과. 예: "아직 15달러 벌었어요" |
-| S6 | 판정 | "사기는 아니네요." |
+| S1 | Doubt | "Honestly, I thought it was a scam." |
+| S2 | Someone else's claim | Shows the method another person described, as it is |
+| S3-S4 | Trying it | Follows those steps |
+| S5 | Honest result | Not a big success but something small that worked. Example: "I've made 15 dollars so far" |
+| S6 | Verdict | "Not a scam, then." |
 
-**연재 도전 판** (TikTok AI 에이전트에게 200달러 맡기기, YouTube 바이브 코딩 게임 도전)
+**Serial challenge** (TikTok, handing an AI agent 200 dollars; YouTube, a vibe-coded game challenge)
 
-| 장면 | 역할 | 내용 |
+| Scene | Role | Content |
 |---|---|---|
-| S1 | 도전 선언 | "`[제품]`에 `[조건]`만 주고 `[목표]`를 시켰어요." |
-| S2~S3 | 지금까지 | 벌써 한 일, 현재 진행률 |
-| S4 | 걸린 것 | 성공하면 무엇, 실패하면 무엇 |
-| S5 | 연재 예고 | "전 과정을 기록할게요. 팔로우해서 지켜봐 주세요." |
+| S1 | Declaring the challenge | "I gave `[product]` only `[conditions]` and told it to `[goal]`." |
+| S2-S3 | So far | What it has already done, how far along it is |
+| S4 | The stakes | What happens if it succeeds, what if it fails |
+| S5 | More to come | "I'll record the whole thing. Follow along." |
 
-- 표본: YouTube 3개, TikTok 3개.
-- 검증 포인트:
-  - 장면극의 S1에 세울 "의외의 인물"이 우리 제품의 확장된 대상이다. 그 인물이 안 떠오르면 대상을 좁게 잡은 것이다.
-  - 검증 도전 판의 S5에는 출시된 제품을 써 본 사람의 솔직한 평(E5)이 들어간다. 그 평이 "그래도 써 볼 만하다"로 이어지는지 본다.
+- Sample: 3 on YouTube, 3 on TikTok.
+- Check:
+  - The "unexpected person" in S1 of the scene play is our product's extended audience. If nobody comes to mind, the audience was drawn too narrowly.
+  - S5 of putting it to the test holds the honest verdict (E5) of someone who tried the launched product. See whether it leads on to "still worth trying".
 
-## ⑦ 리스트형
+## ⑦ List
 
-`[대상]`이 써야 할 도구 N개를 하나씩 이름, 하는 일, 이득 순으로 말하고, 목록을 받는 방법으로 닫는다.
+Goes through N tools that `[audience]` should use, each with name, what it does and the benefit, and closes with how to get the list.
 
-| 장면 | 시각 | 역할 | 대사 빈칸 |
+| Scene | Time | Role | Line blank |
 |---|---|---|---|
-| S1 | 0:00 | 목록 선언 | "`[대상]`이면 깔아야 할 `[N]`가지예요." 또는 문제로 열기: "`[불편]`할 때, 이 `[N]`개 없으면 막혀요." |
-| S2 | 0:03 | 1번 | "첫째는 `[이름]`. `[하는 일]`이라서 `[이득, 숫자]`." |
-| S3 | 0:12 | 2번 | |
-| S4 | 0:21 | 3번 | |
-| S5 | 0:30 | 마지막 | 가장 센 것이나 가장 재미있는 것 |
-| S6 | 0:40 | 목록 받기 | "댓글에 `[단어]` 남기면 링크 보내 드려요." 또는 "설명란에 있어요." |
+| S1 | 0:00 | Announcing the list | "`[N]` things every `[audience]` should install." Or open with a problem: "When `[pain]`, you're stuck without these `[N]`." |
+| S2 | 0:03 | No. 1 | "First, `[name]`. It `[does what]`, so `[benefit, number]`." |
+| S3 | 0:12 | No. 2 | |
+| S4 | 0:21 | No. 3 | |
+| S5 | 0:30 | The last one | The strongest or the most fun |
+| S6 | 0:40 | Getting the list | "Comment `[word]` and I'll send you the links." or "It's in the description." |
 
-- 표본: TikTok 6개. Claude Code 플러그인 다섯 개, 플러그인 네 개, 새 Claude 스킬 다섯 개, 생활 앱 다섯 개, 분야별 AI 도구 등.
-- 항목은 넷에서 다섯 개가 많았다. 항목 하나에 8~10초다.
-- 판이 셋 있다.
-  - 기본 판: 이름 → 하는 일 → 이득.
-  - 솔직한 판: 항목마다 아쉬운 점을 한 줄 붙인다. "무료판은 좀 빈약하지만 할 일은 해요."
-  - 등급 판: 분야마다 "이건 별로, 이건 괜찮음, 이건 최고"로 셋씩 비교한다.
-- YouTube 표본에서는 짧은 리스트형이 거의 없었다. TikTok에 몰려 있다.
-- 목록의 도구끼리 용도가 달라도 된다. 표본의 목록도 대부분 "같은 사람이 함께 깔 것"이었지 경쟁 도구 모음이 아니었다.
-- 검증 포인트: 우리 제품을 같은 목록의 도구 넷 사이에 한 항목으로 넣어 본다. 한 줄로 안 서면, 남의 목록에 들어갔을 때 묻힌다.
+- Sample: 6 on TikTok, including five Claude Code plugins, four plugins, five new Claude skills, five everyday apps and AI tools by field.
+- Four or five items were common, 8 to 10 seconds each.
+- There are three versions.
+  - Basic: name → what it does → benefit.
+  - Honest: one line on what is lacking for each item. "The free version is thin, but it does the job."
+  - Graded: three per field, "this one's poor, this one's fine, this one's the best".
+- Short lists were almost absent from the YouTube sample. They cluster on TikTok.
+- The tools on a list may serve different purposes. Most lists in the sample were "things the same person installs together", not a collection of competitors.
+- Check: put our product among four tools on the same list as one item. If it does not stand in one line, it gets buried when it lands on someone else's list.
 
-## ⑧ 메이커 이야기형
+## ⑧ Maker story
 
-만든 사람이 직접 나와서, 왜 만들었는지(개인 불편)와 무엇을 하는지 말하고, 어디서 받는지와 초기 혜택으로 닫는다.
+The maker appears in person, says why they built it (a personal pain) and what it does, and closes with where to get it and an early offer.
 
-| 장면 | 시각 | 역할 | 대사 빈칸 |
+| Scene | Time | Role | Line blank |
 |---|---|---|---|
-| S1 | 0:00 | 소식이나 배경 | "드디어 `[제품]`이 `[어디]`에 나왔어요!" 또는 "저는 `[배경]`이에요." |
-| S2 | 0:05 | 개인 불편 | "`[상황]`마다 `[번거로운 일]`을 반복했어요." |
-| S3 | 0:14 | 그래서 만들었다 | "그래서 `[이것]`만 하는 앱을 만들었어요." |
-| S4 | 0:20 | 무엇을 하나 | 기능 한두 개. 화면을 보여 주며 |
-| S5 | 0:30 | 어디서, 초기 혜택 | "`[어디서]` `[이름]`을 검색하세요. `[날짜]`까지 받으면 `[혜택]`." |
-| S6 | 0:38 | 함께 만들자 | "다음에 뭘 만들지 `[커뮤니티]`에서 같이 정해요." |
+| S1 | 0:00 | News or background | "`[product]` is finally out on `[where]`!" or "I'm a `[background]`." |
+| S2 | 0:05 | Personal pain | "Every time `[situation]`, I had to `[tedious work]` again." |
+| S3 | 0:14 | So I built it | "So I built an app that does only `[this]`." |
+| S4 | 0:20 | What it does | One or two features, showing the screen |
+| S5 | 0:30 | Where, early offer | "Search `[name]` on `[where]`. Get it by `[date]` for `[offer]`." |
+| S6 | 0:38 | Build it with me | "Let's decide what to build next together in `[community]`." |
 
-- 표본: TikTok 3개. 할 일 앱 출시, 영상에서 사진 뽑는 앱 출시, Roblox 개발자용 지식 묶음 공개.
-- 할 일 앱은 두 달 전 "이런 앱 아이디어가 있다"는 영상으로 반응을 먼저 보고 만들었다고 말한다. 아이디어 단계부터 숏폼으로 검증한 사례다.
-- 검증 포인트: S2의 개인 불편을 대상이 "나도 그래"라고 받을 수 있는지 본다. 만든 사람만의 불편이면 S3부터 설득이 안 된다.
+- Sample: 3 on TikTok. The launch of a to-do app, the launch of an app that pulls photos out of videos, and the release of a knowledge pack for Roblox developers.
+- The to-do app's maker says they first tested the reaction with a video, "I have an idea for an app like this", two months earlier. It is a case of validating with shorts from the idea stage.
+- Check: see whether the audience can answer the personal pain in S2 with "me too". If it is only the maker's pain, nothing convinces from S3 on.
 
-## 여덟 개를 읽는 법
+## Reading the eight together
 
-이 스킬은 여덟 프리셋을 모두 만든다. 소스는 `source-brainstorm.md`에서 한 번에 뽑는다. 다 만든 뒤에는 이렇게 읽는다.
+This skill makes all eight presets. The sources are drawn out once in `source-brainstorm.md`. When they are done, read them like this.
 
-1. **누가 말하는 영상인지로 나눠 본다.**
-   - 우리 채널: ①, ②, ③, ⑤, ⑧
-   - 남이 우리를 소개: ④, ⑥, ⑦
-   - 우리 채널 쪽이 잘 서고 남의 입 쪽이 약하면, 제품이 남에게 전해질 말을 아직 못 가진 것이다.
-2. **빈칸이 있는 프리셋부터 본다.** 그 프리셋의 검증 포인트가 이번 출시 미리보기에서 가장 큰 약점이다.
-3. **주력 하나를 추천한다.** 갈래가 서지 않으면 이 순서로 본다.
-   - 범주가 낯설다 → ⑤
-   - 요청과 결과 한 쌍이 있다 → ②
-   - 시작이 어렵다 → ③
-   - 1인 개발이나 초기 제품이다 → ⑧
-   - 나머지 → ①
-4. **가장 설득되는 프리셋이 곧 포지셔닝 단서다.** 사용자에게 어느 것이 가장 와닿는지 묻는다.
+1. **Split them by who is speaking.**
+   - Our channel: ①, ②, ③, ⑤, ⑧
+   - Someone else introducing us: ④, ⑥, ⑦
+   - If our own side stands and the other side is weak, the product does not yet have words that others can pass on.
+2. **Look first at presets with gaps.** Their check is the biggest weakness in this launch preview.
+3. **Recommend one to lead with.** If no direction stands out, go in this order.
+   - The category is unfamiliar → ⑤
+   - There is a pair of request and result → ②
+   - Getting started is hard → ③
+   - A solo or early product → ⑧
+   - Anything else → ①
+4. **The preset that convinces most is a clue to positioning.** Ask the user which one speaks to them most.
 
-## 카피 공식과의 관계
+## How this relates to copy formulas
 
-예전에 이 스킬은 PAS, BAB, 리스트, 통념 뒤집기 같은 카피 공식을 흐름 타입으로 썼다. 실제 표본에서는 리스트만 독립된 흐름(⑦)으로 나왔다. 나머지는 장면 하나의 기법으로 나왔다.
+This skill used to treat copy formulas such as PAS, BAB, lists and overturning a belief as flow types. In the real sample only the list appeared as a flow of its own (⑦). The rest appeared as techniques inside a single scene.
 
-| 기법 | 실제로 나온 자리 |
+| Technique | Where it really appeared |
 |---|---|
-| 문제 후킹 (PAS) | ③의 S1, ④의 "알고 보니" 훅, ⑦의 S1 |
-| 통념 뒤집기 | ④의 S3 |
-| 비포·애프터 대비 (BAB) | ①의 S4~S5(앱 출시), ④의 S3 |
-| 리스트 | ⑦ 전체 |
+| Problem hook (PAS) | S1 of ③, the "it turns out" hook of ④, S1 of ⑦ |
+| Overturning a belief | S3 of ④ |
+| Before and after (BAB) | S4-S5 of ① (app launches), S3 of ④ |
+| List | All of ⑦ |
 
-공식 자체의 출처는 이렇다.
+Sources for the formulas themselves:
 - Buffer: https://buffer.com/library/copywriting-formulas/
 - Sked Social: https://skedsocial.com/blog/short-form-video-styles
 - Product Hunt: https://producthunt.com/stories/5-pro-tips-for-making-a-great-product-demo-video

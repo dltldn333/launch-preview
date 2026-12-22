@@ -1,31 +1,54 @@
 # launch-preview
 
-아직 만들지 않은 제품을 "이미 출시됐다"고 치고, 그 출시 모습을 사이트 한 장으로 미리 만들어 보는 Claude 스킬이다. 목적은 홍보가 아니라 검증이다.
+**English** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md)
 
-먼저 소스(한 문장, 불편, 요청과 결과, 한계 같은 재료)를 브레인스토밍으로 한 번에 뽑는다. 그 소스로 사이트를 조립한다. 사이트에는 탭이 세 개 있다.
+A Claude skill that treats a product you have not built yet as if it had already launched, and builds that launch as a single web page. The point is to test the idea, not to promote it.
 
-- **상세페이지:** 소스로 조립한 출시 랜딩 페이지.
-- **콘티:** 숏폼 프리셋 여덟 개의 장면별 화면과 대본. 프리셋은 실제 도구·앱 소개 숏폼 60개를 분석해서 뽑았다.
-- **문서:** 개발자 문서의 목차.
+It first brainstorms the raw material in one go: the one sentence, the pain, what you ask for and what comes back, the limits. It then assembles a site with three tabs.
 
-채우지 못한 소스는 "빈칸"으로 그대로 보인다. 빈칸이 곧 출시 전에 고칠 약점이다.
+- **Landing page:** a launch page assembled from that material.
+- **Storyboards:** scene-by-scene screens and scripts for eight short-form video presets, drawn from an analysis of 60 real shorts introducing tools and apps.
+- **Docs:** how people would use the product, step by step, and the outline of its documentation.
 
-## 설치
+Anything that could not be filled stays on the page as a gap. The gaps are the weak spots to fix before you launch.
+
+## Language
+
+The preview comes out in the language you write in. Ask in Spanish and the page, scripts and questions are in Spanish. To get another language, say so in your request.
+
+## Install
+
+macOS, Linux:
+
+```bash
+git clone https://github.com/dltldn333/launch-preview ~/.claude/skills/launch-preview
+```
+
+Windows (PowerShell):
 
 ```powershell
 git clone https://github.com/dltldn333/launch-preview "$HOME\.claude\skills\launch-preview"
 ```
 
-## 구성
+## Use
 
-- `SKILL.md`: 스킬 본문, 작업 순서
-- `references/source-brainstorm.md`: 소스 스물네 개와 브레인스토밍 진행 방법, `sources.md` 형식
-- `references/landing-assembly.md`: 소스로 상세페이지를 조립하는 섹션 순서와 빈칸 상자
-- `references/conti-format.md`: 프리셋 여덟 개 배치, 콘티 화면 규칙과 대본 규칙
-- `references/flow-templates.md`: 숏폼 흐름 템플릿 여덟 가지 (실제 도구·앱 소개 숏폼 60개 분석: YouTube 36개, TikTok 24개)
-- `references/shorts-analysis.md`: 분석 방법과 영상별 분류
-- `references/docs-landing-analysis.md`: 도구 100개의 문서와 상세페이지를 견준 결과. 기능 고르기, 배치와 그림, 소구 포인트와 차밍 포인트 잡는 규칙
-- `references/docs-landing-tools.md`, `references/docs-landing/`: 그 100개의 목록과 도구마다의 분석표
-- `references/landing-design.md`: 컨셉과 색을 먼저 묻는 방법, 상세페이지 디자인 규칙 (일부는 unslop, CC BY 4.0)
-- `assets/example-site.html`: 완성 예시 (세 탭)
-- `assets/example-directions.html`: 스타일 방향 시안 예시
+Describe your idea in Claude Code and ask for the launch.
+
+> I want to build an app that splits shared bills from a photo of the receipt. Pretend it already launched and show me.
+
+Before building the page, it shows a few concepts and color palettes and asks you to choose.
+
+## What is inside
+
+- `SKILL.md`: the skill itself, with the order of work
+- `references/source-brainstorm.md`: the 24 sources, how to brainstorm them, rules for writing copy
+- `references/copy-ko.md`: extra copy rules for Korean output
+- `references/landing-assembly.md`: choosing features and selling points, section order, layout by case
+- `references/landing-design.md`: asking about concept and color first, design rules, choosing free photos (partly from unslop, CC BY 4.0)
+- `references/conti-format.md`: storyboard layout, screen and script rules, language settings
+- `references/flow-templates.md`: the eight short-form flows
+- `references/shorts-analysis.md`: how the 60 shorts (36 YouTube, 24 TikTok) were analyzed
+- `references/docs-landing-analysis.md`: what comparing the docs and landing pages of 100 tools showed
+- `references/docs-landing-tools.md`, `references/docs-landing/`: the 100 tools and the notes on each (notes in Korean)
+- `assets/example-site.html`: a finished example with three tabs (in Korean)
+- `assets/example-directions.html`: an example of comparing style directions (in Korean)
