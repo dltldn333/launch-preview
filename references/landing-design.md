@@ -106,12 +106,11 @@ Only when the real thing is the content: the actual product, place, food or pers
 
 ## 4. Type
 
-- Hero 54-72px, section headings 36-56px. Keep one size for all section headings.
-- Two or three weights (400, 500, 600). Build order from size and color, not from a heavy 800.
-- Do not tighten the letter spacing of text smaller than 18px.
+- Sizes, weights and fonts come from the eight roles in `type-system.md`, on the landing page, storyboards and docs alike. Never write a pixel size.
+- Hero and closing headline `display`, every section heading `title`, descriptions `lead`, one big number `figure`.
 - Long headings read better left-aligned. Break lines where the meaning breaks, never inside a phrase.
 - Set numbers in figures of equal width (`tabular-nums`).
-- Fonts and line breaking per language are in "Language settings" in `conti-format.md`. Headline sizes were measured on English pages, so adjust them if the language runs longer or its characters are denser.
+- Fonts and line breaking per language are in "Language settings" in `conti-format.md`.
 
 ## 5. Spacing and shape
 

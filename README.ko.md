@@ -45,6 +45,7 @@ Claude Code에서 아이디어를 말하고 출시 모습을 보여 달라고 �
 - `references/copy-ko.md`: 한국어로 만들 때 더 보는 카피 규칙
 - `references/landing-assembly.md`: 기능과 소구 포인트 고르기, 섹션 순서, 경우별 배치
 - `references/landing-design.md`: 컨셉과 색을 먼저 묻는 방법, 디자인 규칙, 점과 선으로 장면 만들기 (일부는 unslop, CC BY 4.0)
+- `references/type-system.md`: 글꼴과, 상세페이지·콘티·문서가 함께 쓰는 여덟 가지 글자 크기
 - `references/conti-format.md`: 콘티 배치, 화면과 대본 규칙, 언어별 설정
 - `references/flow-templates.md`: 숏폼 흐름 여덟 가지
 - `references/shorts-analysis.md`: 숏폼 60개(YouTube 36개, TikTok 24개)를 분석한 방법

@@ -45,6 +45,7 @@ git clone https://github.com/dltldn333/launch-preview "$HOME\.claude\skills\laun
 - `references/copy-ko.md`：输出韩语时额外参考的文案规则
 - `references/landing-assembly.md`：挑选功能和卖点、版块顺序、不同情况下的布局
 - `references/landing-design.md`：先询问概念和配色的方法、设计规则、用点和线制作画面（部分内容来自 unslop，CC BY 4.0）
+- `references/type-system.md`：字体，以及落地页、分镜和文档共用的八种字号
 - `references/conti-format.md`：分镜布局、画面和台词规则、各语言的设置
 - `references/flow-templates.md`：八种短视频流程
 - `references/shorts-analysis.md`：60 条短视频（YouTube 36 条、TikTok 24 条）的分析方法

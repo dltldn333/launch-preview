@@ -52,7 +52,7 @@ At the top of the storyboard tab, put a row of chips for choosing among the eigh
 ```css
 .pin{position:absolute;opacity:0;pointer-events:none}
 .presets{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0 auto 12px;max-width:960px}
-.presets label{font-size:14px;padding:6px 12px;border-radius:8px;color:var(--sub);cursor:pointer;white-space:nowrap}
+.presets label{font-size:var(--fs-label);padding:6px 12px;border-radius:8px;color:var(--sub);cursor:pointer;white-space:nowrap}
 .presets .gap{display:inline-block;width:6px;height:6px;border-radius:3px;background:#F04452;margin-left:6px;vertical-align:middle}
 .deck{display:none}
 #p1:checked ~ #deck-p1, #p2:checked ~ #deck-p2, #p3:checked ~ #deck-p3, #p4:checked ~ #deck-p4,
@@ -88,12 +88,14 @@ document.addEventListener('keydown',function(e){
 
 ## Script rules (all templates)
 
+The role names (`label`, `lead`) are text sizes from `type-system.md`.
+
 ```
-S2 · 0:05 · feature 1 + so what   ← monospace, gray, small. The role is the template's scene role
+S2 · 0:05 · feature 1 + so what   ← `label`, gray, `tabular-nums`. The role is the template's scene role
 Screen                            ← gray label
-Three agents, each in its own…    ← 14px gray, thin divider below
+Three agents, each in its own…    ← `label`, gray, thin divider below
 Line                              ← gray label
-"Each agent has its own folder…"  ← 19px, semibold (600), black
+"Each agent has its own folder…"  ← `lead` at 600, dark
 ```
 
 - The labels ("Screen", "Line") are in the user's language, like everything else.

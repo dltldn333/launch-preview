@@ -149,8 +149,8 @@ Do not remove a section you cannot fill because its source is empty. Leave it as
 
 ```css
 .gap-box{border:1.5px dashed #C9CFD6;border-radius:12px;margin:24px auto;max-width:960px;padding:32px;text-align:center;color:var(--mute)}
-.gap-tag{font-family:var(--mono);font-size:13px;margin:0 0 6px}
-.gap-what{font-size:17px;margin:0}
+.gap-tag{font-size:var(--fs-label);margin:0 0 6px}
+.gap-what{font-size:var(--fs-body);margin:0}
 ```
 
 A gap box visible on the page is itself the validation result. Do not fill it in nicely.

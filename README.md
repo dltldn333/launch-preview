@@ -45,6 +45,7 @@ Before building the page, it shows a few concepts and color palettes and asks yo
 - `references/copy-ko.md`: extra copy rules for Korean output
 - `references/landing-assembly.md`: choosing features and selling points, section order, layout by case
 - `references/landing-design.md`: asking about concept and color first, design rules, making scenes in dots and lines (partly from unslop, CC BY 4.0)
+- `references/type-system.md`: fonts and the eight text sizes used across the landing page, storyboards and docs
 - `references/conti-format.md`: storyboard layout, screen and script rules, language settings
 - `references/flow-templates.md`: the eight short-form flows
 - `references/shorts-analysis.md`: how the 60 shorts (36 YouTube, 24 TikTok) were analyzed

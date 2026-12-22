@@ -118,7 +118,7 @@ Copy `assets/example-site.html` and replace the content. The tabs switch with CS
 - For anything else, organize around how to use it.
 
 **Everywhere**:
-- Apply the language settings (font, line breaking) from `references/conti-format.md`, and a monospace font for code.
+- Apply the language settings (font, line breaking) from `references/conti-format.md`, and take every text size, weight and font from the eight roles in `references/type-system.md`. The monospace font is for code only.
 - Keep interface text short. Do not string explanations together.
 
 ### 5. Look before you show
