@@ -109,11 +109,12 @@ These apply to the whole site, not only the storyboards. The speeds are rules of
 | Language | `lang` | Default font (when the design direction sets none) | Line breaking | Speech per second |
 |---|---|---|---|---|
 | Korean | `ko` | Pretendard | `word-break: keep-all` | 4-5 syllables |
-| English | `en` | System sans | default, `text-wrap: balance` on headlines | about 2.5 words |
+| English | `en` | Latin stack below | default, `text-wrap: balance` on headlines | about 2.5 words |
 | Japanese | `ja` | Noto Sans JP | `line-break: strict`. Break headlines by hand at phrases | 6-7 kana |
 | Chinese | `zh-Hans` or `zh-Hant` | Noto Sans SC or TC | `line-break: strict`. Break headlines by hand at phrases | 4-5 characters |
-| Spanish | `es` | System sans | default, `text-wrap: balance` on headlines | about 2.5-3 words |
+| Spanish | `es` | Latin stack below | default, `text-wrap: balance` on headlines | about 2.5-3 words |
 
+- Latin stack: `"Segoe UI", "Helvetica Neue", Arial, sans-serif`. Do not put `system-ui` first. On a computer set to Korean, Japanese or Chinese it picks that language's font, and Latin text comes out widely spaced.
 - For any other language, use the same columns. Check that the font has every character, and set `dir="rtl"` for languages written right to left. Then arrows, the storyboard's left and right sides and text alignment need checking again.
 - Set `lang` correctly even where the font looks right. Chinese and Japanese share characters whose shapes differ.
 - Text length changes with the language. Spanish usually runs longer than English, Chinese and Japanese shorter. Check buttons, chips and node labels for overflow after filling in the real copy.

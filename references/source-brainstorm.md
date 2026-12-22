@@ -86,7 +86,7 @@ Preset numbers are the template numbers in `flow-templates.md`. The "Landing" co
    - Ask the user for E1 numbers, D3 prices and E4/E6 tool information, or check them on the web. When choosing candidate tools, check what they are for first. Do not group tools with different purposes as competitors. Write the source next to anything you checked.
    - If you cannot confirm it, leave a gap.
    - Mark commands and names that do not exist yet as placeholders.
-4. **Always ask for E2 limits and E5 the honest verdict.** Ask both inside the launch premise.
+4. **Always ask for E2 limits and E5 the honest verdict.** Ask both inside the launch premise. If the material already contains limits, show them and ask whether these are the two, rather than asking from nothing.
    - E2: "When someone else introduces this product and says 'however…', what comes next?"
    - E5: "If someone who tried it says 'it only goes as far as ○○', what is ○○?"
    - Take candidates from the design. If it runs on the user's computer, "it stops when you turn the computer off" is a candidate.
@@ -171,7 +171,7 @@ Headings and status words go in the user's language. Keep the source codes (A1, 
 
 Layer introduced: [product] / above: [what is made with it] / below: [what the product drives] ("none" if there is no stack)
 
-Status: confirmed = chosen by the user or checked as fact / placeholder = a name that does not exist yet / gap = could not be filled
+Status: confirmed = chosen by the user or checked as fact / proposed = a candidate the user has not chosen yet / placeholder = a name that does not exist yet / gap = could not be filled
 
 | Source | Content | Status | From |
 |---|---|---|---|
@@ -187,5 +187,7 @@ Status: confirmed = chosen by the user or checked as fact / placeholder = a name
 |---|---|---|
 | E6 | ④S3 one-line comparison | Comparison |
 ```
+
+Nothing may stay "proposed" when the site is built, except where the user said "you decide". For a source that is only partly filled, split it into two rows, one confirmed and one gap.
 
 The last table is the backbone of the validation result you show the user.
