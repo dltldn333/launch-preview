@@ -44,7 +44,7 @@ Antes de crear la página, te enseña varios conceptos y paletas de color para q
 - `references/source-brainstorm.md`: los 24 materiales, cómo reunirlos y las reglas para escribir los textos
 - `references/copy-ko.md`: reglas adicionales para textos en coreano
 - `references/landing-assembly.md`: elección de funciones y argumentos de venta, orden de las secciones y composición según el caso
-- `references/landing-design.md`: cómo preguntar antes por el concepto y el color, reglas de diseño y elección de fotos gratuitas (en parte de unslop, CC BY 4.0)
+- `references/landing-design.md`: cómo preguntar antes por el concepto y el color, reglas de diseño y escenas hechas con puntos y líneas (en parte de unslop, CC BY 4.0)
 - `references/conti-format.md`: composición de los storyboards, reglas de pantalla y guion, ajustes por idioma
 - `references/flow-templates.md`: los ocho esquemas de vídeo corto
 - `references/shorts-analysis.md`: cómo se analizaron los 60 vídeos (36 de YouTube y 24 de TikTok)

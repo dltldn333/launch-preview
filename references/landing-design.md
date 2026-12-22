@@ -9,7 +9,7 @@ The user chooses the concept and the colors before anything is built. Ask one at
 ### Asking about the concept
 
 1. Think of about six worlds for the product. Take one each from the name or the metaphor in A1, a day in the user's life, the order in which the product works, and the objects that change hands.
-2. Keep only the three or four that are furthest apart. Different colors alone are the same concept. At least three of these must differ: world, material of the pictures, feel of the type, brightness. One of them may be type only, with no pictures.
+2. Keep only the three or four that are furthest apart. Different colors alone are the same concept. At least three of these must differ: world, graphic technique (section 3), feel of the type, brightness. One of them may be type only, with no pictures.
 3. For each candidate, fill in "The direction in five lines" below and make a first screen. Use the same sources for headline and buttons in all of them. If the copy differs, people choose the copy rather than the design.
 4. Put them side by side on one page, with only this much text for each.
 
@@ -21,11 +21,11 @@ Why it fits: [what makes it right for this product, one line]
 Drawback: [one weak point, one line]
 ```
 
-Recommend only one and say why. Do not call them all good. Names that suit anything, like "clean" or "modern", do not help anyone choose. Use names people can picture, like "a sky above the clouds" or "a control tower board".
+Recommend only one and say why. Do not call them all good. Names that suit anything, like "clean" or "modern", do not help anyone choose. Use names people can picture, like "a sky in square dots" or "a pilot's weather chart".
 
 ### Asking about color
 
-Leave the chosen concept's first screen as it is, change only the palette, and show three. If the concept uses photos, the colors come from the photo, so pair photo and colors and show three pairs. Do not just list color names. Show the colors applied to the screen together with swatches.
+Leave the chosen concept's first screen as it is, change only the palette, and show three. Redraw the scene in each palette, since dots and lines change character with their colors. Do not just list color names. Show the colors applied to the screen together with swatches.
 
 | Role | Where it is used |
 |---|---|
@@ -71,20 +71,38 @@ If the user has a set brand color or typeface, that comes first.
 
 - In the hero, run one scene of the world edge to edge and set the headline in a calm part such as empty sky. Put the product picture on top. Decoration without a visible product is not acceptable.
 - Reuse the same world in the hero, middle and end, changing the time of day or the angle. Each scene must match what its section says. A night scene belongs to the section about what happens at night.
-- Make scenes from real photos. In order: images the user has, free photos cleared for commercial use, an image generation tool. Do not draw scenery such as clouds or mountains in code. Clouds made of overlapping circles were rejected as tacky. Draw in code only what is a figure to begin with: product structure, screens, tables.
-- If no photo suits the world, do not force scenery in. Switch to a version with type and product pictures only.
+- Make scenes as graphics in one technique, from the list below. Do not reach for photos. Stock photos behind the hero, night and closing sections were rejected as indiscriminate: they look good and belong to nobody.
+- The other extreme fails too. Clouds and a sun drawn from a few overlapping circles were rejected as tacky. The difference is in the light and the detail, not in whether code drew it.
+- One technique for the whole page. Never mix dots with a photo, or halftone with flat illustration.
 - Use a paid image tool only after showing the prompt and the price and getting permission.
 - On narrow screens, drop props that cover text or the product picture first.
 
-### Choosing free photos
+### Choosing the technique
 
-1. Look where commercial use is allowed: Unsplash (not the paid Unsplash+), Pexels, NASA, CC0 works on Wikimedia. Do not rely on the site's general terms alone. Check the terms again on the page of each photo you choose.
-2. Search several times with words from the world, lay the candidates out on one sheet and choose by eye. If there are two or more scenes, group photos whose color, viewpoint and direction of light carry over.
-3. Choose photos with empty space where the headline goes. If a horizon or a bright cloud crosses the text, move the crop or use another photo. Do not force legibility with a dark overlay.
-4. Do not use photos with recognizable people or with other companies' logos or products.
-5. Show candidates by loading them from the photo's address. After one is chosen, state the file name, source and size, get permission, and then download it. The site uses the downloaded file, scaled down.
-6. Record the photographer, the photo's page and the terms in `sources.md`. Add a small credit in the footer even where it is not required.
-7. Take the accent from a color inside the photo, or one that stands out clearly against it.
+Pick the one that suits the world, and offer different ones as concept candidates.
+
+| Technique | What it is | Feels | Suits |
+|---|---|---|---|
+| Dither | Square dots in 3 or 4 colors, ordered pattern, dots 3-4px large | Crisp, playful, computer-like | Developer tools, games, anything proud of being software |
+| Halftone | One ink on paper, tone made only by dot size, grid at 45° | Printed, calm, editorial | Writing, knowledge, shops, brands with a story |
+| Contour lines | Thin lines at even steps of a field: weather charts, terrain, sound | Precise, technical, quiet | Data, monitoring, navigation, infrastructure |
+| Hatching | Faces filled with parallel lines at different angles | Drafted, engraved | Objects, hardware, craft |
+| Glyphs | A picture made of characters | Raw, terminal | Command-line tools |
+
+### Making it look good
+
+1. **Compute the light, then turn it into dots or lines.** Build a gray picture first, with a volume, one light direction and shadows, and convert it last. Dots sprinkled by hand or plain gradients turned into dots look cheap. A short script (Python with numpy and Pillow, or canvas) is enough.
+2. **Give the scene one subject.** An object from the world, large, drawn in the same technique (a paper plane, an instrument, a tool). Texture alone is wallpaper.
+3. **Few colors.** 2 to 4 in the scene, taken from the palette. The accent keeps its one meaning and stays out of the scene.
+4. **Leave the text its space.** Behind headlines and descriptions, dots and lines thin out to nothing or drop to a tone close to the ground. Do not rescue legibility with a dark overlay. Measure contrast against the lightest and the darkest dot under the text.
+5. **Separate the subject from its ground.** If both have the same tone, give the subject a one-dot outline, or fill it with the ground color before drawing its dots.
+6. **Keep the dots sharp.** Export dither at one pixel per dot and enlarge it with `image-rendering: pixelated`. Export halftone and lines at twice the size. Make the image tile sideways, so wide windows need no stretching.
+7. **Look at it at full size.** Natural shapes go wrong easily: clouds turned into cliffs, then into rocks, before they read as clouds. Show it to the user only once it reads at a glance.
+8. **Use it in two or three places at most.** Hero, and one or two scenes that repeat the same world. The sections between stay plain.
+
+### When a photo is right
+
+Only when the real thing is the content: the actual product, place, food or person, or when the user asks for photos. Prefer the user's own. For free ones, use sources that allow commercial use, check the terms on the photo's own page, avoid recognizable people and other companies' products, name the file, source and size and get permission before downloading, and record it in `sources.md`.
 
 ## 4. Type
 

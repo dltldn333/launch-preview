@@ -44,7 +44,7 @@ Before building the page, it shows a few concepts and color palettes and asks yo
 - `references/source-brainstorm.md`: the 24 sources, how to brainstorm them, rules for writing copy
 - `references/copy-ko.md`: extra copy rules for Korean output
 - `references/landing-assembly.md`: choosing features and selling points, section order, layout by case
-- `references/landing-design.md`: asking about concept and color first, design rules, choosing free photos (partly from unslop, CC BY 4.0)
+- `references/landing-design.md`: asking about concept and color first, design rules, making scenes in dots and lines (partly from unslop, CC BY 4.0)
 - `references/conti-format.md`: storyboard layout, screen and script rules, language settings
 - `references/flow-templates.md`: the eight short-form flows
 - `references/shorts-analysis.md`: how the 60 shorts (36 YouTube, 24 TikTok) were analyzed

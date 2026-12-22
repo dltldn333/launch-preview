@@ -44,7 +44,7 @@ Claude Codeでアイデアを伝えて、リリース後の姿を見せてほし
 - `references/source-brainstorm.md`: 24個の素材と洗い出し方、コピーのルール
 - `references/copy-ko.md`: 韓国語で作るときに追加で読むコピーのルール
 - `references/landing-assembly.md`: 機能と訴求ポイントの選び方、セクションの順番、場合ごとのレイアウト
-- `references/landing-design.md`: コンセプトと色を先に聞く方法、デザインのルール、無料写真の選び方（一部はunslop、CC BY 4.0）
+- `references/landing-design.md`: コンセプトと色を先に聞く方法、デザインのルール、点と線で場面を作る方法（一部はunslop、CC BY 4.0）
 - `references/conti-format.md`: 絵コンテの配置、画面と台本のルール、言語ごとの設定
 - `references/flow-templates.md`: ショート動画の流れ8種類
 - `references/shorts-analysis.md`: ショート動画60本（YouTube 36本、TikTok 24本）の分析方法
